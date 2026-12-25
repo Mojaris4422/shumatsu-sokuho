@@ -1,0 +1,97 @@
+{
+ "session": "session_01JW4bkqbVxUmvp5hqoctZFD",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 3,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "AIエージェントがmainブランチに直接pushするのを、どの仕組みなら防げるかという話。冒頭の段落で困りごとは分かる。3つの方法を比べることは題名と次の段落で分かる。",
+  "hikkakari": [
+   "「検証用のリポジトリを毎回新しく作り」の「毎回」が、何をするたびなのか分からない",
+   "「エージェントの操作では省略できない」と言い切った後で、管理者の権限なら通ると書いてあり、食い違って見える"
+  ]
+ },
+ "jijitsu": [
+  {
+   "bun": "Hatsu氏が12月24日（世界標準時）に公開",
+   "moto": "Zenn",
+   "kekka": "ページの表示は2026/12/25。表示に合わせて直した"
+  },
+  {
+   "bun": "13通りで防げなかった数は、文字列9、pre-push 1、サーバー0。fix/main-menuも止めた",
+   "moto": "自分で動かした結果",
+   "kekka": "合っている。15行すべて同じ"
+  },
+  {
+   "bun": "pre-pushは更新先を標準入力で受け取る",
+   "moto": "Git公式 githooks",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "PreToolUse hookはコマンドの直前に動く",
+   "moto": "Claude Code公式 hooks",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Bash(git push *) は git -C . push origin main に当てはまらず、security boundaryではない",
+   "moto": "Claude Code公式 permissions（本文を直接検索）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ブランチ保護は初期設定で管理者に効かない。無料プランは公開リポジトリのみ",
+   "moto": "GitHub公式 protected branches",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "サーバー側の仕組みを変えられる権限がある場合の条件"
+ ],
+ "links": [
+  {
+   "url": "https://zenn.dev/bestaitools/articles/190ce7eb49db96",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/permissions",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/hooks",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://git-scm.com/docs/githooks",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://docs.github.com/en/enterprise-server@latest/pull-requests/reference/working-with-pre-receive-hooks",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-25-push-guard.md",
+   "kekka": "手元のファイルで確かめた"
+  }
+ ],
+ "ugokashita": [
+  "data/tameshi/2026-12-25-push-guard.sh を実行：15行とも記事と記録のとおり",
+  "記事に載っているpre-push hookを抜き出して保存し、実行権限を付けて実行：mainは拒否、別のブランチは通過、--no-verifyは通過",
+  "verify --drafts：NGなし",
+  "390px幅の画像を最後まで目で見た：崩れなし"
+ ],
+ "naoshita": [
+  "「開発者のHatsu氏が12月24日（世界標準時）、」→「開発者のHatsu氏が12月25日、」",
+  "「検証用のリポジトリを毎回新しく作り、mainを更新できる13通りのコマンドを、3つの方法それぞれに対して実行した。」→「mainを更新できる13通りのコマンドを、3つの方法それぞれに対して実行した。前の実行の影響が残らないように、検証用のリポジトリは1回ごとに作り直している。」",
+  "「サーバー側の仕組みは、エージェントの操作では省略できない。」→「サーバー側の仕組みは、設定を変更できる権限をエージェントに与えていない限り、エージェントの操作では省略できない。」"
+ ],
+ "naosu": [],
+ "hitokoto": "いちばん長持ちする記事。実験の形は元の記事に近いので、深さは2点にした。"
+}

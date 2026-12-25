@@ -1,0 +1,92 @@
+{
+ "session": "session_01JW4bkqbVxUmvp5hqoctZFD",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "Claude Codeの開発者チャーニー氏が、仕事の大半をProjectsで行い、目標を伝えて進め方をClaudeに任せているという話。verifyスキルの話だとは題名と2段落目で分かる。",
+  "hikkakari": [
+   "表の「掲載の基準を満たさない記事」が、何の基準なのか分からない"
+  ]
+ },
+ "jijitsu": [
+  {
+   "bun": "仕事の95%をProjectsで行う。米国時間12月23日の投稿",
+   "moto": "The Decoder、explainx",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "不安定なテスト、CIの90%を5分未満、500ミリ秒未満、iOSシミュレータ、Chrome拡張、Docker",
+   "moto": "The Decoder、explainx",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "自分の仕事を最初から最後まで検証できることが重要。verifyスキルを挙げた",
+   "moto": "The Decoder、explainx",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "同名の自作スキルが優先。v2.1.286以降はコミット前の実行を指示。サブディレクトリにも置ける",
+   "moto": "Claude Code公式 skills",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "6種類のうち5種類を検出、数値の間違いは見逃し",
+   "moto": "自分で動かした結果",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "7ページで約1秒",
+   "moto": "data/tameshi/2026-12-25-verify.md",
+   "kekka": "書いた側の記録で確かめた。今は10ページあり、同じ条件では測っていない"
+  },
+  {
+   "bun": "危険度3段階と承認の人数。10月の記事。分類器が判定し、CIの設定は必ず人が見る",
+   "moto": "Anthropic（claude.dev、10月15日）",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://explainx.ai/blog/boris-cherny-how-i-use-claude-code-12-tips-december-2026",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/skills",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://claude.dev/blog/solving-code-review-at-anthropic",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/.claude/skills/verify/SKILL.md",
+   "kekka": "手元のファイルで確かめた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-25-verify.md",
+   "kekka": "手元のファイルで確かめた"
+  }
+ ],
+ "ugokashita": [
+  "リポジトリの写しを6つ作り、記事の表と同じ種類の間違いを1つずつ入れて verify --drafts を実行：5つはNG、数値の「9」→「8」はNGなし。記事のとおり",
+  "verify --drafts：NGなし",
+  "390px幅の画像を最後まで目で見た：崩れなし"
+ ],
+ "naoshita": [
+  "「掲載の基準を満たさない記事を混ぜた」→「技術解説の掲載に必要な調査の段階に達していない記事を混ぜた」"
+ ],
+ "naosu": [],
+ "hitokoto": "道具の見逃しまで自分で確かめて見せたのが強い。"
+}

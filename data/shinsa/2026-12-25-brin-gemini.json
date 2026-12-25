@@ -1,0 +1,88 @@
+{
+ "session": "session_01JW4bkqbVxUmvp5hqoctZFD",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 1,
+  "読んで面白い": 3
+ },
+ "bun": {
+  "boutou": "役職のないGoogle共同創業者のブリン氏が、AIチップの割り当てに強い影響力を持っていると、FTが12月17日に報じた話。",
+  "hikkakari": [
+   "「社内の需要をすべて満たせてはいない」が、誰の説明なのか分からない"
+  ]
+ },
+ "jijitsu": [
+  {
+   "bun": "FTの12月17日の報道。チップの配分がブリン氏を通ることが増え、一部のチームはピチャイ氏を通さず求めている",
+   "moto": "Implicator、Sulat",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "TPUは社内の需要に足りていない",
+   "moto": "Implicator、Reuters",
+   "kekka": "合っている。伝聞だと分かる形に直した"
+  },
+  {
+   "bun": "8月5日：ハサビス氏は会長、カヴクチュオール氏はSVPでピチャイ氏の直属。ブリン氏の名前はない",
+   "moto": "Google公式",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Reutersの8月の報道と、最終権限はカヴクチュオール氏という広報の説明",
+   "moto": "Reuters（The Star）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "議決権はブリン氏25.3%、ペイジ氏27.4%。Class Bは1株10票。社長は2019年まで",
+   "moto": "SEC（2026年4月6日時点の表）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "シャジール氏は6月17日に移籍を発表。チップ削減が最後のきっかけというのは匿名の関係者の話で、本人は触れていない",
+   "moto": "Implicator、Sulat、Reuters",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "TPUが足りないという話の出どころ"
+ ],
+ "links": [
+  {
+   "url": "https://www.implicator.ai/sergey-brin-google-ai-chips-allocation/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://news.sulat.com/2026/12/21/brin-google-ai/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/08/13/exclusive-inside-the-google-executive-moves-that-led-to-its-big-ai-reshuffle",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/06/18/google-gemini-co-lead-noam-shazeer-to-join-ipo-bound-openai",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts：NGなし",
+  "390px幅の画像を最後まで目で見た：崩れなし"
+ ],
+ "naoshita": [
+  "「社内の需要をすべて満たせてはいない。」→「供給は社内の需要に追いついていないと報じられている。」"
+ ],
+ "naosu": [],
+ "hitokoto": "10点で、合格の下限。弱いのは視野の1点で、ほぼGoogleの中の話に留まる。ほかの会社の計算資源の決め方と比べれば強くなる。"
+}

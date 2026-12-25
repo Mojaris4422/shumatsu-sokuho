@@ -1,0 +1,124 @@
+{
+ "session": "session_01JW4bkqbVxUmvp5hqoctZFD",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 1,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "マスク氏が、Grok 4.8として公開するモデルを、予告していた1.7兆パラメータのものから1.8兆パラメータのものに変えたという話。",
+  "hikkakari": [
+   "「今回の投稿に関わる2件に…を加えた3件が、現在の確認対象である」が込み入っていて、何が3件なのか一度で読み取れない"
+  ]
+ },
+ "jijitsu": [
+  {
+   "bun": "12月18日の予告：1.7Tを翌週に4.8、1.8Tを3〜4週間後に4.9、3.6Tは12月24日に訓練開始",
+   "moto": "Digg（投稿の引用）、AICoder",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "12月25日の投稿：1.8Tを4.8に採用、クリスマスの直後に少なくともベータ版、3.6Tは完了まで約20日",
+   "moto": "Digg、GIGAZINE、Apiyi（米国太平洋時間24日14:08＝日本時間25日）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "大きく異なるのは構造である",
+   "moto": "Digg（12月18日の投稿）",
+   "kekka": "1.8Tはデータも大幅に改善したと投稿にある。構造だけが違うように読めたので直した"
+  },
+  {
+   "bun": "410M（4回）が580M並み、計算量は1B相当という試算",
+   "moto": "論文の要旨",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "実験のモデルは最大でも約11億パラメータ",
+   "moto": "論文",
+   "kekka": "幅10で9,830万、幅は34まで、パラメータは幅の2乗に比例、から計算して約11.4億。本文に数字そのものは見つけていない"
+  },
+  {
+   "bun": "NLLは43〜45%の段階で1.7Tの最終値を下回った",
+   "moto": "AICoder",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "3.6Tは大きすぎて効率よく提供できず、teacherと強化学習の評価役に使う。12月22日の投稿",
+   "moto": "Tesla North、Apiyi（日本時間22日）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2025年10月6日のゲームの予告。12月23日時点で出ていない",
+   "moto": "VGC、PC Gamer",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "SpaceXSI（旧xAI）はSpaceXのAI部門。現在はGrok 4.7",
+   "moto": "The Standard、Fortune、GIGAZINE",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "1.8兆パラメータのモデルは訓練データも改善されていること"
+ ],
+ "links": [
+  {
+   "url": "https://digg.com/ai/r31sy0xs",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://digg.com/ai/bygn4od5",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://teslanorth.com/2026/12/22/musk-grok-1-8t-looped-model-training/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://aicoder.com/news/news-20261218-elon-musk-xai-grok-4-8-grok-4-9-3-6t-looped-roadmap",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://help.apiyi.com/en/musk-3-6t-looped-model-training-20-days-status-en.html",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://arxiv.org/html/2604.21106v2",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.thestandard.com.hk/innovation/article/345136/Elon-Musk-renames-SpaceXAI-to-SpaceX-Super-Intelligence",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.videogameschronicle.com/news/elon-musk-says-his-xai-company-will-release-a-great-ai-generated-game-by-the-end-of-2026",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts：NGなし",
+  "390px幅の画像を最後まで目で見た：崩れなし"
+ ],
+ "naoshita": [
+  "「大きく異なるのは構造である。1.8兆パラメータのモデルは、[[looped model]]と呼ばれる構造を採用している。」→「大きく異なるのは、訓練に使ったデータと構造である。データについて、マスク氏は12月18日の投稿で、1.8兆パラメータのモデルでは大幅に改善したと説明していた。そのため、性能の差がすべて構造によるものとは言い切れない。構造の面では、1.8兆パラメータのモデルは[[looped model]]と呼ばれる方式を採用している。」",
+  "「今回の投稿に関わる2件に、2025年10月6日に投稿された「2026年末までに、xAIのゲームスタジオが優れたAI生成ゲームを公開する」という予告を加えた3件が、現在の確認対象である。」→「現在の確認対象は次の3件である。このうち2件は今回の投稿に関わるもので、残る1件は、2025年10月6日に投稿された「2026年末までに、xAIのゲームスタジオが優れたAI生成ゲームを公開する」という予告である。」"
+ ],
+ "naosu": [],
+ "hitokoto": "長持ちが1点。数週間で結果が出る話なので古くなるのは早い。連載の決まりで、点数にかかわらず載せる。"
+}
