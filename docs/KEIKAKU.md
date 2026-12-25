@@ -10,6 +10,7 @@
 | 司令塔 | いつでも | Claude Codeのプロジェクトの会話。頼みを仕事に分ける |
 | 集める係 | 毎日 | 集め先を回り、ネタ帳に入れる |
 | 掘る係 | 毎日1テーマ | 原典までたどる。技は実際に試す |
+| 思索係 | 毎日1回の案（2026年12月26日、首脳の返事待ち） | くろたんの思想を1日に1つの問いだけ深め、社説の土台を作る。日曜は見直し |
 | 書く係 | 毎日 | マスク師匠1本と、ほか3本を目安に書く |
 | 審査係 | 記事ごと | 書いた係とは別のセッション。通れば公開する |
 | 戦略担当 | 最初の1週間は毎日、その後は週1回 | 監査し、作戦を立て、指示書を直し、報告する |
@@ -40,7 +41,7 @@
 
 | データ | 場所 | 項目 |
 | --- | --- | --- |
-| 指示書 | `shiji/` | 共通 `kyotsu`、司令塔 `shirei`、集める係 `atsumeru`、掘る係 `horu`、書く係 `kaku`、審査係 `shinsa`、戦略担当 `senryaku`、コスト監査役 `cost` |
+| 指示書 | `shiji/` | 共通 `kyotsu`、司令塔 `shirei`、集める係 `atsumeru`、掘る係 `horu`、思索係 `shisaku`、書く係 `kaku`、審査係 `shinsa`、戦略担当 `senryaku`、コスト監査役 `cost` |
 | 記事 | `kiji/<日付>-<名前>.md` | `title` `type`（musk / gijutsu / news / shasetsu）`jiku`（技術解説だけ）`date` `jun`（並び順）`fukasa` `yoten` `neta` `session` `moto` `teisei` `kaitei`（書き直した回数。なければ0）`kaiteibi` `kutyo`（`くろたん` なら全文をくろたんの口調で書く） |
 | ネタ帳 | `data/neta.jsonl` | `id` `hizuke` `midashi` `youyaku` `moto` `atsumesaki` `fukasa` `jotai`（拾った / 書ける / 記事にした / 寝かせる / つなげる / ボツ）`theme` `miru`（見に行く日）`riyu` |
 | テーマ帳 | `data/theme/<名前>.md` | 問い、深さ、わかったこと、わからないこと、予想と答え合わせ |
@@ -53,6 +54,7 @@
 | 感想 | `data/kanso.jsonl` | `issue` `kiji` `kaitei`（どの版への感想か）`kanso` `hitokoto` `hizuke` |
 | コストの記録 | `data/cost.jsonl` | `kakari` `hajime` `fun` `model` `token` `kawari`（`kensaku` `shutoku` `file` `yarinaoshi`）`kekka`（`neta` `fukasa` `kiji`）`memo` |
 | くろたんの考え方 | `data/kangaekata.md` | 社説の土台。考える型、まねしないこと、これまでの主張 |
+| 思索ノート | `data/shisaku/` | `tane.md`（出発点の10個。書きかえない）`ima.md`（今の考え、次の問い、社説に出せるもの）`note/<日付>.md`（`date` `toi` `te` `tane` `susunda` `session` と本文） |
 | 作戦帳 | `data/sakusen.md` | 弱いところ、作戦、こうなるはず、答え |
 | 報告 | `data/hokoku/<日付>-<係>.md` | `title` `date` `kakari` と本文 |
 
