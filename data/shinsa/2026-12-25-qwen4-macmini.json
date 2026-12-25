@@ -1,0 +1,130 @@
+{
+ "session": "session_01JW4bkrUb1MXD2LcR3ubQnk",
+ "hizuke": "2026-12-25",
+ "yukisaki": "つなげる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 1,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "Alibabaが12月4日に無償公開したAIモデル「Qwen4-35B-A3B」が、自分のパソコンの中だけで動かせるという話。必要なメモリと導入の手順を整理する記事だと、次の段落で分かる。",
+  "hikkakari": [
+   "「これまでの測定値から21〜27GB」の21GBが、それより前のどこにも出てこない",
+   "24GBの機種で報告が分かれている理由（使った版と機種の違い）が書かれていない"
+  ]
+ },
+ "jijitsu": [
+  {
+   "bun": "前回の審査で確かめた、公開日、構造、表の8つの値、321MB、23.7GB、Berton氏の例、65点と25点",
+   "moto": "前回と同じ元",
+   "kekka": "合っている。前回から変わっていない"
+  },
+  {
+   "bun": "差の一部がMTPによる可能性、別のサーバーの14.3GB、表のSSD移動",
+   "moto": "ModelFit",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Splashで毎秒147.8トークン。別のモデルも併用",
+   "moto": "ModelFit",
+   "kekka": "数字は合っている。元は、別のモデルを指定して動かしたが記録に名前が出ていない、としているので「併用する設定」に直した"
+  },
+  {
+   "bun": "Ollamaは0.40.21以降、使用量は約24GB、100% GPU",
+   "moto": "Flavio Copes氏",
+   "kekka": "合っている。Saffari氏は0.40.23以降を勧めているので足した"
+  },
+  {
+   "bun": "約35〜37GBのダウンロード",
+   "moto": "Flavio Copes氏、LLMCheck",
+   "kekka": "合っている。既定の版が35GB、GGUF版が37GB"
+  },
+  {
+   "bun": "21〜27GB",
+   "moto": "Omid Saffari氏、DEV Community、ModelFit",
+   "kekka": "下限は最も小さい4ビット版の約20.5GB。どの版の数字かが分かるように直した"
+  },
+  {
+   "bun": "24GBのMac miniで毎秒42〜51トークン",
+   "moto": "Omid Saffari氏",
+   "kekka": "合っている。M5 Proでの報告。同じ元に、M6では読み込めなかった例もあるので足した"
+  },
+  {
+   "bun": "LLMCheckは24GBを対応機種に含めていない",
+   "moto": "LLMCheckの対応表と解説記事",
+   "kekka": "対応表は合っている。解説記事は、読み込めるが余裕がほとんどないとしているので足した"
+  },
+  {
+   "bun": "sysctlのコマンドで約28GBに上げる。残りは4GBほど",
+   "moto": "LLMCheck",
+   "kekka": "合っている。残りの4GBは32GBからの引き算。再起動で元に戻ることを足した"
+  },
+  {
+   "bun": "SSD N-gram Offloadの設定",
+   "moto": "LLMCheck",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "24GBの報告に使われた版と機種",
+  "上限の変更が再起動で元に戻ること"
+ ],
+ "links": [
+  {
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://modelfit.io/blog/mac-mini-48gb-local-llm-benchmark-qwen4-moe-vs-dense/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://lucaberton.com/blog/qwen4-35b-mac-mini-48gb-ollama-ci-runner/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://dev.to/aiexplore369zoho/qwen4-35b-a3b-on-a-mac-a-35-gb-local-llm-that-keeps-24-gb-in-ram-and-runs-at-65-to-72-tokens-a-40j6",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/models/qwen4-35b-a3b/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://llmcheck.net/can-i-run/qwen4-35b-a3b/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.entagl.com/blog/ai-models-december-2026-gpt-6-3-claude-fable-gemini-neon",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://flaviocopes.com/qwen4-35b-a3b/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://llmcheck.net/blog/qwen4-35b-a3b-mac-ollama-omlx-lm-studio/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://omidsaffari.com/blog/run-qwen4-35b-a3b-locally",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "Macがないので、測定も、ollama と sysctl のコマンドも動かしていない。元の記事に書かれていることだけを確かめた",
+  "verify --drafts：NGなし"
+ ],
+ "naoshita": [
+  "「Splashでは生成を補助する別の小さなモデルも併用しており、設定が異なるため」→「Splashは生成を補助する別のモデルを併用する設定で動かしており、条件が異なるため」",
+  "「そのまま対話を始められる。別のターミナルで」→「そのまま対話を始められる。バージョン0.40.23では、Macでのメモリ使用量が34.5GBから24.3GBに減ったとされるので、できればこれ以降に更新しておきたい。別のターミナルで」",
+  "「4ビット版を動かすには、モデルだけで21〜27GB程度が必要になると考えられる。」→「4ビット版を動かすには、モデルだけで24〜27GB程度が必要になると考えられる。4ビット版の中で最も小さいものでも、約20.5GBを使う。」",
+  "「llama.cppを使ってMac miniで毎秒42〜51トークンで動いたという報告がある一方、LLMCheckは対応機種に含めていない。」→「Omid Saffari氏のまとめでは、最も小さい4ビット版をllama.cppで動かし、M5 Proを搭載したMac miniで毎秒42〜51トークンが出たという報告がある一方、M6のMac miniではメモリ不足で読み込めなかった例もある。LLMCheckは対応表で24GBの機種を対象外とし、解説記事でも、読み込めたとしてもmacOSや長い文書に使う分がほとんど残らないとしている。」",
+  "「この設定では、macOSと他のアプリに残るメモリが4GBほどになる。」→「この設定は再起動すると元に戻る。設定中は、macOSと他のアプリに残るメモリが4GBほどになる。」"
+ ],
+ "naosu": [],
+ "hitokoto": "再審査。前回の6点はすべて直り、事実と文章の関門は通った。点数は9点のまま。自分たちの測定がなく、特定のモデルと版の数字が中心なので、長持ちは1点。全部2点の10点で通さない決まりにも照らし、単独では載せず、手元で動くモデルの似たネタとつなげて1本にする。"
+}
