@@ -1,17 +1,17 @@
-{"id":"looped-model","go":"looped model","gengo":"looped transformer / looped language model、depth-recurrent transformer","yomi":"るーぷど","imi":"同じ層のかたまりを、1回の順伝播の中で何度も回すTransformer。層を増やさずに実効の深さを稼ぐ。ユニークなパラメータは減るが、計算量は回した分だけかかる。","moto":"https://arxiv.org/html/2604.21106v2"}
-{"id":"parameter","go":"パラメータ","gengo":"parameter","imi":"学習で決まるモデルの重みの数。Tは兆（trillion）、Mは百万（million）。[[looped model]]では同じ重みを何度も使うので、パラメータ数だけ見ても計算量は分からない。"}
-{"id":"rl","go":"RL","gengo":"reinforcement learning、強化学習","yomi":"あーるえる","imi":"事前学習を終えたモデルに、課題を解かせて報酬で伸ばす工程。採点役（評価役）の質が効く。"}
-{"id":"teacher","go":"teacher","gengo":"teacher model、教師モデル","yomi":"てぃーちゃー","imi":"出力を手本にして、別のモデル（student）を鍛えるための大きいモデル。この手法が蒸留（distillation）。"}
-{"id":"nll","go":"NLL","gengo":"negative log-likelihood、負の対数尤度","yomi":"えぬえるえる","imi":"次に来るトークンをどれだけ外したかを測る損失。低いほどいい。事前学習の途中経過を見る数字で、製品としての賢さとは別。"}
-{"id":"tpu","go":"TPU","gengo":"Tensor Processing Unit","yomi":"てぃーぴーゆー","imi":"GoogleのAI用チップ。社内のモデル訓練に使うほか、外部にも貸している。"}
-{"id":"rsi","go":"再帰的自己改善","gengo":"recursive self-improvement、RSI","yomi":"さいきてき","imi":"AIがAIの研究開発を進め、その成果がさらに次の研究開発を速める状態。"}
-{"id":"class-b","go":"Class B株","gengo":"Class B common stock","yomi":"くらすびー","imi":"Alphabetの種類株。Class Aの議決権が1株1票なのに対し、1株10票。創業者の議決権が持ち株の割合より大きくなる仕組み。","moto":"https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"}
-{"id":"aa-index","go":"Artificial Analysis Intelligence Index","gengo":"AA Index","yomi":"あーてぃふぃしゃる","imi":"複数のベンチマークを束ねた総合点。独立系のArtificial Analysisが出す。中身の試験が版ごとに入れかわるので、版をまたいだ点の比較はできない。2026年12月18日にv5.1が出て、平均で約3点下がった。","moto":"https://artificialanalysis.ai/models"}
-{"id":"skill","go":"スキル","gengo":"skill、SKILL.md","yomi":"すきる","imi":"Claude Codeに手順を覚えさせる入れ物。`.claude/skills/<名前>/SKILL.md` に置く。説明文を見て、Claudeが必要なときに自分で読み込む。","moto":"https://code.claude.com/docs/en/skills"}
-{"id":"projects","go":"Projects","gengo":"Claude Code Projects","yomi":"ぷろじぇくつ","imi":"Claude Codeのクラウド側の機能。ゴールを渡すと、Claudeが仕事を分けて並行に進め、必要なときだけ人に聞く。"}
-{"id":"hook","go":"PreToolUse hook","gengo":"hooks","yomi":"ぷりつーるゆーず","imi":"Claude Codeがツールを動かす直前に割り込む自作スクリプト。JSONを標準入力で受け取り、終了コード2で止める。","moto":"https://code.claude.com/docs/en/hooks"}
-{"id":"pre-push","go":"pre-push hook","gengo":"git hooks: pre-push","yomi":"ぷりぷっしゅ","imi":"`git push` のとき手元で動くGitのフック。実際に更新される行き先のrefを標準入力で受け取る。`--no-verify` で飛ばせる。","moto":"https://git-scm.com/docs/githooks"}
-{"id":"pre-receive","go":"pre-receive hook","gengo":"git hooks: pre-receive","yomi":"ぷりれしーぶ","imi":"受け取る側のサーバーで、refを更新する直前に動くGitのフック。手元からは飛ばせない。","moto":"https://git-scm.com/docs/githooks"}
-{"id":"branch-protection","go":"ブランチ保護","gengo":"protected branches","yomi":"ぶらんちほご","imi":"GitHubの側で、ブランチへの直接pushや強制pushを断る設定。初期設定では管理者に効かない。","moto":"https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"}
-{"id":"ci","go":"CI","gengo":"continuous integration","yomi":"しーあい","imi":"変更のたびに、テストや検査をサーバー側で自動で回す仕組み。"}
-{"id":"auto-mode","go":"auto mode","gengo":"Claude Code auto mode","yomi":"おーともーど","imi":"人の許可のかわりに、別の分類モデルがツール呼び出しを1回ずつ審査する動かし方。","moto":"https://code.claude.com/docs/en/permissions"}
+{"id": "looped-model", "go": "looped model", "gengo": "looped transformer / looped language model、depth-recurrent transformer", "yomi": "るーぷど", "imi": "同じ層のかたまりを、1回の順伝播の中で何度も回すTransformer。層を増やさずに実効の深さを稼ぐ。ユニークなパラメータは減るが、計算量は回した分だけかかる。", "moto": "https://arxiv.org/html/2604.21106v2"}
+{"id": "parameter", "go": "パラメータ", "gengo": "parameter", "imi": "学習で決まるモデルの重みの数。Tは兆（trillion）、Mは百万（million）。[[looped model]]では同じ重みを何度も使うので、パラメータ数だけ見ても計算量は分からない。"}
+{"id": "rl", "go": "RL", "gengo": "reinforcement learning、強化学習", "yomi": "あーるえる", "imi": "事前学習を終えたモデルに、課題を解かせて報酬で伸ばす工程。採点役（評価役）の質が効く。"}
+{"id": "teacher", "go": "teacher", "gengo": "teacher model、教師モデル", "yomi": "てぃーちゃー", "imi": "出力を手本にして、別のモデル（student）を鍛えるための大きいモデル。この手法が蒸留（distillation）。"}
+{"id": "nll", "go": "NLL", "gengo": "negative log-likelihood、負の対数尤度", "yomi": "えぬえるえる", "imi": "次に来るトークンをどれだけ外したかを測る損失。低いほどいい。事前学習の途中経過を見る数字で、製品としての賢さとは別。"}
+{"id": "tpu", "go": "TPU", "gengo": "Tensor Processing Unit", "yomi": "てぃーぴーゆー", "imi": "GoogleのAI用チップ。社内のモデル訓練に使うほか、外部にも貸している。"}
+{"id": "rsi", "go": "再帰的自己改善", "gengo": "recursive self-improvement、RSI", "yomi": "さいきてき", "imi": "AIがAIの研究開発を進め、その成果がさらに次の研究開発を速める状態。"}
+{"id": "class-b", "go": "Class B株", "gengo": "Class B common stock", "yomi": "くらすびー", "imi": "Alphabetの種類株。Class Aの議決権が1株1票なのに対し、1株10票。創業者の議決権が持ち株の割合より大きくなる仕組み。", "moto": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"}
+{"id": "aa-index", "go": "Artificial Analysis Intelligence Index", "gengo": "AA Index", "yomi": "あーてぃふぃしゃる", "imi": "複数のベンチマークを束ねた総合点。独立系のArtificial Analysisが出す。中身の試験が版ごとに入れかわるので、版をまたいだ点の比較はできない。2026年12月18日にv5.1が出て、平均で約3点下がった。", "moto": "https://minerka.com/stories/aa-intelligence-index-v5-1/"}
+{"id": "skill", "go": "スキル", "gengo": "skill、SKILL.md", "yomi": "すきる", "imi": "Claude Codeに手順を覚えさせる入れ物。`.claude/skills/<名前>/SKILL.md` に置く。説明文を見て、Claudeが必要なときに自分で読み込む。", "moto": "https://code.claude.com/docs/en/skills"}
+{"id": "projects", "go": "Projects", "gengo": "Claude Code Projects", "yomi": "ぷろじぇくつ", "imi": "Claude Codeのクラウド側の機能。ゴールを渡すと、Claudeが仕事を分けて並行に進め、必要なときだけ人に聞く。"}
+{"id": "hook", "go": "PreToolUse hook", "gengo": "hooks", "yomi": "ぷりつーるゆーず", "imi": "Claude Codeがツールを動かす直前に割り込む自作スクリプト。JSONを標準入力で受け取り、終了コード2で止める。", "moto": "https://code.claude.com/docs/en/hooks"}
+{"id": "pre-push", "go": "pre-push hook", "gengo": "git hooks: pre-push", "yomi": "ぷりぷっしゅ", "imi": "`git push` のとき手元で動くGitのフック。実際に更新される行き先のrefを標準入力で受け取る。`--no-verify` で飛ばせる。", "moto": "https://git-scm.com/docs/githooks"}
+{"id": "pre-receive", "go": "pre-receive hook", "gengo": "git hooks: pre-receive", "yomi": "ぷりれしーぶ", "imi": "受け取る側のサーバーで、refを更新する直前に動くGitのフック。手元からは飛ばせない。", "moto": "https://git-scm.com/docs/githooks"}
+{"id": "branch-protection", "go": "ブランチ保護", "gengo": "protected branches", "yomi": "ぶらんちほご", "imi": "GitHubの側で、ブランチへの直接pushや強制pushを断る設定。初期設定では管理者に効かない。", "moto": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"}
+{"id": "ci", "go": "CI", "gengo": "continuous integration", "yomi": "しーあい", "imi": "変更のたびに、テストや検査をサーバー側で自動で回す仕組み。"}
+{"id": "auto-mode", "go": "auto mode", "gengo": "Claude Code auto mode", "yomi": "おーともーど", "imi": "人の許可のかわりに、別の分類モデルがツール呼び出しを1回ずつ審査する動かし方。", "moto": "https://code.claude.com/docs/en/permissions"}
