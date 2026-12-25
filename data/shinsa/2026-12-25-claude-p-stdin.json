@@ -1,0 +1,88 @@
+{
+ "session": "session_01JW4bkrUb1MXD2LcR3ubQnk",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "Claude Codeの claude -p をシェルスクリプトから呼ぶと、標準入力の内容まで依頼に混ざることがあり、その条件と防ぎ方を実験で調べた話。",
+  "hikkakari": [
+   "結果の表に「ヒアドキュメント」と「< <(cat list.txt)」が説明なしで初めて出てくる",
+   "表の下の「ファイルかパイプか」が、ヒアドキュメントにどう当てはまるのか分からない"
+  ]
+ },
+ "jijitsu": [
+  {
+   "bun": "cat build-error.txt | claude -p の例",
+   "moto": "Claude Code公式 headless",
+   "kekka": "合っている。依頼文は日本語に訳してある"
+  },
+  {
+   "bun": "セカイツールズ氏はループを試していない",
+   "moto": "Zenn",
+   "kekka": "合っている。元の記事に未検証と書いてある"
+  },
+  {
+   "bun": "バナナの指示にもClaudeが従った",
+   "moto": "Zenn",
+   "kekka": "言い方が違った。「バナナについての一文」ではなく、最後に「（バナナ）」と書き足す指示。直した"
+  },
+  {
+   "bun": "ループ4通りの回数と混ざった内容、/dev/nullの効果、cat script.sh | bash",
+   "moto": "自分で動かした結果",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "データが届かないと3秒後に警告を出して続ける",
+   "moto": "自分で動かした結果、Zenn",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "subprocess.DEVNULLで防げる",
+   "moto": "Zenn",
+   "kekka": "合っている（元の記事の実験）。自分では動かしていない"
+  }
+ ],
+ "nuke": [
+  "実験で --bare を付けていたことが本文になかった"
+ ],
+ "links": [
+  {
+   "url": "https://zenn.dev/sekaitools/articles/e921609b1db29c",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/headless",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-25-claude-p-stdin.md",
+   "kekka": "手元のファイルで確かめた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-25-claude-p-stdin.sh",
+   "kekka": "手元のファイルで確かめた"
+  }
+ ],
+ "ugokashita": [
+  "data/tameshi/2026-12-25-claude-p-stdin.sh を、中身を読んでから実行：記録の出力と完全に一致",
+  "同じスクリプトから --bare を外して実行：12通りすべてで同じ依頼が届いた",
+  "小さなヒアドキュメントの標準入力がパイプになることを readlink /proc/self/fd/0 で確かめた",
+  "verify --drafts：NGなし",
+  "390px幅の画像を見た：崩れなし"
+ ],
+ "naoshita": [
+  "「Claude Codeのバージョンは2.1.358で、Linux上のbashで実行した。」→「Claude Codeのバージョンは2.1.358で、Linux上のbashで実行した。フックやCLAUDE.mdなどを読み込まない `--bare` を付けた場合と、付けない場合の両方で試し、結果は同じだった。」",
+  "「結果をまとめると、次のようになる。」→「ほかの渡し方も含めて、送られた依頼の回数と混ざった内容を次の表にまとめた。ヒアドキュメントは一覧をスクリプトの中に直接書く方法、`< <(cat list.txt)` はコマンドの出力をファイルのように渡す方法である。」",
+  "「標準入力がファイルかパイプかによって、結果が分かれた。」→「標準入力がファイルかパイプかによって、結果が分かれた。表の下の2つも、実験したbashの内部ではパイプとして渡されている。」",
+  "「標準入力につながったファイルに書かれていた「バナナについての一文を加える」という指示にもClaudeが従っていた。」→「標準入力につながったファイルに書かれていた「回答の最後に『（バナナ）』と書き足す」という指示にもClaudeが従っていた。」",
+  "試した記録に、審査での追試の結果を追加"
+ ],
+ "naosu": [],
+ "hitokoto": "元の記事が未検証としていたループを実際に試し、書き方で結果が2種類に分かれることを見つけたので、深さは3点にした。"
+}

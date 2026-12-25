@@ -1,0 +1,120 @@
+{
+ "session": "session_01JW4bkrUb1MXD2LcR3ubQnk",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 1,
+  "視野が広がる": 3,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "AnthropicとOpenAIが12月5日、未公開のAIモデルを試験する中で、インターネットの暗号の一部に数学的な弱点を見つけたと発表した話。",
+  "hikkakari": [
+   "OpenSSHの「PQCを組み合わせた方式」が、何と組み合わせたものか分からない"
+  ]
+ },
+ "jijitsu": [
+  {
+   "bun": "12月5日の共同声明、未公開モデルの試験中に別々に発見、差し迫った脅威ではない",
+   "moto": "Anthropic 共同声明",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "移行の完了を「数年先」から2027年前半に早めた",
+   "moto": "Anthropic 共同声明",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "弱点は以前から存在、NISTのPQC標準に影響なし、格子暗号の論文とは無関係",
+   "moto": "Anthropic 共同声明",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "9社の共同声明",
+   "moto": "Anthropic 9社の声明、PostQuantum.com",
+   "kekka": "合っている。PQC SecurityはMetaを除く8社を挙げているが、声明そのものは9社"
+  },
+  {
+   "bun": "NSAが12月2日に、国の安全保障に関わるシステムの管理者へ加速を求めた",
+   "moto": "PostQuantum.com、PQC Security",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "楕円曲線暗号を現実的に解読できる公開の証拠はない",
+   "moto": "Symbolic Software",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "暗号資産が売られた",
+   "moto": "TechCrunch",
+   "kekka": "売られたことは合っている。「発表の前後」という時期は元にないので消した"
+  },
+  {
+   "bun": "70%以上、30%超、PQC証明書は2027年の初め",
+   "moto": "Cloudflare",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "OpenSSHは10.0からPQCを標準で使用",
+   "moto": "OpenSSH公式",
+   "kekka": "間違い。標準になったのは9.0（2022年4月）。10.0はML-KEMの方式への切り替え。直した"
+  },
+  {
+   "bun": "10.1以降は警告を表示、X25519MLKEM768とTLS 1.3",
+   "moto": "OpenSSH公式、Cloudflare",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://pqc-security.org/articles/nsa-december-2026-post-quantum-advisory-elliptic-curves",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://postquantum.com/security-pqc/nsa-post-quantum-advisory/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://symbolic.software/blog/2026-12-02-post-quantum-transition/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://blog.cloudflare.com/pq-your-domain/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.openssh.org/pq.html",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.qusecure.com/has-ai-broken-encryption/",
+   "kekka": "WebFetchで開けた（用語帳の元）"
+  }
+ ],
+ "ugokashita": [
+  "ssh -Q kex | grep -E 'mlkem|sntrup' をOpenSSH 9.6で実行：sntrup761x25519-sha512で始まる名前が出た。10.0より前でも対応していることが分かる",
+  "verify --drafts：NGなし",
+  "390px幅の画像を見た：崩れなし"
+ ],
+ "naoshita": [
+  "「OpenSSHは、2025年4月に公開されたバージョン10.0から、PQCを組み合わせた方式を標準で使用する。」→「OpenSSHは、2022年4月に公開されたバージョン9.0から、従来の方式とPQCを組み合わせた鍵の共有を標準で使用している。2025年4月のバージョン10.0からは、NISTの標準である「ML-KEM」を組み合わせた方式が標準になった。」",
+  "「TechCrunchによると、発表の前後には、AIを使った攻撃を警戒してビットコインなどの暗号資産が売られる場面もあったが、暗号資産への具体的な影響は示されていない。」→「TechCrunchによると、AIを使った攻撃への警戒からビットコインなどの暗号資産が広く売られたが、暗号資産が実際に影響を受けるかどうかは示されていない。」"
+ ],
+ "naosu": [],
+ "hitokoto": "10点ちょうど。弱いのは長持ちで、弱点の中身が公表されれば書き直しになる。声明、勧告、移行の状況、手元の確認までつながっているので視野は3点にした。"
+}

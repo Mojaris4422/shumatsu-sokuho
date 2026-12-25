@@ -1,5 +1,5 @@
 {"id": "looped-model", "go": "looped model", "gengo": "looped transformer / looped language model、depth-recurrent transformer", "yomi": "るーぷど", "imi": "同じ層のかたまりを、1回の順伝播の中で何度も回すTransformer。層を増やさずに実効の深さを稼ぐ。ユニークなパラメータは減るが、計算量は回した分だけかかる。", "moto": "https://arxiv.org/html/2604.21106v2"}
-{"id": "parameter", "go": "パラメータ", "gengo": "parameter", "imi": "学習で決まるモデルの重みの数。Tは兆（trillion）、Mは百万（million）。[[looped model]]では同じ重みを何度も使うので、パラメータ数だけ見ても計算量は分からない。"}
+{"id": "parameter", "go": "パラメータ", "gengo": "parameter", "imi": "学習で決まるモデルの重みの数。Tは兆（trillion）、Bは10億（billion）、Mは百万（million）。[[looped model]]では同じ重みを何度も使うので、パラメータ数だけ見ても計算量は分からない。"}
 {"id": "rl", "go": "RL", "gengo": "reinforcement learning、強化学習", "yomi": "あーるえる", "imi": "事前学習を終えたモデルに、課題を解かせて報酬で伸ばす工程。採点役（評価役）の質が効く。"}
 {"id": "teacher", "go": "teacher", "gengo": "teacher model、教師モデル", "yomi": "てぃーちゃー", "imi": "出力を手本にして、別のモデル（student）を鍛えるための大きいモデル。この手法が蒸留（distillation）。"}
 {"id": "nll", "go": "NLL", "gengo": "negative log-likelihood、負の対数尤度", "yomi": "えぬえるえる", "imi": "次に来るトークンをどれだけ外したかを測る損失。低いほどいい。事前学習の途中経過を見る数字で、製品としての賢さとは別。"}
