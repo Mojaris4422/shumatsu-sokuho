@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const REPO = 'https://github.com/Mojaris4422/shumatsu-sokuho';
-export const TYPES = { musk: '今日のマスク師匠', gijutsu: '技術解説', news: 'ニュース' };
+export const TYPES = { musk: '今日のマスク師匠', gijutsu: '技術解説', news: 'ニュース', shasetsu: '社説' };
 export const DEPTH = { 1: '拾った', 2: '確かめた', 3: 'つながった', 4: '試した' };
 const p = (...a) => path.join(ROOT, ...a);
 

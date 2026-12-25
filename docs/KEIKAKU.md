@@ -41,7 +41,7 @@
 | データ | 場所 | 項目 |
 | --- | --- | --- |
 | 指示書 | `shiji/` | 共通 `kyotsu`、司令塔 `shirei`、集める係 `atsumeru`、掘る係 `horu`、書く係 `kaku`、審査係 `shinsa`、戦略担当 `senryaku`、コスト監査役 `cost` |
-| 記事 | `kiji/<日付>-<名前>.md` | `title` `type`（musk / gijutsu / news）`jiku`（技術解説だけ）`date` `jun`（並び順）`fukasa` `yoten` `neta` `session` `moto` `teisei` `kaitei`（書き直した回数。なければ0）`kaiteibi` |
+| 記事 | `kiji/<日付>-<名前>.md` | `title` `type`（musk / gijutsu / news / shasetsu）`jiku`（技術解説だけ）`date` `jun`（並び順）`fukasa` `yoten` `neta` `session` `moto` `teisei` `kaitei`（書き直した回数。なければ0）`kaiteibi` `kutyo`（`くろたん` なら全文をくろたんの口調で書く） |
 | ネタ帳 | `data/neta.jsonl` | `id` `hizuke` `midashi` `youyaku` `moto` `atsumesaki` `fukasa` `jotai`（拾った / 書ける / 記事にした / 寝かせる / つなげる / ボツ）`theme` `miru`（見に行く日）`riyu` |
 | テーマ帳 | `data/theme/<名前>.md` | 問い、深さ、わかったこと、わからないこと、予想と答え合わせ |
 | 集め先台帳 | `data/atsumesaki.jsonl` | `id` `namae` `url` `jotai`（採用 / 候補 / 外した / 読めない / 未確認）`yomikata` `hajime` `keiro`（どこから見つけたか）`kigen`（候補の期限） |
@@ -52,6 +52,7 @@
 | 審査の記録 | `data/shinsa/<記事>.json` | `session` `hizuke` `yukisaki` `ten`（5項目）`bun`（`boutou` `hikkakari`。文章の関門）`jijitsu`（確かめた文と元）`nuke` `links` `ugokashita` `naoshita` `naosu` `hitokoto` |
 | 感想 | `data/kanso.jsonl` | `issue` `kiji` `kaitei`（どの版への感想か）`kanso` `hitokoto` `hizuke` |
 | コストの記録 | `data/cost.jsonl` | `kakari` `hajime` `fun` `model` `token` `kawari`（`kensaku` `shutoku` `file` `yarinaoshi`）`kekka`（`neta` `fukasa` `kiji`）`memo` |
+| くろたんの考え方 | `data/kangaekata.md` | 社説の土台。考える型、まねしないこと、これまでの主張 |
 | 作戦帳 | `data/sakusen.md` | 弱いところ、作戦、こうなるはず、答え |
 | 報告 | `data/hokoku/<日付>-<係>.md` | `title` `date` `kakari` と本文 |
 

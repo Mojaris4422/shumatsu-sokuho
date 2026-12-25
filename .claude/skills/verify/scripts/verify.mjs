@@ -41,18 +41,21 @@ for (const k of data.kiji) {
   if (m.type && !TYPES[m.type]) ng.push(`${k.file}: type「${m.type}」は使えない`);
   if (m.type === 'gijutsu' && !(m.fukasa >= 3)) ng.push(`${k.file}: 技術解説なのに深さが${m.fukasa}`);
   if (m.type === 'gijutsu' && !has(m.jiku)) ng.push(`${k.file}: 技術解説なのに jiku がない`);
+  if (m.type === 'shasetsu' && !(m.fukasa >= 3)) ng.push(`${k.file}: 社説なのに深さが${m.fukasa}`);
   if (m.type === 'news' && !(m.fukasa >= 2)) ng.push(`${k.file}: ニュースなのに深さが${m.fukasa}`);
   for (const s of m.moto || []) if (!has(s.t) || !/^https?:\/\//.test(s.url || '')) ng.push(`${k.file}: moto に見出しかURLの抜け`);
   for (const n of m.neta || []) if (!netaIds.has(n)) ng.push(`${k.file}: ネタ帳に ${n} がない`);
   // 文体のうち、機械で分かるものだけを見る（docs/BUNTAI.md）
   const [honbun, hitokoto] = k.body.replace(/```[\s\S]*?```/g, '').split('## くろたんのひとこと');
-  if (hitokoto === undefined) ng.push(`${k.file}: 「くろたんのひとこと」がない`);
+  const kuro = m.kutyo === 'くろたん'; // 全文をくろたんの口調で書く記事
+  if (kuro && m.type === 'news') ng.push(`${k.file}: ニュースは「だ・である」で書く`);
+  if (!kuro && hitokoto === undefined) ng.push(`${k.file}: 「くろたんのひとこと」がない`);
   for (const [re, why] of [
     [/[^。\n]*(?:だよ|だね|よね|かな|でね|の？|よ？)[。？\n][^\n]*/, '本文に話し言葉がある'],
     [/[^。\n]*師匠[^。\n]*/, '本文に「師匠」がある'],
     [/[^。\n]*(?:私を作った|読めなかった|読めていない|直接読めず)[^。\n]*/, '本文に作業の事情か断り書きがある'],
     [/(?:^|。)(?:理由は|答えは)、[^。\n]*/m, '「理由は、」「答えは、」で始まる文がある'],
-  ]) { const hit = honbun.match(re); if (hit) ng.push(`${k.file}: ${why} → ${hit[0].trim().slice(0, 40)}`); }
+  ].slice(kuro ? 1 : 0)) { const hit = honbun.match(re); if (hit) ng.push(`${k.file}: ${why} → ${hit[0].trim().slice(0, 40)}`); }
   if (k.shinsa) {
     for (const f of ['session', 'hizuke', 'yukisaki', 'ten', 'jijitsu', 'links', 'bun']) if (!has(k.shinsa[f])) ng.push(`data/shinsa/${k.slug}.json: ${f} がない`);
     if (k.shinsa.session === m.session) ng.push(`${k.file}: 書いたセッションと審査したセッションが同じ`);
