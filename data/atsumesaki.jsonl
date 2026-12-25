@@ -1,0 +1,18 @@
+{"id": "simonw", "namae": "Simon Willison", "url": "https://simonwillison.net/atom/everything/", "jotai": "採用", "yomikata": "WebFetchで更新一覧が読める", "hajime": "2026-12-25"}
+{"id": "zenn-claudecode", "namae": "Zenn「Claude Code」トピック", "url": "https://zenn.dev/topics/claudecode/feed", "jotai": "採用", "yomikata": "WebFetchで更新一覧が読める。個人の記事が多いので、使う前に自分で試す", "hajime": "2026-12-25"}
+{"id": "anthropic-news", "namae": "Anthropic公式発表", "url": "https://www.anthropic.com/news", "jotai": "採用", "yomikata": "WebFetchでもcurlでも読める", "hajime": "2026-12-25"}
+{"id": "claude-docs", "namae": "Claude Codeの公式文書", "url": "https://code.claude.com/docs/en/skills", "jotai": "採用", "yomikata": "WebFetchで読める。長いページはoffsetで続きを読む", "hajime": "2026-12-25"}
+{"id": "claude-dev", "namae": "Anthropicの技術ブログ claude.dev", "url": "https://claude.dev/blog/solving-code-review-at-anthropic", "jotai": "採用", "yomikata": "WebFetchで読める", "hajime": "2026-12-25", "keiro": "Boris Chernyのエッセイのリンク先"}
+{"id": "borischerny", "namae": "Boris Chernyのサイト", "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html", "jotai": "採用", "yomikata": "WebFetchで読める", "hajime": "2026-12-25", "keiro": "Simon Willisonの引用"}
+{"id": "bcherny-x", "namae": "Boris ChernyのX", "url": "https://x.com/bcherny", "jotai": "読めない", "yomikata": "XはWebFetchもcurlも不可。引用した記事で補う", "hajime": "2026-12-25"}
+{"id": "catwu", "namae": "Cat Wu", "url": "https://x.com/_catwu", "jotai": "読めない", "yomikata": "発信の場所をまだ確かめていない。本人の投稿を引用した記事を探すところから", "hajime": "2026-12-25", "mikakunin": true}
+{"id": "thariq", "namae": "Thariq Shihipar", "url": "https://x.com/trq212", "jotai": "読めない", "yomikata": "発信の場所をまだ確かめていない。本人の投稿を引用した記事を探すところから", "hajime": "2026-12-25", "mikakunin": true}
+{"id": "openai-news", "namae": "OpenAI公式発表", "url": "https://openai.com/news/", "jotai": "未確認", "yomikata": "curlは通信制限で不可。次の回でWebFetchを試す", "hajime": "2026-12-25"}
+{"id": "google-blog", "namae": "Google公式ブログ", "url": "https://blog.google/", "jotai": "採用", "yomikata": "個別の記事はWebFetchで読めた。一覧は次の回で試す", "hajime": "2026-12-25"}
+{"id": "digg-ai", "namae": "Digg AI", "url": "https://digg.com/ai/bygn4od5", "jotai": "候補", "yomikata": "Xの投稿をほぼそのまま引用するので、読めないXの代わりになる", "hajime": "2026-12-25", "kigen": "2027-01-08"}
+{"id": "aicoder", "namae": "AICoder", "url": "https://aicoder.com/news/news-20261218-elon-musk-xai-grok-4-8-grok-4-9-3-6t-looped-roadmap", "jotai": "候補", "yomikata": "WebFetchで読める。AIが下書きした記事なので、別の元と必ず突き合わせる", "hajime": "2026-12-25", "kigen": "2027-01-08"}
+{"id": "sulat", "namae": "Sulat", "url": "https://news.sulat.com/2026/12/21/brin-google-ai/", "jotai": "候補", "yomikata": "WebFetchで読める。どの主張がどの報道かを分けて書く", "hajime": "2026-12-25", "kigen": "2027-01-08"}
+{"id": "minerka", "namae": "Minerka", "url": "https://minerka.com/stories/aa-intelligence-index-v5-1/", "jotai": "候補", "yomikata": "ベンチマークの版の変わり目を追っている", "hajime": "2026-12-25", "kigen": "2027-01-08", "keiro": "AA Indexの確認中に見つけた"}
+{"id": "gigazine", "namae": "GIGAZINE", "url": "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/", "jotai": "候補", "yomikata": "Xの投稿を埋めこみで引用する", "hajime": "2026-12-25", "kigen": "2027-01-08"}
+{"id": "arxiv", "namae": "arXiv", "url": "https://arxiv.org/html/2604.21106v2", "jotai": "候補", "yomikata": "話題の用語から、元になる論文へさかのぼるときに使う", "hajime": "2026-12-25", "kigen": "2027-01-08"}
+{"id": "idlewords", "namae": "Maciej Cegłowskiのブログ Idle Words", "url": "https://idlewords.com/", "jotai": "候補", "yomikata": "畑違い枠。AIを外から眺める書き手", "hajime": "2026-12-25", "kigen": "2027-01-08", "keiro": "Simon Willisonの引用"}

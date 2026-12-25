@@ -1,0 +1,53 @@
+:root{--bg:#f4f7f8;--card:#fff;--ink:#10212b;--sub:#52656f;--line:#d3dde1;--link:#00629b;--mark:#ffd23f;--musk:#b3261e;--gijutsu:#00629b;--news:#3b6b1f;--code:#e6edf0}
+@media(prefers-color-scheme:dark){:root{--bg:#0c171e;--card:#14232c;--ink:#e4edf1;--sub:#9db0ba;--line:#2a3d48;--link:#7cc4f0;--musk:#ff9a8f;--gijutsu:#7cc4f0;--news:#a9d58a;--code:#1c2f3a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP",sans-serif;overflow-wrap:anywhere}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible,pre:focus-visible,.table:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.top{background:#0f2b3a;border-bottom:4px solid var(--mark);padding:14px 16px 0}
+.top>*{max-width:44rem;margin-inline:auto}
+.brand{display:block;color:#fff;text-decoration:none;font-weight:800;font-size:1.7rem;line-height:1.2}
+.brand small{display:block;font-size:.75rem;font-weight:500;color:#b9ccd6}
+.top nav{display:flex;gap:4px;margin-top:8px}
+.top nav a{color:#dce8ee;text-decoration:none;padding:9px 10px;font-size:.9rem;min-height:44px}
+.top nav a:first-child{margin-left:-10px}
+.top nav a[aria-current]{color:var(--mark);font-weight:700}
+main,footer{max-width:44rem;margin:0 auto;padding:20px 16px}
+h1{font-size:1.5rem;line-height:1.45;margin:.3em 0 .5em;word-break:auto-phrase;text-wrap:pretty}
+h2{font-size:1.18rem;line-height:1.5;margin:2.2em 0 .6em;word-break:auto-phrase}
+h3{font-size:1.02rem;margin:1.8em 0 .4em}
+p{margin:0 0 1.15em}
+ul,ol{padding-left:1.4em;margin:0 0 1.15em}li{margin:.35em 0}
+.day>h2{font-size:.95rem;color:var(--sub);margin:1.4em 0 .6em}
+.day:first-child>h2{margin-top:.2em}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 12px;color:inherit;text-decoration:none}
+.card strong{display:block;font-size:1.1rem;line-height:1.5;margin:2px 0 6px;word-break:auto-phrase}
+.card .yoten{display:block;font-size:.92rem;line-height:1.7;color:var(--sub);margin-bottom:8px}
+.card time{font-size:.85rem;color:var(--sub)}
+.kind{font-size:.85rem;font-weight:700;color:var(--sub);margin:0}
+.kind.musk{color:var(--musk)}.kind.gijutsu{color:var(--gijutsu)}.kind.news{color:var(--news)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font-size:.85rem;color:var(--sub);margin-bottom:1.8em}
+.depth{display:inline-flex;align-items:center;gap:3px;font-size:.82rem;color:var(--sub)}
+.depth i{width:14px;height:6px;background:var(--line)}
+.depth i.on{background:var(--ink)}
+.depth span{margin-left:5px}
+.ref{color:inherit;text-decoration-style:dotted;text-decoration-color:var(--link);text-decoration-thickness:2px}
+code{font:.88em/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--code);padding:.1em .35em;border-radius:4px}
+pre{background:var(--code);padding:14px;border-radius:8px;overflow-x:auto;margin:0 0 1.3em}pre code{padding:0;background:none;overflow-wrap:normal}
+.table{overflow-x:auto;margin:0 0 1.4em}
+table{border-collapse:collapse;font-size:.88rem;line-height:1.6;min-width:100%}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line);min-width:5.5em}
+th{border-bottom-width:2px}
+blockquote{margin:0 0 1.2em;padding:2px 0 2px 16px;border-left:3px solid var(--line);color:var(--sub)}
+.src{font-size:.88rem;border-top:1px solid var(--line);margin-top:3em}.src h2,.kanso h2{font-size:1rem;margin-top:1.2em}
+.kanso div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fb{display:grid;place-items:center;min-height:52px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-weight:700;text-decoration:none;font-size:.95rem}
+.fb.hit{background:var(--mark);border-color:var(--mark);color:#10212b}
+.kanso p,footer,.gengo{font-size:.84rem;color:var(--sub)}
+.kanso p{margin-top:.6em}
+.teisei{border:2px solid var(--musk);border-radius:8px;padding:10px 14px;margin-bottom:1.5em;font-size:.92rem}.teisei ul{margin:0}
+.entry{border-bottom:1px solid var(--line);padding:4px 0 8px;scroll-margin-top:12px}.entry h2{margin:.9em 0 .1em}.entry p{margin-bottom:.5em}
+.entry:target{background:color-mix(in srgb,var(--mark) 22%,transparent);box-shadow:0 0 0 8px color-mix(in srgb,var(--mark) 22%,transparent)}
+.used{font-size:.88rem}
+footer{border-top:1px solid var(--line);margin-top:28px}

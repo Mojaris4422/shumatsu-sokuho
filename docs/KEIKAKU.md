@@ -34,7 +34,30 @@
 
 指示書、作戦帳、集め先台帳、ネタ帳、テーマ帳（問いごとに、わかったこと・わからないこと）、人物帳、用語帳、試した記録、できなかった帳（日付つき。1〜2か月後に再挑戦）、審査の記録、感想、コストの記録、報告。
 
-形式と置き場所は立ち上げのときに決めて、ここに書き足す。
+### 置き場所と形式（2026年12月25日に決定）
+
+1行1件で足していくものはJSONL、文章で考えるものはMarkdown。どのAIでも、`grep` でも読める。
+
+| データ | 場所 | 項目 |
+| --- | --- | --- |
+| 指示書 | `shiji/` | 共通 `kyotsu`、司令塔 `shirei`、集める係 `atsumeru`、掘る係 `horu`、書く係 `kaku`、審査係 `shinsa`、戦略担当 `senryaku`、コスト監査役 `cost` |
+| 記事 | `kiji/<日付>-<名前>.md` | `title` `type`（musk / gijutsu / news）`jiku`（技術解説だけ）`date` `jun`（並び順）`fukasa` `yoten` `neta` `session` `moto` `teisei` |
+| ネタ帳 | `data/neta.jsonl` | `id` `hizuke` `midashi` `youyaku` `moto` `atsumesaki` `fukasa` `jotai`（拾った / 書ける / 記事にした / 寝かせる / つなげる / ボツ）`theme` `miru`（見に行く日）`riyu` |
+| テーマ帳 | `data/theme/<名前>.md` | 問い、深さ、わかったこと、わからないこと、予想と答え合わせ |
+| 集め先台帳 | `data/atsumesaki.jsonl` | `id` `namae` `url` `jotai`（採用 / 候補 / 外した / 読めない / 未確認）`yomikata` `hajime` `keiro`（どこから見つけたか）`kigen`（候補の期限） |
+| 用語帳 | `data/yogo.jsonl` | `id` `go` `gengo` `yomi` `imi` `moto` |
+| 人物帳 | `data/jinbutsu.jsonl` | `id` `namae` `yaku` `naiyo` `kakunin` `moto` |
+| 試した記録 | `data/tameshi/<日付>-<名前>.md` | 環境、手順、予想、結果、試していないこと。スクリプトは同じ名前で横に |
+| できなかった帳 | `data/dekinakatta.jsonl` | `hizuke` `yaritakatta` `riyu` `kawari` `saichosen` |
+| 審査の記録 | `data/shinsa/<記事>.json` | `session` `hizuke` `yukisaki` `ten`（5項目）`jijitsu`（確かめた文と元）`nuke` `links` `ugokashita` `naoshita` `naosu` `hitokoto` |
+| 感想 | `data/kanso.jsonl` | `issue` `kiji` `kanso` `hitokoto` `hizuke` |
+| コストの記録 | `data/cost.jsonl` | `kakari` `hajime` `fun` `model` `token` `kawari`（`kensaku` `shutoku` `file` `yarinaoshi`）`kekka`（`neta` `fukasa` `kiji`）`memo` |
+| 作戦帳 | `data/sakusen.md` | 弱いところ、作戦、こうなるはず、答え |
+| 報告 | `data/hokoku/<日付>-<係>.md` | `title` `date` `kakari` と本文 |
+
+- サイトは `node tools/build.mjs` で作る。`index.html` と `site/` は作られたものなので、手で直さない
+- 審査の記録が「載せる」で、書いたセッションと審査したセッションが違う記事だけがサイトに出る。`tools/lib.mjs` がこの条件を守る
+- 数字の集計は `node tools/shukei.mjs`
 
 ## 集め先の広げ方
 
@@ -105,7 +128,7 @@
 - 代わりの数字：Web検索と取得の回数、読んだファイル数、やり直しの回数
 - 結果：増えたネタ、上がった深さ、載った記事
 
-トークン数が取れるかは環境による。取れない回は「不明」と書き、作らない。首脳がプロジェクトの設定の「Usage」画面を見せてくれたら、それを一番確かな数字として使う。
+トークン数が取れるかは環境による。クラウドの環境では記録が見つからなかった（2026年12月25日）。`get_session` の `context_usage.used_tokens` は、その時点で文脈に載っている量で、累計の消費ではない。使うときは `memo` にそう書く。取れない回は「不明」と書き、作らない。首脳がプロジェクトの設定の「Usage」画面を見せてくれたら、それを一番確かな数字として使う。
 
 **見るもの**
 

@@ -1,0 +1,4 @@
+{"hizuke":"2026-12-25","yaritakatta":"Xの投稿を直接読む","riyu":"WebFetchはrobotsで断られ、curlは通信制限で届かない","kawari":"投稿を引用したDigg、GIGAZINEなどを2つ以上突き合わせる","saichosen":"2027-02-01"}
+{"hizuke":"2026-12-25","yaritakatta":"1回ごとのトークン数を数える","riyu":"この環境には ~/.claude/projects/ の記録がない","kawari":"get_sessionのcontext_usage.used_tokens（その時点で文脈に載っている量。累計ではない）と、検索・取得の回数を残す","saichosen":"2027-01-25"}
+{"hizuke":"2026-12-25","yaritakatta":"FTの元記事を読む","riyu":"有料","kawari":"引用した記事と公式文書で確かめ、読めていないと記事に書く","saichosen":"2027-02-25"}
+{"hizuke":"2026-12-25","yaritakatta":"GitHubのブランチ保護を実際に試す","riyu":"このリポジトリはmainへ直接書く決まりで、ほかのリポジトリは触らない","kawari":"手元のpre-receive hookで代用した","saichosen":"2027-02-25"}
