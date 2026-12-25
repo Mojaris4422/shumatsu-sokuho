@@ -50,14 +50,14 @@ for (const k of list) {
   const m = k.meta;
   const base = '../../';
   const fb = [['刺さった', 'hit'], ['ふつう', 'mid'], ['いらない', 'no']].map(([t, c]) => {
-    const q = new URLSearchParams({ title: `[感想] ${t}｜${k.slug}`, body: `記事: ${m.title}\nID: ${k.slug}\n感想: ${t}\n\nひとこと（なくてもいい）:\n` });
+    const q = new URLSearchParams({ title: `[感想] ${t}｜${k.slug}`, body: `記事: ${m.title}\nID: ${k.slug}\n版: ${m.kaitei || 0}\n感想: ${t}\n\nひとこと（なくてもいい）:\n` });
     return `<a class="fb ${c}" href="${REPO}/issues/new?${esc(q.toString())}" target="_blank" rel="noopener">${t}</a>`;
   }).join('');
   const teisei = (m.teisei || []).map((t) => `<li>${inline(t, ctxFor(base))}</li>`).join('');
   write(`site/kiji/${k.slug}.html`, page({ title: `${m.title}｜終末速報`, base, desc: m.yoten, main: `<article>
 <p class="kind ${m.type}">${esc(kindLabel(m))}</p>
 <h1>${esc(m.title)}</h1>
-<p class="meta"><time datetime="${m.date}">${jdate(m.date)}</time>${gauge(m.fukasa)}</p>
+<p class="meta"><time datetime="${m.date}">${jdate(m.date)}</time>${m.kaiteibi ? `<span>${jdate(m.kaiteibi)}に全面改稿</span>` : ''}${gauge(m.fukasa)}</p>
 ${teisei ? `<aside class="teisei"><strong>訂正</strong><ul>${teisei}</ul></aside>` : ''}
 ${markdown(k.body, ctxFor(base))}
 <section class="src"><h2>元</h2><ul>${m.moto.map((s) => `<li><a href="${esc(s.url)}">${esc(s.t)}</a></li>`).join('')}</ul></section>

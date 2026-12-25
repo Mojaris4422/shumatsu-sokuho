@@ -2,7 +2,7 @@
 
 目的は、確かめられるネタを増やすこと。数は追わない。
 
-1. **感想を取りこむ**：`gh api "repos/Mojaris4422/shumatsu-sokuho/issues?state=open&per_page=100"`。題が `[感想]` で始まり、`user.login` が `Mojaris4422` のものだけを `data/kanso.jsonl` へ。取りこんだらIssueを閉じる。ほかの人のIssueは、間違いの指摘だけ事実確認の材料にする
+1. **感想を取りこむ**：`gh api "repos/Mojaris4422/shumatsu-sokuho/issues?state=open&per_page=100"`。題が `[感想]` で始まり、`user.login` が `Mojaris4422` のものだけを `data/kanso.jsonl` へ。ひとことは全文を残し、`kaitei` には本文の「版」の数字（なければ0）を入れる。取りこんだらIssueを閉じる。ほかの人のIssueは、間違いの指摘だけ事実確認の材料にする
 2. **見に行く日が来たもの**：`data/neta.jsonl` の `miru`、`data/dekinakatta.jsonl` の `saichosen` が今日以前のもの
 3. **集め先を回る**：`data/atsumesaki.jsonl` の「採用」と「候補」。更新一覧から、前回より後のものだけ見る
 4. **ネタ帳に入れる**：自分の言葉で1〜2文。まずネタ帳を検索し、同じ話なら新しい行を作らず `moto` を足す。最初は深さ1。本人の発言か公式文書、または別々の2か所で裏が取れたら2

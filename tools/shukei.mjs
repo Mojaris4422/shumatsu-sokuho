@@ -8,13 +8,15 @@ const show = (o) => Object.entries(o).map(([k, v]) => `${k} ${v}`).join('、') |
 const { kiji } = loadAll();
 const neta = readJsonl('data/neta.jsonl'), saki = readJsonl('data/atsumesaki.jsonl'), kanso = readJsonl('data/kanso.jsonl'), cost = readJsonl('data/cost.jsonl');
 const pub = kiji.filter((k) => k.published);
-const latest = new Map(kanso.map((k) => [k.kiji, k.kanso]));
+// 感想は、今載っている版へのものだけを数える
+const latest = new Map(kanso.map((k) => [`${k.kiji}@${k.kaitei ?? 0}`, k.kanso]));
+const hyoka = (k) => latest.get(`${k.slug}@${k.meta.kaitei ?? 0}`);
 
 console.log(`# 集計\n\n## 記事`);
 console.log(`公開 ${pub.length}本、審査前か止まっているもの ${kiji.length - pub.length}本`);
 console.log(`種類: ${show(count(pub, (k) => TYPES[k.meta.type]))}`);
 console.log(`技術解説の軸: ${show(count(pub.filter((k) => k.meta.type === 'gijutsu'), (k) => k.meta.jiku))}`);
-console.log(`感想: ${show(count(pub, (k) => latest.get(k.slug) || '評価なし'))}`);
+console.log(`感想: ${show(count(pub, (k) => hyoka(k) || '評価なし'))}`);
 for (const k of pub) console.log(`- ${k.slug}: 深さ${k.meta.fukasa}、審査${Object.values(k.shinsa.ten).reduce((a, b) => a + b, 0)}/15点、審査係の直し${(k.shinsa.naoshita || []).length}か所`);
 
 const themes = fs.readdirSync(path.join(ROOT, 'data/theme')).filter((f) => f.endsWith('.md')).map((f) => { const t = fs.readFileSync(path.join(ROOT, 'data/theme', f), 'utf8'); return { f, d: Number(t.match(/深さ：(\d)/)?.[1] || 0), day: t.match(/最後に動いた日：([\d-]+)/)?.[1] }; });
@@ -32,6 +34,6 @@ for (const k of new Set(cost.map((c) => c.kakari))) {
   console.log(`- ${k}: ${r.length}回、${sum((c) => c.fun)}分、検索${sum((c) => c.kawari.kensaku)}、取得${sum((c) => c.kawari.shutoku)}、やり直し${sum((c) => c.kawari.yarinaoshi)}、空振り${kara}回、トークン不明${r.filter((c) => c.token === '不明').length}回`);
 }
 if (pub.length) {
-  const min = cost.reduce((a, c) => a + (typeof c.fun === 'number' ? c.fun : 0), 0), hit = pub.filter((k) => latest.get(k.slug) === '刺さった').length;
+  const min = cost.reduce((a, c) => a + (typeof c.fun === 'number' ? c.fun : 0), 0), hit = pub.filter((k) => hyoka(k) === '刺さった').length;
   console.log(`載った記事1本あたり: ${(min / pub.length).toFixed(1)}分。刺さった記事1本あたり: ${hit ? (min / hit).toFixed(1) + '分' : '評価なし'}`);
 }
