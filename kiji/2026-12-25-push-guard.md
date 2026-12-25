@@ -8,7 +8,7 @@ fukasa: 4
 yoten: mainへのpushを13通り試した。コマンドの文字を見る検査は9通りを通し、受け取る側の検査は全部止めた。
 neta: ["n0004"]
 session: session_01JW4bkpfRKeKhecNVFQM4CL
-moto: [{"t":"きっかけの記事：Hatsu、Zenn","url":"https://zenn.dev/bestaitools/articles/190ce7eb49db96"},{"t":"Claude Code公式：権限のルールと限界","url":"https://code.claude.com/docs/en/permissions"},{"t":"Claude Code公式：hooks","url":"https://code.claude.com/docs/en/hooks"},{"t":"Git公式：githooks","url":"https://git-scm.com/docs/githooks"},{"t":"GitHub公式：protected branches","url":"https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"},{"t":"試した記録とスクリプト","url":"https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-25-push-guard.md"}]
+moto: [{"t":"きっかけの記事：Hatsu、Zenn","url":"https://zenn.dev/bestaitools/articles/190ce7eb49db96"},{"t":"Claude Code公式：権限のルールと限界","url":"https://code.claude.com/docs/en/permissions"},{"t":"Claude Code公式：hooks","url":"https://code.claude.com/docs/en/hooks"},{"t":"Git公式：githooks","url":"https://git-scm.com/docs/githooks"},{"t":"GitHub公式：protected branches","url":"https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"},{"t":"GitHub公式：pre-receive hook（Enterprise Server）","url":"https://docs.github.com/en/enterprise-server@latest/pull-requests/reference/working-with-pre-receive-hooks"},{"t":"試した記録とスクリプト","url":"https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-25-push-guard.md"}]
 ---
 
 エージェントに「mainへpushするな」を守らせたいなら、コマンドの文字を調べるのはやめて、更新されるブランチを調べる。最後の砦は、エージェントの手が届かないサーバー側に置く。

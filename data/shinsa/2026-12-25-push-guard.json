@@ -1,0 +1,93 @@
+{
+ "session": "session_01JW4bktJZp1TqVAcAQe2K21",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "jijitsu": [
+  {
+   "bun": "きっかけはZennのHatsuさんの実験。条件を組み直した",
+   "moto": "Zenn（22通り、うちmainを書きかえるのは16通り）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "13通りで通った数は、文字9、pre-push 1、サーバー0。fix/main-menuも止めた",
+   "moto": "自分で動かした結果",
+   "kekka": "合っている。15行すべて同じ"
+  },
+  {
+   "bun": "pre-pushは行き先のrefを標準入力で受け取る。pre-receiveは更新の直前に動く",
+   "moto": "Git公式 githooks",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Bash(git push *) は git -C . push origin main に当てはまらず、安全の境界ではない",
+   "moto": "Claude Code公式 permissions",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "PreToolUse hookはJSONを標準入力で受け取り、終了コード2で止める",
+   "moto": "Claude Code公式 hooks",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ブランチ保護は初期設定で管理者に効かない。無料プランでは公開リポジトリだけ",
+   "moto": "GitHub公式 protected branches",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "github.comには自作のpre-receiveを置けない",
+   "moto": "GitHub公式 Enterprise Serverの文書",
+   "kekka": "合っている。元が抜けていたので足した"
+  }
+ ],
+ "nuke": [
+  "github.comにpre-receiveを置けないことの元のリンク"
+ ],
+ "links": [
+  {
+   "url": "https://zenn.dev/bestaitools/articles/190ce7eb49db96",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/permissions",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/hooks",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://git-scm.com/docs/githooks",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://docs.github.com/en/enterprise-server@latest/pull-requests/reference/working-with-pre-receive-hooks",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-25-push-guard.md",
+   "kekka": "手元のファイルで確かめた"
+  }
+ ],
+ "ugokashita": [
+  "data/tameshi/2026-12-25-push-guard.sh を git 2.43.0 で実行：記録と全部同じ",
+  "記事のpre-pushはスクリプトの中のものと同じ",
+  "verify --drafts：NGなし",
+  "390px幅の画像を目で見た：コードは横に送って読む形で、ページは崩れない"
+ ],
+ "naoshita": [
+  "元にGitHub Enterprise Serverのpre-receiveの文書を足した"
+ ],
+ "naosu": [],
+ "hitokoto": "手順も結果もそのまま再現できた。ただし結論はHatsuさんの記事とほぼ同じなので、深さと意外さは2止まり。ぎりぎりの合格。"
+}

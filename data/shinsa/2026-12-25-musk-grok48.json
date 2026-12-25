@@ -1,0 +1,131 @@
+{
+ "session": "session_01JW4bktJZp1TqVAcAQe2K21",
+ "hizuke": "2026-12-25",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 1,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "jijitsu": [
+  {
+   "bun": "18日の予告：1.7Tは翌週にGrok 4.8、1.8T loopedは3〜4週間後に4.9、3.6Tは24日に訓練開始",
+   "moto": "Digg r31sy0xs、AICoder",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "24日の投稿：1.8TをGrok 4.8に。大きく上回った。RL中。クリスマスの直後に少なくともベータ版。3.6Tは訓練開始、あと約20日",
+   "moto": "Digg bygn4od5、GIGAZINE",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "1.7Tは出番なし",
+   "moto": "Digg bygn4od5",
+   "kekka": "直した。元で言えるのは、Grok 4.8に選ばれなかったことまで"
+  },
+  {
+   "bun": "2月にSpaceXが買収、7月にSpaceXAI、10月にSpaceXSI",
+   "moto": "Fortune（2月2日）、The Standard",
+   "kekka": "合っている。買収の月の元が抜けていたので足した"
+  },
+  {
+   "bun": "410Mのloopedが580Mと同じ損失に届き、計算量は1B相当",
+   "moto": "論文 2604.21106v2 の要旨と付録F.4",
+   "kekka": "直した。実験で並んだのではなく、当てはめた式と構造の比から出した計算例"
+  },
+  {
+   "bun": "1B以下の小さな規模での実験",
+   "moto": "論文の表6と付録I",
+   "kekka": "直した。最大は埋め込みを除いて約1,136M"
+  },
+  {
+   "bun": "1.8Tは事前学習の43〜45%で、1.7Tの最終NLLを下回った。図は師匠の18日の投稿のもの",
+   "moto": "AICoder",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "外部のベンチマークは出ていない",
+   "moto": "Digg、AICoder",
+   "kekka": "合っている（どちらも、公表された数字はないと書いている）"
+  },
+  {
+   "bun": "1.7Tは「まだ先頭のモデルではない」",
+   "moto": "Digg r31sy0xs（not yet a leading model）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "3.6Tは大きすぎて効率よく提供できない。teacherとRLの評価役",
+   "moto": "Tesla North（12月22日の投稿）",
+   "kekka": "合っている。日付を足した"
+  },
+  {
+   "bun": "ゲームの約束は2025年10月6日、期限は2026年末。23日時点で見当たらない",
+   "moto": "VGC、PC Gamer",
+   "kekka": "合っている。PC Gamerは「まだない」と断定はせず、残り約1週間と書いている"
+  }
+ ],
+ "nuke": [
+  "3.6Tの発言の日付",
+  "買収の元のリンク",
+  "580Mの言いかえ（5.8億）"
+ ],
+ "links": [
+  {
+   "url": "https://digg.com/ai/r31sy0xs",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://digg.com/ai/bygn4od5",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://teslanorth.com/2026/12/22/musk-grok-1-8t-looped-model-training/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://aicoder.com/news/news-20261218-elon-musk-xai-grok-4-8-grok-4-9-3-6t-looped-roadmap",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://arxiv.org/html/2604.21106v2",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.thestandard.com.hk/innovation/article/345136/Elon-Musk-renames-SpaceXAI-to-SpaceX-Super-Intelligence",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.videogameschronicle.com/news/elon-musk-says-his-xai-company-will-release-a-great-ai-generated-game-by-the-end-of-2026",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts：NGなし",
+  "390px幅の画像を目で見た：崩れなし"
+ ],
+ "naoshita": [
+  "表：「出番なし」→「Grok 4.8から外れた」",
+  "論文の410M／580M／1B：「同じ損失に届いた」→「実験から作った式で計算すると」",
+  "論文の規模：「1B以下」→「最大でも約1.1B」",
+  "ループの回数：「公表されていない」→「調べた範囲では、公表されていない」",
+  "「弱いと認めたもの」→「先頭ではないと認めたもの」。本人は4.7より大きく良くなったとも言っている",
+  "3.6Tの発言に22日を足した",
+  "元にFortuneを足した"
+ ],
+ "naosu": [],
+ "hitokoto": "9点でも師匠枠で載せる。予告と結果の突き合わせは見やすい。中身は身内の数字だけなので、すぐ古くなる。"
+}
