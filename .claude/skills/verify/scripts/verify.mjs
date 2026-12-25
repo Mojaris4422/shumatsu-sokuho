@@ -87,7 +87,11 @@ if (tryExternal) await Promise.all(rest.map(async ([u, from]) => {
   else if (code === '404' || code === '410') ng.push(`${from}: ${u} が${code}`);
   else unsure.push(`${u}（${code}）`);
 }));
-else for (const [u] of rest) unsure.push(u);
+else {
+  // 審査係がWebFetchで開いたと記録したリンクは、確かめた数に入れる
+  const seen = new Set(data.kiji.flatMap((k) => k.shinsa?.links || []).filter((l) => /開けた/.test(l.kekka)).map((l) => l.url));
+  for (const [u] of rest) if (seen.has(u)) opened++; else unsure.push(u);
+}
 
 // 3. スマホ幅
 const { chromium } = createRequire(import.meta.url)('playwright');

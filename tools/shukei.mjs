@@ -28,7 +28,7 @@ console.log(`\n## 重さ（係ごと）`);
 for (const k of new Set(cost.map((c) => c.kakari))) {
   const r = cost.filter((c) => c.kakari === k);
   const sum = (f) => { const v = r.map(f); return v.some((x) => typeof x !== 'number') ? `${v.filter((x) => typeof x === 'number').reduce((a, b) => a + b, 0)}（不明の回あり）` : v.reduce((a, b) => a + b, 0); };
-  const kara = r.filter((c) => Object.values(c.kekka).every((v) => !v)).length;
+  const kara = /監査|戦略/.test(k) ? 0 : r.filter((c) => Object.values(c.kekka).every((v) => !v)).length;
   console.log(`- ${k}: ${r.length}回、${sum((c) => c.fun)}分、検索${sum((c) => c.kawari.kensaku)}、取得${sum((c) => c.kawari.shutoku)}、やり直し${sum((c) => c.kawari.yarinaoshi)}、空振り${kara}回、トークン不明${r.filter((c) => c.token === '不明').length}回`);
 }
 if (pub.length) {
