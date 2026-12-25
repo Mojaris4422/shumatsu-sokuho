@@ -86,7 +86,7 @@ export function markdown(src, ctx) {
     if (h) { const n = Math.max(2, h[1].length); out.push(`<h${n}>${il(h[2])}</h${n}>`); i++; continue; }
     if (l.startsWith('|')) {
       const rows = [];
-      while (i < lines.length && lines[i].startsWith('|')) rows.push(lines[i++].replace(/^\||\|\s*$/g, '').split('|').map((c) => c.trim()));
+      while (i < lines.length && lines[i].startsWith('|')) rows.push(lines[i++].replace(/^\||\|\s*$/g, '').split(/(?<!\\)\|/).map((c) => c.trim().replaceAll('\\|', '|')));
       const [head, , ...rest] = rows;
       out.push(`<div class="table" tabindex="0"><table><thead><tr>${head.map((c) => `<th>${il(c)}</th>`).join('')}</tr></thead><tbody>${rest.map((r) => `<tr>${r.map((c) => `<td>${il(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
       continue;

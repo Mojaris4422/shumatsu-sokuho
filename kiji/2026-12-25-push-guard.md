@@ -5,7 +5,7 @@ jiku: 開発エージェント
 date: 2026-12-25
 kaitei: 1
 kaiteibi: 2026-12-25
-jun: 4
+jun: 14
 fukasa: 4
 yoten: コマンドの文字列を調べる方法、Gitのpre-push hook、サーバー側での拒否の3つを、13通りのコマンドで比べた。文字列を調べる方法では9通りを防げなかった。
 neta: ["n0004"]

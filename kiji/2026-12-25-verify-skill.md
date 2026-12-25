@@ -5,7 +5,7 @@ jiku: Claudeの使いこなし
 date: 2026-12-25
 kaitei: 1
 kaiteibi: 2026-12-25
-jun: 2
+jun: 12
 fukasa: 4
 yoten: Claude Codeの開発者ボリス・チャーニー氏は、成果物の確認方法をスキルとして用意し、Claude自身に検証させている。その仕組みを解説し、本サイトの点検用に作って試した結果を紹介する。
 neta: ["n0003", "n0010"]

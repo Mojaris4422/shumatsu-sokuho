@@ -16,3 +16,5 @@
 {"id": "gigazine", "namae": "GIGAZINE", "url": "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model/", "jotai": "候補", "yomikata": "Xの投稿を埋めこみで引用する", "hajime": "2026-12-25", "kigen": "2027-01-08"}
 {"id": "arxiv", "namae": "arXiv", "url": "https://arxiv.org/html/2604.21106v2", "jotai": "候補", "yomikata": "話題の用語から、元になる論文へさかのぼるときに使う", "hajime": "2026-12-25", "kigen": "2027-01-08"}
 {"id": "idlewords", "namae": "Maciej Cegłowskiのブログ Idle Words", "url": "https://idlewords.com/", "jotai": "候補", "yomikata": "畑違い枠。AIを外から眺める書き手", "hajime": "2026-12-25", "kigen": "2027-01-08", "keiro": "Simon Willisonの引用"}
+{"id": "modelfit", "namae": "ModelFit", "url": "https://modelfit.io/blog/mac-mini-48gb-local-llm-benchmark-qwen4-moe-vs-dense/", "jotai": "候補", "yomikata": "WebFetchで読める。測定の条件と失敗まで書く", "hajime": "2026-12-25", "kigen": "2027-01-08"}
+{"id": "symbolic", "namae": "Symbolic Software（暗号の専門企業）", "url": "https://symbolic.software/blog/2026-12-02-post-quantum-transition/", "jotai": "候補", "yomikata": "WebFetchで読める。暗号の話の裏取りに使う", "hajime": "2026-12-25", "kigen": "2027-01-08"}
