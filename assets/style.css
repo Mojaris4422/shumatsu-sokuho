@@ -53,3 +53,5 @@ blockquote{margin:0 0 1.2em;padding:2px 0 2px 16px;border-left:3px solid var(--l
 .entry:target{background:color-mix(in srgb,var(--mark) 22%,transparent);box-shadow:0 0 0 8px color-mix(in srgb,var(--mark) 22%,transparent)}
 .used{font-size:.88rem}
 footer{border-top:1px solid var(--line);margin-top:28px}
+.iine{margin-top:2.6em}.iine button{min-height:48px;padding:0 24px;border:2px solid var(--mark);border-radius:24px;background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.iine button[hidden]{display:none}
+.iine button.on{background:var(--mark);color:#10212b;cursor:default}.iine button:focus-visible{outline:3px solid var(--link);outline-offset:2px}.iine p{font-size:.84rem;color:var(--sub);margin-top:.6em}

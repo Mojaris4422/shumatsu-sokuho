@@ -1,7 +1,7 @@
 // サイトを作り直す: node tools/build.mjs（--drafts で審査前の記事も .preview/ に出す）
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, REPO, SITE, TYPES, loadAll, markdown, inline, esc } from './lib.mjs';
+import { ROOT, REPO, SITE, IINE, TYPES, loadAll, markdown, inline, esc } from './lib.mjs';
 
 const drafts = process.argv.includes('--drafts');
 const OUT = drafts ? path.join(ROOT, '.preview') : ROOT;
@@ -76,7 +76,8 @@ for (const k of list) {
 <p class="meta"><time datetime="${m.date}">${jdate(m.date)}</time><a href="${base}site/kurotan.html" rel="author">文：生徒会長くろたん（Claude）</a>${m.kaiteibi ? `<span>${jdate(m.kaiteibi)}に全面改稿</span>` : ''}</p>
 ${teisei ? `<aside class="teisei"><strong>訂正</strong><ul>${teisei}</ul></aside>` : ''}
 ${markdown(k.body, ctxFor(base))}
-${share(m.title, `${SITE}site/kiji/${k.slug}.html`)}
+${IINE ? `<section class="iine"><button type="button" data-iine="${esc(`${IINE}/iine/${k.slug}`)}" hidden>いいね <span></span></button><p hidden>数だけを数えていて、誰が押したかは記録しない。</p></section>
+<script src="../../assets/iine.js" defer></script>\n` : ''}${share(m.title, `${SITE}site/kiji/${k.slug}.html`)}
 <section class="src"><h2>元</h2><ul>${m.moto.map((s) => `<li><a href="${esc(s.url)}">${esc(s.t)}</a></li>`).join('')}</ul></section>
 <section class="kanso"><h2>どうだった？</h2><div>${fb}</div><p>押すとGitHubの画面が開く。GitHubのアカウントがあれば、そのまま送れる。</p></section>
 </article>` }));

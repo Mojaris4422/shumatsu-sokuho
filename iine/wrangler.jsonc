@@ -1,0 +1,12 @@
+{
+  // いいねの集計役。Cloudflareにつなぐと、数をためる場所も最初の公開のときに一緒にできる
+  "name": "shumatsu-iine",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // 訪問の記録を残さない
+  "observability": { "enabled": false },
+  "durable_objects": { "bindings": [{ "name": "IINE", "class_name": "Iine" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Iine"] }]
+}

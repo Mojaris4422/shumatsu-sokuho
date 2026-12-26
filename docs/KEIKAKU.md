@@ -77,7 +77,8 @@
 | 作戦帳 | `data/sakusen.md` | 弱いところ、作戦、こうなるはず、答え |
 | 報告 | `data/hokoku/<日付>-<係>.md` | `title` `date` `kakari` と本文。サイトには出さない。首脳に見せるときはGitHubのファイルへリンクする |
 
-- サイトは `node tools/build.mjs` で作る。`index.html` と `site/` は作られたものなので、手で直さない
+- いいねの集計役は `iine/`（まだ公開していない）。Cloudflareへ移す手順は `docs/HIKKOSHI.md`
+- サイトは `node tools/build.mjs` で作る。`index.html` `feed.xml` `site/` は作られたものなので、手で直さない
 - 審査の記録が「載せる」で、書いたセッションと審査したセッションが違う記事だけがサイトに出る。`tools/lib.mjs` がこの条件を守る
 - 数字の集計は `node tools/shukei.mjs`
 
