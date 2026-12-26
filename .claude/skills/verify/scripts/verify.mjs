@@ -119,10 +119,13 @@ for (const width of [360, 390]) {
       const inScroller = (e) => e.closest('pre,.table');
       const over = [...document.body.querySelectorAll('*')].filter((e) => !inScroller(e) && e.getBoundingClientRect().right > w + 1).slice(0, 3).map((e) => `${e.tagName.toLowerCase()}「${e.textContent.trim().slice(0, 20)}」`);
       const small = [...document.querySelectorAll('.fb,.top nav a')].filter((e) => e.getBoundingClientRect().height < 40).length;
-      return { scroll: document.documentElement.scrollWidth > w, over, small };
+      const yoko = [...document.querySelectorAll('pre')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => ({ t: e.textContent.trim().slice(0, 24), bun: (e.textContent.match(/[ぁ-んァ-ヶ一-龠]/g) || []).length > 40 }));
+      return { yoko, scroll: document.documentElement.scrollWidth > w, over, small };
     });
     const name = path.relative(OUT, f);
     if (r.scroll || r.over.length) ng.push(`${name}: ${width}pxで横にはみ出す ${r.over.join('、')}`);
+    for (const y of r.yoko) if (y.bun) ng.push(`${name}: ${width}pxで日本語の文例が横スクロールになる「${y.t}」。\`\`\`text か \`\`\`markdown を付ける`);
+    if (width === 390 && r.yoko.length) console.log(`横に送るコード ${name}: ${r.yoko.map((y) => `「${y.t}」`).join('、')}`);
     if (r.small) ng.push(`${name}: ${width}pxで押す場所が低すぎる（${r.small}か所）`);
     if (width === 390) await page.screenshot({ path: path.join(shots, name.replaceAll('/', '_').replace('.html', '.png')), fullPage: true });
   }

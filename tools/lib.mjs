@@ -78,9 +78,11 @@ export function markdown(src, ctx) {
     const l = lines[i];
     if (!l.trim()) { i++; continue; }
     if (l.startsWith('```')) {
-      const buf = []; i++;
+      const lang = l.slice(3).trim(), buf = []; i++;
       while (i < lines.length && !lines[i].startsWith('```')) buf.push(lines[i++]);
-      i++; out.push(`<pre tabindex="0"><code>${esc(buf.join('\n'))}</code></pre>`); continue;
+      // 文例（text、markdown）と1行だけのコマンドは画面の幅で折り返す。複数行のスクリプトは、行の区切りを読み違えないように横へ送る
+      const oru = lang === 'text' || lang === 'markdown' || buf.length === 1;
+      i++; out.push(`<pre${oru ? ' class="oru"' : ' tabindex="0"'}><code>${esc(buf.join('\n'))}</code></pre>`); continue;
     }
     const h = l.match(/^(#{1,4}) (.+)$/);
     if (h) { const n = Math.max(2, h[1].length); out.push(`<h${n}>${il(h[2])}</h${n}>`); i++; continue; }

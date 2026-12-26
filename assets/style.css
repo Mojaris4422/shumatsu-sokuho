@@ -37,6 +37,7 @@ ul,ol{padding-left:1.4em;margin:0 0 1.15em}li{margin:.35em 0}
 .ref{color:inherit;text-decoration-style:dotted;text-decoration-color:var(--link);text-decoration-thickness:2px}
 code{font:.88em/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--code);padding:.1em .35em;border-radius:4px}
 pre{background:var(--code);padding:14px;border-radius:8px;overflow-x:auto;margin:0 0 1.3em}pre code{padding:0;background:none;overflow-wrap:normal}
+pre.oru{white-space:pre-wrap;overflow-wrap:anywhere}pre.oru code{white-space:inherit;overflow-wrap:inherit}
 .table{overflow-x:auto;margin:0 0 1.4em}
 table{border-collapse:collapse;font-size:.88rem;line-height:1.6;min-width:100%}
 th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line);min-width:5.5em}
