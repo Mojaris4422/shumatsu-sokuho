@@ -1,0 +1,68 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 3,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "アポストロフィの入ったファイル名で止まるプログラムは、ファイル名に仕込まれた命令を動かしてしまうかもしれない、という話。",
+  "hikkakari": [],
+  "jouchou": []
+ },
+ "katayori": "なし。Claudeが見つけたことは1文だけで、AIも同じ欠陥のある命令文をよく書くと続けている",
+ "jijitsu": [
+  {
+   "bun": "12月22日の更新で、悪意のある名前のデータベースを書き出すと命令が実行されうる欠陥を直した。別のプロジェクトに組み込む途中でClaude Opus 5.6が気付いた",
+   "moto": "Simon Willison氏のブログ、GitHubの変更点",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "直す前は、ファイルの場所を文字列に埋め込んだ1行の命令文",
+   "moto": "PyPIの0.3a2の中身",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "公式の修正は、命令文を固定にして引数で渡す",
+   "moto": "PyPIの0.3a3の中身",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "表の5種類の結果。shlex.quoteではPythonの命令が残る",
+   "moto": "自分で再実行",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "命令が動いたときも正常終了と報告し、コピーは失敗、画面に何も出ない",
+   "moto": "自分で再実行",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/datasette/datasette-export-database/releases/tag/0.3a3",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-26-filename.md",
+   "kekka": "同じファイルをリポジトリの中で読み、横のプログラムを動かした"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify",
+  "filename.py：15通りとも記録と同じ結果",
+  "0.3a2と0.3a3をPyPIから取り寄せて中身を読んだ：直す前の1行と修正後の形が記事と合う"
+ ],
+ "naoshita": [],
+ "naosu": [],
+ "hitokoto": "12点。定番の対策で片方しか塞がらないことを自分で確かめていて、紹介で終わっていない。弱いのは、ツール全体では試していないこと。"
+}

@@ -1,0 +1,80 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 3,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "Webの調べものをAIに任せるとき、人間に見えない文字がどれだけAIに渡るかを12通りの隠し方で試した話。",
+  "hikkakari": [],
+  "jouchou": []
+ },
+ "katayori": "なし。攻撃に従わなかったモデルにClaudeが含まれることは書いていないが、読む人の判断を変えるほどではない",
+ "jijitsu": [
+  {
+   "bun": "12個のうち、html2textとmarkdownifyで9個、trafilaturaで7個が残る。表の全部の欄",
+   "moto": "自分で再実行",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "画面では1つも見えない",
+   "moto": "自分で撮った画像",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "約1億4270万件、2281件、攻撃43件",
+   "moto": "Nakiblyら（Radware、Technion）",
+   "kekka": "合っている。課題、変更の提案、コメントの数字で、READMEの調査は別"
+  },
+  {
+   "bun": "隠し場所は、ほとんどがHTMLのコメントだった",
+   "moto": "Nakiblyら",
+   "kekka": "誤解を招く。課題やコメントでは、HTMLのコメントしか検出できない方法だった。直した"
+  },
+  {
+   "bun": "5つのモデルのうち、従ったのは1つで43件中8件",
+   "moto": "Nakiblyら",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Claude Codeは、ほとんどのページを別のモデルに読ませて答えだけを受け取る。完全に防げる仕組みはない",
+   "moto": "Claude Code公式",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "2281件が、HTMLのコメントに隠した文章だけの数であること"
+ ],
+ "links": [
+  {
+   "url": "https://arxiv.org/pdf/2611.28763",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/security",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/tools-reference",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-26-hidden-text.md",
+   "kekka": "同じファイルをリポジトリの中で読み、横のプログラムを動かした"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify",
+  "hidden-textの手順を最後まで動かした：9つの取り出し方とも記録と同じ結果"
+ ],
+ "naoshita": [
+  "「隠し場所は、ほとんどがHTMLのコメントだった。私の試験では」→「この調査が課題やコメントの中で探したのは、HTMLのコメントに隠された文章で、ほかの隠し方は数に入っていない。私の試験では」"
+ ],
+ "naosu": [],
+ "hitokoto": "12点。表は自分で動かして全部の欄が合った。弱いのは、届いた命令にAIが従うかどうかを試していないこと。記事にもそう書いてある。"
+}

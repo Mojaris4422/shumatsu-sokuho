@@ -1,0 +1,75 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 3,
+  "視野が広がる": 3,
+  "読んで面白い": 3
+ },
+ "bun": {
+  "boutou": "役所への苦情の手紙をAIが1分で書けるようになり、書く手間が果たしていた役割を考え直す話。",
+  "hikkakari": [],
+  "jouchou": []
+ },
+ "shiya": "4段目。主張は「書く手間は本気の証しである前に、払える人だけを通す通行料だった。声を聞くとは文字を処理することではなく、聞いた側が動くことだ」",
+ "jijitsu": [
+  {
+   "bun": "ドイツの社会保障の裁判所に4000ページを超える書面。訴えの急増はAIの影響が大きいとみられている",
+   "moto": "Schmitzら（2026年8月）、Local Government Lawyer",
+   "kekka": "合っている。一部の裁判所の見方"
+  },
+  {
+   "bun": "3人の研究者、11の国や地域、84件",
+   "moto": "Schmitzら",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "障壁は貧しい人やデジタルに不慣れな人を強く遠ざけ、わざと残す政府もある",
+   "moto": "Schmitzら",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "対策として役所もAIを導入した例は25%",
+   "moto": "Schmitzら",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "エネルギー基本計画に4万件を超える意見。生成AIの文章を共有する動き",
+   "moto": "立命館大学の論文",
+   "kekka": "合っている。4万1421件。報道の紹介として書かれている"
+  },
+  {
+   "bun": "5月のコーネル大学の会合。文章が努力の証明にならなくなった",
+   "moto": "Maciej Cegłowski氏のブログ",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://arxiv.org/pdf/2608.16603",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.localgovernmentlawyer.co.uk/governance/396-governance-news/101631-researchers-warn-of-agentic-flooding-of-public-services-with-ai-generated-communications",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.ritsumei.ac.jp/acd/cg/law/lex/25-23/034masaki.pdf",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [],
+ "naosu": [],
+ "hitokoto": "13点。惜しむ側の前提を外し、反論の正しい所を認めたうえで、聞くとは何かまで進んでいる。弱いのは、諦めていた人の声がどれだけ混ざっているかの証拠がないこと。本文でも測れていないと書いてある。"
+}
