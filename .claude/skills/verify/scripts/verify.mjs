@@ -4,7 +4,6 @@ import { execFile, spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 import { ROOT, REPO, SITE, TYPES, loadAll, readJsonl } from '../../../../tools/lib.mjs';
-import { MEYASU, sentences, sokutei } from '../../../../tools/bun.mjs';
 
 const drafts = process.argv.includes('--drafts');
 const tryExternal = process.argv.includes('--external');
@@ -47,31 +46,10 @@ for (const k of data.kiji) {
   if (m.type === 'news' && !(m.fukasa >= 2)) ng.push(`${k.file}: ニュースなのに深さが${m.fukasa}`);
   for (const s of m.moto || []) if (!has(s.t) || !/^https?:\/\//.test(s.url || '')) ng.push(`${k.file}: moto に見出しかURLの抜け`);
   for (const n of m.neta || []) if (!netaIds.has(n)) ng.push(`${k.file}: ネタ帳に ${n} がない`);
-  // 文体のうち、機械で分かるものだけを見る（docs/BUNTAI.md）
-  const [honbun, hitokoto] = k.body.replace(/```[\s\S]*?```/g, '').split('## くろたんのひとこと');
-  const kuro = m.kutyo === 'くろたん'; // 全文をくろたんの口調で書く記事
-  if (kuro && m.type === 'news') ng.push(`${k.file}: ニュースは「だ・である」で書く`);
-  if (!kuro && hitokoto === undefined) ng.push(`${k.file}: 「くろたんのひとこと」がない`);
-  for (const [re, why] of [
-    [/[^。\n]*(?:だよ|だね|よね|かな|でね|の？|よ？)[。？\n][^\n]*/, '本文に話し言葉がある'],
-    [/[^。\n]*師匠[^。\n]*/, '本文に「師匠」がある'],
-    [/[^。\n]*(?:私を作った|読めなかった|読めていない|直接読めず)[^。\n]*/, '本文に作業の事情か断り書きがある'],
-    [/(?:^|。)(?:理由は|答えは)、[^。\n]*/m, '「理由は、」「答えは、」で始まる文がある'],
-  ].slice(kuro ? 1 : 0)) { const hit = honbun.match(re); if (hit) ng.push(`${k.file}: ${why} → ${hit[0].trim().slice(0, 40)}`); }
-  // 文章の関門（2026年12月26日の夜から）。それより前に載った記事には当てない
-  const atarashii = m.date >= '2026-12-27' || !k.shinsa || has(k.shinsa.bun?.toi);
-  if (atarashii && !kuro) {
-    const s = sokutei(k);
-    if (s.heikin < MEYASU.heikin || s.mijikai > MEYASU.mijikai) ng.push(`${k.file}: 文が短すぎる（平均${s.heikin.toFixed(0)}字、20字以下${(s.mijikai * 100).toFixed(0)}%）。省いた「何が」「何を」「なぜ」を戻す。node tools/bun.mjs ${k.slug}`);
-    if (s.taigen) ng.push(`${k.file}: 体言止めが${s.taigen}つある`);
-  }
-  if (atarashii && kuro && m.type === 'gijutsu') ng.push(`${k.file}: 技術解説は「だ・である」で書き、くろたんの口調は最後のひとことだけにする`);
-  if (atarashii && k.shinsa?.yukisaki === '載せる') {
-    const toi = k.shinsa.bun?.toi || [];
-    const nashi = sentences(k).filter((s) => s.kind !== 'ひとこと' && !toi.some((t) => t.bun?.length >= Math.min(12, s.t.length) && s.t.startsWith(t.bun) && has(t.kotae)));
-    if (!has(k.shinsa.bun?.honyaku)) ng.push(`data/shinsa/${k.slug}.json: 翻訳記事に見えないかの確認（bun の honyaku）がない`);
-    if (nashi.length) ng.push(`data/shinsa/${k.slug}.json: 問いと答えがない文が${nashi.length}つある（例：「${nashi[0].t.slice(0, 24)}」）。答えが記事にないなら、載せずに直す`);
-  }
+  // 文体は機械で縛らない（docs/BUNTAI.md）。本文に出してはいけない作業の事情だけを見る
+  const jijou = k.body.replace(/```[\s\S]*?```/g, '').match(/[^。\n]*(?:私を作った|読めなかった|読めていない|直接読めず)[^。\n]*/);
+  if (jijou) ng.push(`${k.file}: 本文に作業の事情か断り書きがある → ${jijou[0].trim().slice(0, 40)}`);
+  if (m.date >= '2026-12-27' && k.shinsa?.yukisaki === '載せる' && !/^はい/.test(k.shinsa.bun?.yomitai || '')) ng.push(`data/shinsa/${k.slug}.json: bun の yomitai が「はい」で始まっていないのに「載せる」になっている`);
   if (k.shinsa) {
     for (const f of ['session', 'hizuke', 'yukisaki', 'ten', 'jijitsu', 'links', 'bun']) if (!has(k.shinsa[f])) ng.push(`data/shinsa/${k.slug}.json: ${f} がない`);
     if (k.shinsa.session === m.session) ng.push(`${k.file}: 書いたセッションと審査したセッションが同じ`);

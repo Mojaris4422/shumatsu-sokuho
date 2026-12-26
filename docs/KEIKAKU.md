@@ -69,7 +69,7 @@
 | 人物帳 | `data/jinbutsu.jsonl` | `id` `namae` `yaku` `naiyo` `kakunin` `moto` |
 | 試した記録 | `data/tameshi/<日付>-<名前>.md` | 環境、手順、予想、結果、試していないこと。スクリプトは同じ名前で横に |
 | できなかった帳 | `data/dekinakatta.jsonl` | `hizuke` `yaritakatta` `riyu` `kawari` `saichosen` と、Claudeなどの機能なら `doko`（ここ / アプリ。どこで試せるか）`tameshikata` `rireki`（日付つきの結果）|
-| 審査の記録 | `data/shinsa/<記事>.json` | `session` `hizuke` `yukisaki` `ten`（5項目）`bun`（`boutou` `toi` `hikkakari` `honyaku`。文章の関門。`toi` は全部の文への問いと答え）`shiya`（論考だけ）`katayori`（Anthropicを扱う記事だけ）`jijitsu`（確かめた文と元）`nuke` `links` `ugokashita` `naoshita` `naosu` `hitokoto` |
+| 審査の記録 | `data/shinsa/<記事>.json` | `session` `hizuke` `yukisaki` `ten`（5項目）`bun`（`boutou` `hikkakari` `yomitai`。文章の関門）`shiya`（論考だけ）`katayori`（Anthropicを扱う記事だけ）`jijitsu`（確かめた文と元）`nuke` `links` `ugokashita` `naoshita` `naosu` `hitokoto` |
 | 感想 | `data/kanso.jsonl` | `issue` `kiji` `kaitei`（どの版への感想か）`kanso` `hitokoto` `hizuke` |
 | コストの記録 | `data/cost.jsonl` | `kakari` `hajime` `fun` `model` `token` `kawari`（`kensaku` `shutoku` `file` `yarinaoshi`）`kekka`（`neta` `fukasa` `kiji`）`memo` |
 | サイトの「書いている人」 | `data/kurotan.md` | くろたんの自己紹介。記事の作り方が変わったら直す |
