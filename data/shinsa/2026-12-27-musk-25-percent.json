@@ -1,0 +1,148 @@
+{
+ "session": "session_01JW4bkrTKMoRNy2nBVDUrrs",
+ "hizuke": "2026-12-27",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 3,
+  "長持ち": 3,
+  "視野が広がる": 1,
+  "読んで面白い": 3
+ },
+ "bun": {
+  "boutou": "マスクが2017年にOpenAIを支配しようとしたと言われるメールに、続きがあったという話。3段落目までで分かった。",
+  "hikkakari": [
+   "「7席が全部埋まった場合で考えてみて。4人のうち2人が反対するだけで、8人目は入れない」：直前の「1人を除く全員の賛成」に一度戻って数え直した。戻れば記事の言葉だけで答えられる"
+  ],
+  "jouchou": [],
+  "yomitai": "はい。手本の claude-p-stdin と並べても、最後まで読みたい。負ける条件を書いた人が、自分で決められる会社ではどうしたか、という問いで後半まで引っぱられる"
+ },
+ "jijitsu": [
+  {
+   "bun": "2017年9月13日のメール。最初は支配するが、すぐに変わる。7席のうち4席を出資者側が指名し、すぐに指名するつもりはない",
+   "moto": "OpenAIの公開、LessWrongのまとめ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "12人、世界の運命を決める場なら16人。16人なら7票、自分の影響力は25%で安心できる最低限。残りの全員が反対なら、たぶん負けるべき",
+   "moto": "同上",
+   "kekka": "合っている。冒頭の要点では「25%でいい」とかぎかっこで引用していて、本人の言葉と違う。直した"
+  },
+  {
+   "bun": "新しい取締役には、1人を除く全員の賛成が要る",
+   "moto": "同上",
+   "kekka": "合っている。外すときも同じ条件"
+  },
+  {
+   "bun": "9月20日、連名のメールと、9分後の返事",
+   "moto": "LessWrongのまとめ。午後2時8分と2時17分。署名は Greg & Ilya",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "マスクの証言。過半数の株と4席を求めた。Teslaも最初は過半数で、今は約15%",
+   "moto": "PBS（AP）2026年4月29日",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ブロックマンの証言。いつ手放すかは自分で決める",
+   "moto": "Reuters 2026年5月5日",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "評決は、訴えるのが遅すぎたという理由",
+   "moto": "TechCrunch 5月18日",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2024年1月のTeslaの25%、持ち株は約13%、反対が賛成の2倍なら負ける",
+   "moto": "CNBC",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2026年2月、SpaceXがxAIを買収",
+   "moto": "Fortune 2月2日など、検索結果の見出し",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "6月12日に上場、上場後の議決権は約85%",
+   "moto": "TechCrunch 6月16日。85.1%",
+   "kekka": "合っている。5月21日の記事は、上場後は85%から下がるが50%は超えると見込んでいた"
+  },
+  {
+   "bun": "特別な株の93.6%を持つ。1株10票。CEOと会長から外すには、その株の過半数が要る",
+   "moto": "TechCrunch 5月21日、Axios",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "報酬の10億株は、企業価値7.5兆ドルと、火星の100万人の街が条件",
+   "moto": "TechCrunch 5月21日",
+   "kekka": "合っている。株が自分のものになる前から議決権は使える"
+  },
+  {
+   "bun": "線を守ったのか、という問い",
+   "moto": "2017年のメールの「最低限」、2024年の投稿",
+   "kekka": "抜け。25%は下限でもあり、上限の約束ではない。1文足した"
+  },
+  {
+   "bun": "人物帳のサツケバー「2017年当時の主任科学者」",
+   "moto": "TechCrunchなど2024年5月の退社記事の見出し",
+   "kekka": "2017年の肩書きは確かめられない。「元主任科学者」に直した"
+  }
+ ],
+ "nuke": [
+  "マスクは同じ9月20日の午後3時8分に、前の案をのめという最後通告ではない、と補足している。筋は変わらないので足していない"
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify",
+  "390px幅の画像を最後まで見た：崩れなし"
+ ],
+ "naoshita": [
+  "要点：「影響力は25%でいい」「みんなが反対なら、たぶん負けるべきだ」という引用→自分の影響力は25%が安心できる最低限で、頼んで入ってもらった残りの取締役が全員反対なら「たぶん負けるべきだ」",
+  "「嘘だったと決めつけるのは早いと思う。」の後に、25%は「少なくともこれだけは欲しい」という線でもあり、それより多く持たないと約束したわけではない、と足した",
+  "人物帳のサツケバーの肩書きを「OpenAIの共同創業者で、元主任科学者」に直した"
+ ],
+ "naosu": [],
+ "hitokoto": "12点。2017年のメールと2024年の投稿の同じ数字をつなぎ、上場後の約85%と比べたのが新しい。いちばん弱いのは視野で、話はマスク本人の中で完結している。取締役の追加条件から「薄めるかはマスク側が決められる」と読んだ所は、記事にも自分の読みだと書いてある。",
+ "links": [
+  {
+   "url": "https://openai.com/index/elon-musk-wanted-an-openai-for-profit",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman-and-openai-blog",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://pbs.org/newshour/nation/elon-musk-tells-his-side-of-openais-beginnings-in-trial-pitting-him-against-ceo-sam-altman",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://finance.yahoo.com/sectors/technology/articles/musk-wanted-80-billion-colonize-191152487.html",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.cnbc.com/2024/01/16/elon-musk-wants-more-control-of-tesla-seeks-25percent-voting-power.html/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.axios.com/2026/05/21/musk-ceo-spacex-control",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://techcrunch.com/2026/05/21/how-elon-musk-will-increase-his-power-through-the-spacex-ipo/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://techcrunch.com/2026/06/16/spacex-is-public-everything-you-need-to-know-post-ipo/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openAI/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.courthousenews.com/openai-president-says-elon-musk-didnt-know-enough-about-ai-to-run-company/",
+   "kekka": "WebFetchで開けた"
+  }
+ ]
+}
