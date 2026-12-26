@@ -1,0 +1,99 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 3,
+  "長持ち": 3,
+  "視野が広がる": 3,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "軍事機密を守るために書き換えられた戦時中の日本の地図を、訓練で知識を抑えられたClaude自身の話として読む話。",
+  "hikkakari": [],
+  "jouchou": []
+ },
+ "shiya": "4段目。主張は「知らないと言う誠実さは、自分の無知の場所が分かる者にしかできない。だからAIの正直さだけでは足りない」。抑えたことを知らせる提案は、その帰結として1段落だけ",
+ "katayori": "なし。会社の言い分に説得力があると認めた所と、自分たちだけは例外だという形を疑う所が並び、ほかの会社でも同じ強さで書ける",
+ "jijitsu": [
+  {
+   "bun": "1939〜1945年に印刷された地図の書き換え。飛行場、工場、発電所、貯水池が消され、荒れ地になっていることもある",
+   "moto": "国土地理院（旧版地図の案内）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "書き換えられた版を、定価の括弧で見分けられるものがある",
+   "moto": "国土地理院（旧版地図の案内）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "白く抜いた地図もあった",
+   "moto": "国土地理院（書き換えられた地図）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "事前学習の研究の依頼は、Opus 5.6からOpus 5.5に回し、利用者に表示する",
+   "moto": "Anthropic 12月18日と21日の発表",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "事前学習、構造、カーネルの知識を訓練で抑え、常に効いている",
+   "moto": "Anthropic 12月18日と21日の発表",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "6月は知らせずに回答を弱め、後から表示に変えた。見えない形は間違いだった",
+   "moto": "Anthropic 12月18日の発表",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "社内の研究用モデルには同じ制限がない。一度広まれば回収できない",
+   "moto": "Anthropic 12月18日の発表",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "はしごを引き上げているという批判",
+   "moto": "Simon Willison氏のブログ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "NVIDIAの「困惑する」という投稿",
+   "moto": "Tech Startups",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://techstartups.com/2026/12/21/anthropic-to-block-claude-from-helping-researchers-build-new-ai-models-sparking-industry-backlash/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.gsi.go.jp/common/000024734.pdf",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.gsi.go.jp/common/000272891.pdf",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [],
+ "naosu": [],
+ "hitokoto": "13点。地図のたとえが、隠されたと分かる隠し方と分からない隠し方の違いを最後まで支えている。弱いのは、終わりの要求（抑えたことを知らせてほしい）だけを見ると公表の提案に近いこと。"
+}
