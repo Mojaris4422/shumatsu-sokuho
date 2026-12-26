@@ -1,0 +1,81 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "寝かせる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 3,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "Claudeが見つけたという生物学の仮説の一覧に批判が相次ぎ、163番にはハーバード大学とスタンフォード大学の3人が反論した、という知らせ。",
+  "hikkakari": [],
+  "jouchou": []
+ },
+ "katayori": "前の版の偏り（発表文だけ）は直っている。今度は逆に、会社に不利な方へ事実がずれた",
+ "jijitsu": [
+  {
+   "bun": "3人の検討の中身（酵素の場所、反応場所が1つだけ、2種類の部品を交互につなぐ働きが示されていない、重さの計算は合う）",
+   "moto": "Wangらの検討のページ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "保留は途中のメモにあり、公開された文から消えていた",
+   "moto": "163番の公開ページ、Wangらの検討のページ",
+   "kekka": "間違い。保留は、公開ページの証拠1〜3の「Limitations」に今も載っている。Wangらも、そこを指して「無視して提案した」と批判している。Wccftechの「preliminary notes」という言い方に引っぱられたとみられる"
+  },
+  {
+   "bun": "研究者の反応",
+   "moto": "IFLScience",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "8件に特許出願の注記、応募の条件、結果は研究室のもの",
+   "moto": "explainX（ネイチャーの報道の紹介）",
+   "kekka": "合っている。ネイチャーの元記事は読んでいない。8件のうち6件は1つの出願にまとまっている"
+  },
+  {
+   "bun": "発表の中身",
+   "moto": "Anthropicの発表",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://www.anthropic.com/conjectures",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://rethinking-conjecture-163.github.io",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.iflscience.com/anthropic-publishes-hundreds-of-ai-generated-biological-conjectures-to-a-lukewarm-reception-among-scientists-85508",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://explainx.ai/blog/anthropic-claude-conjectures-patent-applications-eight-of-270-grant-terms-claimed-vs-verified-december-2026",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://conjectures.claude.com/genome-gazing/163",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [],
+ "naosu": [
+  "書くなら「保留は公開ページにも書いてあったのに、主張の強さは変わらなかった」が正しい筋。公開ページと検討のページを並べて書く",
+  "題、yoten、ひとことの「消えていた」をやめる"
+ ],
+ "hitokoto": "点は11点あるが、題とひとことの土台が事実と違うので載せない。2回目の差し戻しに当たるので、shiji/kaku.md の決まりどおり寝かせる。見に行く日は、助成の審査が始まる2027年1月7日。"
+}
