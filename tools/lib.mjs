@@ -5,8 +5,9 @@ import { fileURLToPath } from 'node:url';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const REPO = 'https://github.com/Mojaris4422/shumatsu-sokuho';
-export const TYPES = { musk: '今日のマスク師匠', gijutsu: '技術解説', news: 'ニュース', shasetsu: '社説' };
-export const DEPTH = { 1: '拾った', 2: '確かめた', 3: 'つながった', 4: '試した' };
+export const SITE = 'https://mojaris4422.github.io/shumatsu-sokuho/';
+// shasetsu は以前の呼び名「社説」の名残。URLと記録を変えないため、中の名前だけ残す
+export const TYPES = { musk: '今日のマスク師匠', gijutsu: '技術解説', news: 'ニュース', shasetsu: '論考' };
 const p = (...a) => path.join(ROOT, ...a);
 
 export function readJsonl(file) {

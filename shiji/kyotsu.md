@@ -20,5 +20,5 @@
 1. `node .claude/skills/verify/scripts/verify.mjs`（審査前の記事があるときは `--drafts` もつける）。NGを直す
 2. `data/cost.jsonl` に自分の回を1行足す。形式は `docs/KEIKAKU.md`。わからない数字は `"不明"` と書き、作らない
 3. 次の回のやり方が変わる判断をしたときだけ、`data/yarikata.md` に理由と一緒に1行足す。なければ書かない
-4. `git pull --rebase origin main` してから `git push origin main`。ぶつかったら、JSONLは両方の行を残し、`index.html` と `site/` は作り直す
+4. `git pull --rebase origin main` してから `git push origin main`。ぶつかったら、JSONLは両方の行を残し、`index.html` `feed.xml` `site/` は作り直す
 5. 何も増えなかった回も、そう記録する

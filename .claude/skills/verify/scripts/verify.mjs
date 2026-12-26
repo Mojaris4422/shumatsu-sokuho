@@ -3,7 +3,7 @@ import path from 'node:path';
 import { execFile, spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
-import { ROOT, REPO, TYPES, loadAll, readJsonl } from '../../../../tools/lib.mjs';
+import { ROOT, REPO, SITE, TYPES, loadAll, readJsonl } from '../../../../tools/lib.mjs';
 
 const drafts = process.argv.includes('--drafts');
 const tryExternal = process.argv.includes('--external');
@@ -41,7 +41,7 @@ for (const k of data.kiji) {
   if (m.type && !TYPES[m.type]) ng.push(`${k.file}: type「${m.type}」は使えない`);
   if (m.type === 'gijutsu' && !(m.fukasa >= 3)) ng.push(`${k.file}: 技術解説なのに深さが${m.fukasa}`);
   if (m.type === 'gijutsu' && !has(m.jiku)) ng.push(`${k.file}: 技術解説なのに jiku がない`);
-  if (m.type === 'shasetsu' && !(m.fukasa >= 3)) ng.push(`${k.file}: 社説なのに深さが${m.fukasa}`);
+  if (m.type === 'shasetsu' && !(m.fukasa >= 3)) ng.push(`${k.file}: 論考なのに深さが${m.fukasa}`);
   if (m.type === 'news' && !(m.fukasa >= 2)) ng.push(`${k.file}: ニュースなのに深さが${m.fukasa}`);
   for (const s of m.moto || []) if (!has(s.t) || !/^https?:\/\//.test(s.url || '')) ng.push(`${k.file}: moto に見出しかURLの抜け`);
   for (const n of m.neta || []) if (!netaIds.has(n)) ng.push(`${k.file}: ネタ帳に ${n} がない`);
@@ -75,7 +75,7 @@ for (const f of pages) {
   const html = fs.readFileSync(f, 'utf8');
   for (const [, raw] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     const u = raw.replaceAll('&amp;', '&');
-    if (/^https?:/.test(u)) { if (!u.includes('/issues/new?')) external.set(u, path.relative(OUT, f)); continue; }
+    if (/^https?:/.test(u)) { if (!u.includes('/issues/new?') && !u.startsWith(SITE) && !/^https:\/\/(x\.com\/intent|social-plugins\.line\.me|b\.hatena\.ne\.jp\/entry\/panel)/.test(u)) external.set(u, path.relative(OUT, f)); continue; }
     internal++;
     const [file, hash] = u.split('#');
     const target = file ? path.resolve(path.dirname(f), file) : f;
@@ -118,7 +118,7 @@ for (const width of [360, 390]) {
       const w = document.documentElement.clientWidth;
       const inScroller = (e) => e.closest('pre,.table');
       const over = [...document.body.querySelectorAll('*')].filter((e) => !inScroller(e) && e.getBoundingClientRect().right > w + 1).slice(0, 3).map((e) => `${e.tagName.toLowerCase()}「${e.textContent.trim().slice(0, 20)}」`);
-      const small = [...document.querySelectorAll('.fb,.top nav a')].filter((e) => e.getBoundingClientRect().height < 40).length;
+      const small = [...document.querySelectorAll('.fb,.sh:not([hidden]),.top nav a')].filter((e) => e.getBoundingClientRect().height < 40).length;
       const yoko = [...document.querySelectorAll('pre')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => ({ t: e.textContent.trim().slice(0, 24), bun: (e.textContent.match(/[ぁ-んァ-ヶ一-龠]/g) || []).length > 40 }));
       return { yoko, scroll: document.documentElement.scrollWidth > w, over, small };
     });
@@ -131,6 +131,14 @@ for (const width of [360, 390]) {
   }
   await page.close();
 }
+// 4. RSS：読める形か、載っている記事と数が合うか
+const feed = fs.readFileSync(path.join(OUT, 'feed.xml'), 'utf8');
+const fp = await browser.newPage();
+const items = await fp.evaluate((x) => { const d = new DOMParser().parseFromString(x, 'application/xml'); return d.querySelector('parsererror') ? -1 : d.querySelectorAll('item').length; }, feed);
+const want = Math.min(30, data.kiji.filter((k) => k.published || drafts).length);
+if (items !== want) ng.push(`feed.xml: ${items < 0 ? 'XMLとして読めない' : `${items}本しかない（${want}本のはず）`}`);
+// 5. 内部の記録（思索ノートと報告）へのリンクが、サイトに出ていないか
+for (const f of pages) for (const w of ['data/shisaku', 'data/hokoku']) if (fs.readFileSync(f, 'utf8').includes(w)) ng.push(`${path.relative(OUT, f)}: 内部の記録 ${w} へのリンクがある`);
 await browser.close();
 
 console.log(`${drafts ? '審査前もふくむ' : '公開する形の'}${pages.length}ページ、中のリンク${internal}本、外のリンク${external.size}本（確かめた${opened}本）、幅360/390px`);

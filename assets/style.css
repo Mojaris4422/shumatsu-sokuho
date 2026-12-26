@@ -30,10 +30,6 @@ ul,ol{padding-left:1.4em;margin:0 0 1.15em}li{margin:.35em 0}
 .kind{font-size:.85rem;font-weight:700;color:var(--sub);margin:0}
 .kind.musk{color:var(--musk)}.kind.gijutsu{color:var(--gijutsu)}.kind.news{color:var(--news)}.kind.shasetsu{color:var(--shasetsu)}
 .meta{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font-size:.85rem;color:var(--sub);margin-bottom:1.8em}
-.depth{display:inline-flex;align-items:center;gap:3px;font-size:.82rem;color:var(--sub)}
-.depth i{width:14px;height:6px;background:var(--line)}
-.depth i.on{background:var(--ink)}
-.depth span{margin-left:5px}
 .ref{color:inherit;text-decoration-style:dotted;text-decoration-color:var(--link);text-decoration-thickness:2px}
 code{font:.88em/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--code);padding:.1em .35em;border-radius:4px}
 pre{background:var(--code);padding:14px;border-radius:8px;overflow-x:auto;margin:0 0 1.3em}pre code{padding:0;background:none;overflow-wrap:normal}
@@ -44,6 +40,9 @@ th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px soli
 th{border-bottom-width:2px}
 blockquote{margin:0 0 1.2em;padding:2px 0 2px 16px;border-left:3px solid var(--line);color:var(--sub)}
 .src{font-size:.88rem;border-top:1px solid var(--line);margin-top:3em}.src h2,.kanso h2{font-size:1rem;margin-top:1.2em}
+.share div{display:flex;flex-wrap:wrap;gap:8px}.share h2{font-size:1rem;margin-top:2.6em}
+.sh{display:grid;place-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;font-size:.9rem;text-decoration:none;cursor:pointer}.sh[hidden]{display:none}
+.sh:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
 .kanso div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .fb{display:grid;place-items:center;min-height:52px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-weight:700;text-decoration:none;font-size:.95rem}
 .fb.hit{background:var(--mark);border-color:var(--mark);color:#10212b}

@@ -11,11 +11,12 @@ allowed-tools: Bash(node tools/build.mjs *) Bash(node .claude/skills/verify/scri
 1. 審査前の記事を見るとき：`node .claude/skills/verify/scripts/verify.mjs --drafts`
 2. 公開する形を見るとき：`node .claude/skills/verify/scripts/verify.mjs`
 
-どちらも先にサイトを作り直してから、次の3つを調べる。
+どちらも先にサイトを作り直してから、次の4つを調べる。
 
 - **必須項目**：記事の項目、審査の記録、用語帳・人物帳の参照、各データの項目
 - **リンク**：サイトの中のリンクは全部。このリポジトリのファイルを指すリンクは手元で確かめる。外のリンクは一覧に出す（通信制限のない環境なら `--external` で開いて確かめる）
 - **スマホ幅**：360pxと390pxで横にはみ出さないか。押せる場所の高さは足りるか。画像は `.preview/shots/` に出る
+- **RSSと内部の記録**：`feed.xml` が読める形で、載っている記事と数が合うか。思索ノートや報告へのリンクがサイトに出ていないか
 
 ## 結果の読み方
 
