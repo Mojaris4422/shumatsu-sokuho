@@ -12,7 +12,7 @@
 
 ## 変わった点
 
-- 2026-12-21：モデルと力の入れ具合を選べるプランが増えた（[元](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)。対象のプランは本文を未確認）
+- 2026-12-21：Pro、Max、Ultraで、モデルと力の入れ具合を選べるように。Teamは組織の設定が許す場合だけ（[元](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)）
 - 2026-12-10：研究プレビューを終え、一般向けに
 - 2026-10-21：研究プレビューとして公開
 

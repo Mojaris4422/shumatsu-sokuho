@@ -62,6 +62,17 @@ function hikaku(old, neu) {
   return [...out, ...add.map((a) => `+ ${cut(a, 500)}`)];
 }
 
+// 文章は同じで、置き場所だけが変わった行。別の見出しの下へ移ると意味が変わることがある（data/tameshi/2026-12-27-zero-kensa.md）
+function idou(old, neu) {
+  const kagi = (ls) => { const n = new Map(); let h = '先頭'; return ls.map((l) => { const c = n.get(l) || 0; n.set(l, c + 1); if (/^#+ /.test(l)) h = l; return { k: `${c}\t${l}`, l, h }; }); };
+  const a = new Map(kagi(old).map((x, i) => [x.k, { ...x, i }])), com = kagi(neu).filter((x) => a.has(x.k)).map((x) => ({ l: x.l, h: x.h, mae: a.get(x.k) }));
+  // 前の版での順番がいちばん長く保たれる並びを残し、そこから外れた行を「移った」とみなす
+  const tail = [], prev = [];
+  com.forEach((x, i) => { let lo = 0, hi = tail.length; while (lo < hi) { const m = (lo + hi) >> 1; if (com[tail[m]].mae.i < x.mae.i) lo = m + 1; else hi = m; } prev[i] = lo ? tail[lo - 1] : -1; tail[lo] = i; });
+  const keep = new Set(); for (let i = tail.length ? tail[tail.length - 1] : -1; i >= 0; i = prev[i]) keep.add(i);
+  return com.filter((x, i) => !keep.has(i)).map((x) => `⇅ ${cut(x.l, 200)}${x.mae.h === x.h ? '（同じ見出しの中で移動）' : `（前: ${cut(x.mae.h, 80)} → 後: ${cut(x.h, 80)}）`}`);
+}
+
 const readGz = (f) => JSON.parse(zlib.gunzipSync(fs.readFileSync(f)).toString());
 const writeSafe = (f, d) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(`${f}.tmp`, d); fs.renameSync(`${f}.tmp`, f); };
 const marks = new Map(fs.existsSync(SHIMON) ? fs.readFileSync(SHIMON, 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => { const [u, h, d] = l.split('\t'); return [u, { h, d }]; }) : []);
@@ -85,7 +96,7 @@ for (const [id, src] of Object.entries(SRC)) {
   for (const p of target) {
     const lines = got.get(p.url); if (!lines) continue;
     const h = shimon(lines), m = marks.get(p.url);
-    if (old[p.url]) { const d = hikaku(old[p.url].lines, lines); if (d.length) changed.push([p, d]); } else if (m && m.h !== h) blind.push(p.url); else if (!m && shitteru) added.push([p, lines]);
+    if (old[p.url]) { const d = [...hikaku(old[p.url].lines, lines), ...idou(old[p.url].lines, lines)]; if (d.length) changed.push([p, d]); } else if (m && m.h !== h) blind.push(p.url); else if (!m && shitteru) added.push([p, lines]);
     neu[p.url] = { mod: p.mod, lines };
     if (!m || m.h !== h) marks.set(p.url, { h, d: today });
   }
@@ -96,7 +107,7 @@ for (const [id, src] of Object.entries(SRC)) {
   added.forEach(([p, l]) => rep.push(`### 増えた ${p.url}`, cut(l.filter((x) => !/^(---|title:|url:|>|#)/.test(x)).slice(0, 3).join(' / '), 400), ''));
   gone.forEach((u) => rep.push(`### 消えた ${u}`, ''));
   blind.forEach((u) => rep.push(`### 変わったが、前の文章の控えがない ${u}`, ''));
-  changed.forEach(([p, d]) => rep.push(`### 書きかえ ${p.url}${p.mod ? `（更新 ${p.mod}）` : ''}`, ...d.slice(0, 15), ...(d.length > 15 ? [`ほか${d.length - 15}か所`] : []), ''));
+  changed.forEach(([p, d]) => rep.push(`### 書きかえ ${p.url}${p.mod ? `（更新 ${p.mod}）` : ''}`, ...d.slice(0, 15), ...(d.length > 15 ? [`ほか${d.length - 15}か所（短く切って並べる）`, ...d.slice(15).map((x) => cut(x, 160))] : []), ''));
   if (!dry) writeSafe(f, zlib.gzipSync(JSON.stringify(neu)));
 }
 

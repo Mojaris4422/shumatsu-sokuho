@@ -37,6 +37,8 @@
 
 ## 変わった点
 
+- 2026-12-22：長い返事を続きから再開できるResumable Messagesがベータに（[元](https://platform.claude.com/docs/en/build-with-claude/resumption)）
+- 2026-12-21：5.6の2つへの依頼に、書く速さを伝える説明がAPI側で足される（[元](https://claude.com/changelog/better-time-estimates)）
 - 2026-12-22：プロジェクトどうしでメッセージを送れるように（[元](https://claude.com/changelog/projects-can-message-each-other)）
 - 2026-12-21：Opus 5.6とSonnet 5.6。無料の利用者の標準はSonnet 5.6。5.5向けのコードがそのままでは動かない場合がある（[APIの更新履歴](https://platform.claude.com/docs/en/release-notes/overview)）
 - 2026-12-21：5.6の2つは、考えの要約を途中で流さなくなった（[元](https://claude.com/changelog/thinking-summaries-no-longer-stream)）。構造化出力も変更（[元](https://claude.com/changelog/structured-outputs-v2)）
