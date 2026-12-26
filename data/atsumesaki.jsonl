@@ -18,3 +18,12 @@
 {"id": "idlewords", "namae": "Maciej Cegłowskiのブログ Idle Words", "url": "https://idlewords.com/", "jotai": "候補", "yomikata": "畑違い枠。AIを外から眺める書き手", "hajime": "2026-12-25", "kigen": "2027-01-08", "keiro": "Simon Willisonの引用"}
 {"id": "modelfit", "namae": "ModelFit", "url": "https://modelfit.io/blog/mac-mini-48gb-local-llm-benchmark-qwen4-moe-vs-dense/", "jotai": "候補", "yomikata": "WebFetchで読める。測定の条件と失敗まで書く", "hajime": "2026-12-25", "kigen": "2027-01-08"}
 {"id": "symbolic", "namae": "Symbolic Software（暗号の専門企業）", "url": "https://symbolic.software/blog/2026-12-02-post-quantum-transition/", "jotai": "候補", "yomikata": "WebFetchで読める。暗号の話の裏取りに使う", "hajime": "2026-12-25", "kigen": "2027-01-08"}
+{"id": "claude-changelog", "namae": "Claudeアプリの更新履歴", "url": "https://claude.com/changelog", "jotai": "採用", "yomikata": "WebFetchで直近の1週間ほどが読める", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "claude-api-notes", "namae": "Claude APIの更新履歴", "url": "https://platform.claude.com/docs/en/release-notes/overview", "jotai": "採用", "yomikata": "WebFetchで読める", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "claude-code-changelog", "namae": "Claude Codeの更新履歴", "url": "https://code.claude.com/docs/en/changelog", "jotai": "採用", "yomikata": "WebFetchで読める。長いので前回の版より後だけ", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "openai-api-changelog", "namae": "OpenAI APIの更新履歴", "url": "https://developers.openai.com/api/docs/changelog", "jotai": "採用", "yomikata": "WebFetchで読める", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "openai-release-notes", "namae": "OpenAI製品の更新履歴", "url": "https://openai.com/products/release-notes", "jotai": "採用", "yomikata": "WebFetchで直近の数件が読める。ヘルプセンターは開けない", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "gemini-app-notes", "namae": "Geminiアプリの更新履歴", "url": "https://gemini.google/release-notes/", "jotai": "採用", "yomikata": "WebFetchで読める", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "gemini-releasebot", "namae": "Gemini APIの更新のまとめ（外部）", "url": "https://releasebot.io/updates/google/gemini-api", "jotai": "採用", "yomikata": "公式の写しが古いときの気付き用。裏は公式の料金ページで取る", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "workspace-notes", "namae": "Google Workspace開発者向け更新履歴", "url": "https://developers.google.com/workspace/release-notes", "jotai": "採用", "yomikata": "WebFetchで読める。木曜だけ", "hajime": "2026-12-26", "keiro": "仕様帳"}
+{"id": "cloudflare-ai-changelog", "namae": "CloudflareのAIの更新履歴", "url": "https://developers.cloudflare.com/changelog/product-group/ai/", "jotai": "採用", "yomikata": "WebFetchで読める。木曜だけ", "hajime": "2026-12-26", "keiro": "仕様帳"}

@@ -1,0 +1,53 @@
+# Gemini（Google）
+
+## 今の仕様：モデル（確認日 2026-12-26）
+
+料金は100万トークンあたりの入力／出力（米ドル）。
+
+| モデル | ID | 料金 | 無料枠 |
+| --- | --- | --- | --- |
+| Gemini 4 Carbon | `gemini-4-carbon` | 4／20 | なし |
+| Gemini 4 Neon | `gemini-4-neon` | 3／15 | なし |
+| Gemini Helium | `gemini-helium` | 1.50／7.50 | あり |
+| Gemini 4 Hydrogen | `gemini-4-hydrogen` | 1.50／7.50 | あり |
+| Gemini 3.8 Flash | `gemini-3.8-flash` | 0.75／3.75 | 未確認 |
+
+- HeliumはHydrogenの後継。名前から世代の「4」が外れた
+- Neonの文脈は100万トークン（[発表](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)）
+- 元：[料金](https://aistudio.google.com/docs/pricing)。以前の ai.google.dev の料金ページはここへ移る
+
+## 今の仕様：アプリのプラン（写しの日付 2026-12-25）
+
+| プラン | Geminiの上限 |
+| --- | --- |
+| Google AI Plus | プランなしの2倍 |
+| Google AI Pro | プランなしの4倍 |
+| Google AI Ultra 5x | Proの5倍 |
+| Google AI Ultra 20x | Proの20倍 |
+
+- 上限は5時間ごとに戻り、週ごとの上限もある。円の月額は写しに出ていなかった
+- 元：[Google AIのプラン（日本）](https://one.google.com/about/google-ai-plans/?gl=JP&hl=ja)
+
+## これからの予定（元は料金ページ）
+
+- 2027-01-01：3.8 Flashが0.75／3.75から1.50／7.50へ。2倍になる
+- 2027-01-12：Gemini 4の各モデルで、キャッシュへの書き込みが入力料金の1.25倍、読み出しが0.05倍に
+
+## 変わった点
+
+- 2026-12-15：Macアプリの画面操作が、アメリカ、インド、日本、韓国の無料の利用者にも（[アプリの更新履歴](https://gemini.google/release-notes/)）
+- 2026-12-14：1つの会話で動き続けるGeminiのエージェント。アメリカ、カナダ、オーストラリアなどで無料。日本は書かれていない（同上）
+- 2026-11-18：Gemini 4 Neon
+
+## 公式で確かめられていないこと
+
+APIの更新履歴の公式ページは、10月末から11月初めの古い写ししか開けなかった。次は、更新をまとめる[外部サイト](https://releasebot.io/updates/google/gemini-api)で見ただけ。
+
+- 12月18日：Heliumが正式版に（[9to5Google](https://9to5google.com/2026/12/18/gemini-helium/)も同じ日付）
+- 12月15日：Gemini 4 Argonが廃止予定に。Argonへの依頼がCarbonに回ることは[公式の文書](https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen)にもある
+- 12月1日：Gemini 2.5 ProとFlashが廃止予定に。CarbonとArgonの料金が2倍になったと書く記事もある
+
+## 見る場所
+
+- 毎日：外部サイトの一覧で気付き、公式の料金ページか文書で裏を取る。アプリの更新履歴
+- 月曜：料金、プラン

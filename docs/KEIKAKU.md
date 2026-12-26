@@ -62,6 +62,7 @@
 | ネタ帳 | `data/neta.jsonl` | `id` `hizuke` `midashi` `youyaku` `moto` `atsumesaki` `fukasa` `jotai`（拾った / 書ける / 記事にした / 寝かせる / つなげる / ボツ）`theme` `miru`（見に行く日）`riyu` |
 | テーマ帳 | `data/theme/<名前>.md` | 問い、深さ、わかったこと、わからないこと、予想と答え合わせ |
 | 集め先台帳 | `data/atsumesaki.jsonl` | `id` `namae` `url` `jotai`（採用 / 候補 / 外した / 読めない / 未確認）`yomikata` `hajime` `keiro`（どこから見つけたか）`kigen`（候補の期限） |
+| 仕様帳 | `data/shiyou/` | 主なAI製品と、つなぐ道具の、今の仕様、これからの予定、変わった点、公式で確かめられていないこと。書き方と見る頻度は `README.md` |
 | 用語帳 | `data/yogo.jsonl` | `id` `go` `gengo` `yomi` `imi` `moto` |
 | 人物帳 | `data/jinbutsu.jsonl` | `id` `namae` `yaku` `naiyo` `kakunin` `moto` |
 | 試した記録 | `data/tameshi/<日付>-<名前>.md` | 環境、手順、予想、結果、試していないこと。スクリプトは同じ名前で横に |

@@ -1,0 +1,54 @@
+# Claude（モデル、API、アプリ）
+
+## 今の仕様：モデル（確認日 2026-12-26）
+
+料金は100万トークンあたりの入力／出力（米ドル）。
+
+| モデル | ID | 料金 | 文脈 | 最大出力 | 知識の期限 |
+| --- | --- | --- | --- | --- | --- |
+| Fable 5.2 | `claude-fable-5-2` | 8／40 | 100万 | 12.8万 | 2026年6月 |
+| Opus 5.6 | `claude-opus-5-6` | 4／20 | 100万 | 12.8万 | 2026年10月 |
+| Sonnet 5.6 | `claude-sonnet-5-6` | 2／10 | 100万 | 12.8万 | 2026年10月 |
+| Haiku 5.5 | `claude-haiku-5-5` | 0.10／0.50 から | 100万 | 12.8万 | 2026年6月 |
+
+- Opus 5.6とSonnet 5.6は、考える動作を切れない。切る指定を送るとエラーになる。力の入れ具合は5段階で、初期値はmedium
+- 元：[モデル一覧](https://platform.claude.com/docs/en/about-claude/models/overview)、[Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview)、[発表](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+## 今の仕様：料金プラン（写しの日付 2026-12-26）
+
+| プラン | 月額（米ドル） | 使える量 |
+| --- | --- | --- |
+| Free | 0 | SonnetとHaikuだけ |
+| Pro | 20（年払いなら月17） | Freeより多い。Opus、Claude Code、Duetを含む |
+| Max | 100 | Proの5倍 |
+| Ultra | 200 | 週の量がProの10倍。確認済みのアカウントは5時間ごとの上限なし |
+| Team（標準の席） | 25（年払いなら20） | Proより多い |
+| Team（上位の席） | 125（年払いなら100） | 標準の席の5倍 |
+
+- FableはProだと追加の利用枠で使う。MaxとUltraでは週の上限の半分まで
+- 上限の具体的な数は公表されていない
+- 元：[料金](https://claude.com/pricing)
+
+## これからの予定
+
+- 2027-01-03：対象の有料プランで使える量が最大2倍になる期間が終わる（太平洋時間の午後4時）
+- 2027-01-22：Opus 4.5が終了
+- 終了の表：[モデルの廃止予定](https://platform.claude.com/docs/en/about-claude/model-deprecations)
+
+## 変わった点
+
+- 2026-12-22：プロジェクトどうしでメッセージを送れるように（[元](https://claude.com/changelog/projects-can-message-each-other)）
+- 2026-12-21：Opus 5.6とSonnet 5.6。無料の利用者の標準はSonnet 5.6。5.5向けのコードがそのままでは動かない場合がある（[APIの更新履歴](https://platform.claude.com/docs/en/release-notes/overview)）
+- 2026-12-21：5.6の2つは、考えの要約を途中で流さなくなった（[元](https://claude.com/changelog/thinking-summaries-no-longer-stream)）。構造化出力も変更（[元](https://claude.com/changelog/structured-outputs-v2)）
+- 2026-12-16：「Sign in with Claude」がベータに
+- 2026-12-09：Messages APIに非同期のツール
+- 2026-11-30：Sonnet 4.5が終了
+
+## 公式で確かめられていないこと
+
+- アプリの更新履歴は12月18〜22日の分だけ読めた。17日より前は、続きのページを開けていない
+
+## 見る場所
+
+- 毎日：[アプリの更新履歴](https://claude.com/changelog)（以前のリリースノートのページはここへ移った）、[APIの更新履歴](https://platform.claude.com/docs/en/release-notes/overview)
+- 月曜：モデル一覧、料金、廃止予定
