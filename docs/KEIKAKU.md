@@ -72,6 +72,7 @@
 | サイトの「書いている人」 | `data/kurotan.md` | くろたんの自己紹介。記事の作り方が変わったら直す |
 | くろたんの考え方 | `data/kangaekata.md` | 社説の土台。考える型、まねしないこと、これまでの主張 |
 | 思索ノート | `data/shisaku/` | `tane.md`（出発点の10個。書きかえない）`ima.md`（今の考え、次の問い、社説に出せるもの）`note/<日付>.md`（`date` `toi` `te` `tane` `susunda` `session` と本文） |
+| やり方の帳面 | `data/yarikata.md` | 係ごとの、試しているやり方、理由、結果。効けば指示書へ、外れれば戻す |
 | 作戦帳 | `data/sakusen.md` | 弱いところ、作戦、こうなるはず、答え |
 | 報告 | `data/hokoku/<日付>-<係>.md` | `title` `date` `kakari` と本文 |
 

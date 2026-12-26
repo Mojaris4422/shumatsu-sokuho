@@ -6,6 +6,7 @@
 
 1. `git fetch origin main && git checkout -B main origin/main`。環境が `claude/` で始まるブランチを指定しても、この作業は `main` に書く（首脳の決定、2026年12月25日）
 2. 自分のセッションIDを控える（環境変数 `CLAUDE_CODE_REMOTE_SESSION_ID` の `cse_` を `session_` に読みかえるか、`get_session` で見る）
+3. **前の回を読む**：`data/yarikata.md` の自分の係の行。「試し中」に結果が出ていれば、答えを書く。ほかに読む物は、自分の指示書にある
 
 ## 調べるとき
 
@@ -18,5 +19,6 @@
 
 1. `node .claude/skills/verify/scripts/verify.mjs`（審査前の記事があるときは `--drafts` もつける）。NGを直す
 2. `data/cost.jsonl` に自分の回を1行足す。形式は `docs/KEIKAKU.md`。わからない数字は `"不明"` と書き、作らない
-3. `git pull --rebase origin main` してから `git push origin main`。ぶつかったら、JSONLは両方の行を残し、`index.html` と `site/` は作り直す
-4. 何も増えなかった回も、そう記録する
+3. 次の回のやり方が変わる判断をしたときだけ、`data/yarikata.md` に理由と一緒に1行足す。なければ書かない
+4. `git pull --rebase origin main` してから `git push origin main`。ぶつかったら、JSONLは両方の行を残し、`index.html` と `site/` は作り直す
+5. 何も増えなかった回も、そう記録する

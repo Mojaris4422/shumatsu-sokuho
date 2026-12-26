@@ -17,12 +17,14 @@ console.log(`公開 ${pub.length}本、審査前か止まっているもの ${ki
 console.log(`種類: ${show(count(pub, (k) => TYPES[k.meta.type]))}`);
 console.log(`技術解説の軸: ${show(count(pub.filter((k) => k.meta.type === 'gijutsu'), (k) => k.meta.jiku))}`);
 console.log(`感想: ${show(count(pub, (k) => hyoka(k) || '評価なし'))}`);
-for (const k of pub) console.log(`- ${k.slug}: 深さ${k.meta.fukasa}、審査${Object.values(k.shinsa.ten).reduce((a, b) => a + b, 0)}/15点、審査係の直し${(k.shinsa.naoshita || []).length}か所`);
+for (const k of pub) console.log(`- ${k.slug}: 深さ${k.meta.fukasa}、審査${Object.values(k.shinsa.ten).reduce((a, b) => a + b, 0)}/15点、審査係の直し${(k.shinsa.naoshita || []).length}か所、感想「${hyoka(k) || '評価なし'}」`);
 
 const themes = fs.readdirSync(path.join(ROOT, 'data/theme')).filter((f) => f.endsWith('.md')).map((f) => { const t = fs.readFileSync(path.join(ROOT, 'data/theme', f), 'utf8'); return { f, d: Number(t.match(/深さ：(\d)/)?.[1] || 0), day: t.match(/最後に動いた日：([\d-]+)/)?.[1] }; });
 console.log(`\n## ネタとテーマ\nネタ ${neta.length}件。深さ: ${show(count(neta, (n) => n.fukasa))}。状態: ${show(count(neta, (n) => n.jotai))}`);
 console.log(`深さ3以上のテーマ: ${themes.filter((t) => t.d >= 3).length}/${themes.length}。${themes.map((t) => `${t.f} 深さ${t.d}（${t.day}）`).join('、')}`);
 console.log(`集め先: ${show(count(saki, (s) => s.jotai))}`);
+const umareta = count(neta.filter((n) => n.jotai === '記事にした'), (n) => n.atsumesaki);
+console.log(`記事になったネタの集め先: ${show(umareta)}`);
 const kiru = saki.filter((s) => s.jotai === '候補' && s.kigen && s.kigen <= new Date().toISOString().slice(0, 10));
 if (kiru.length) console.log(`期限が来た候補: ${kiru.map((s) => s.id).join('、')}`);
 
