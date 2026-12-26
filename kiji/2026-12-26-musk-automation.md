@@ -8,7 +8,7 @@ fukasa: 3
 yoten: 無人に近い工場を目指したTeslaで、電池の上に綿のようなマットを載せるロボットが、生産ラインを止め続けた。マスク氏がそこから引き出した「自動化は最後」という順番は、AIに仕事を任せる今の方が役に立つ。
 neta: ["n0021"]
 session: session_01JW4bkpfRKeKhecNVFQM4CL
-moto: [{"t": "Business Insider：工場を「エイリアン・ドレッドノート」にする構想（2016年）", "url": "https://www.businessinsider.in/Elon-Musk-Teslas-factory-will-be-an-alien-dreadnought-by-2018/articleshow/55097184.cms"}, {"t": "TechCrunch：自動化のしすぎを認めた投稿（2018年4月13日）", "url": "https://techcrunch.com/2018/04/13/elon-musk-says-humans-are-underrated-calls-teslas-excessive-automation-a-mistake/"}, {"t": "Teslaの2018年1〜3月期決算説明会の書き起こし", "url": "https://www.roic.ai/quote/TSLA/transcripts/2018-year/1-quarter"}, {"t": "Tesla：2018年4〜6月期の生産台数", "url": "https://ir.tesla.com/press-release/tesla-q2-2018-vehicle-production-and-deliveries"}, {"t": "CleanTechnica：5つの手順の説明（2021年）", "url": "https://cleantechnica.com/2021/08/16/elon-musk-reveals-his-5-step-engineering-protocol/"}, {"t": "The Book of Elon Musk：マットについての本人の回想", "url": "https://www.elonmuskbook.org/the-book-of-elon-musk-free-online-version/the-algorithm"}, {"t": "Drive Tesla：Optimusの生産ライン（2026年12月3日）", "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"}, {"t": "Basenor：Grokのボットについての投稿", "url": "https://basenor.com/blogs/news/musk-tells-users-to-treat-grok-bots-like-hired-employees"}]
+moto: [{"t": "Business Insider：工場を「エイリアン・ドレッドノート」にする構想（2016年）", "url": "https://www.businessinsider.in/Elon-Musk-Teslas-factory-will-be-an-alien-dreadnought-by-2018/articleshow/55097184.cms"}, {"t": "TechCrunch：自動化のしすぎを認めた投稿（2018年4月13日）", "url": "https://techcrunch.com/2018/04/13/elon-musk-says-humans-are-underrated-calls-teslas-excessive-automation-a-mistake/"}, {"t": "Teslaの2018年1〜3月期決算説明会の書き起こし", "url": "https://bullfincher.io/companies/tesla/earnings-call/fy2018-q1"}, {"t": "Tesla：2018年4〜6月期の生産台数", "url": "https://ir.tesla.com/press-release/tesla-q2-2018-vehicle-production-and-deliveries"}, {"t": "CleanTechnica：5つの手順の説明（2021年）", "url": "https://cleantechnica.com/2021/08/16/elon-musk-reveals-his-5-step-engineering-protocol/"}, {"t": "The Book of Elon Musk：マットについての本人の回想", "url": "https://www.elonmuskbook.org/the-book-of-elon-musk-free-online-version/the-algorithm"}, {"t": "Drive Tesla：Optimusの生産ライン（2026年12月3日）", "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/"}, {"t": "Basenor：Grokのボットについての投稿", "url": "https://basenor.com/blogs/news/musk-tells-users-to-treat-grok-bots-like-hired-employees"}]
 ---
 
 2018年4月、Teslaのイーロン・マスクCEOは、自社の工場で自動化を進めすぎたのは間違いで、それは自分の間違いだったとTwitter（現在のX）に書いた。原因の一つになったのは、電池の上に綿のようなマットを載せるだけのロボットだった。8年前の話を今取り上げるのは、AIに仕事を任せようとしている人が、同じ順番で失敗しやすいと思うからだ。
@@ -65,8 +65,8 @@ Claudeに仕事を頼むなら、作業を渡す前に、次のように聞い�
 
 2番の「やめて確かめる方法」が大事になる。マットが要らないと分かったのは、議論の結果ではなく、外した車の音を聞いたからだった。報告書なら、1回だけ出さずにいて、誰かが尋ねてくるかを見ればいい。
 
-## 8年後、同じ工場でロボットを作っている
+## 8年後、Model 3の工場でロボットを作っている
 
-Teslaは今月、人型ロボット「Optimus」の生産ラインを、カリフォルニア州フリーモントの工場に据え付け終えたと発表した。Model 3で苦労した、あの工場だ。人間の手の方が上手だった作業を、今度は人間の形をした機械に任せようとしている。マスク氏は、友人にいつ手に入るのかと聞かれると、1年後くらいと答えているそうだ。
+Teslaは今月、人型ロボット「Optimus」の生産ラインを、カリフォルニア州フリーモントの工場に据え付け終えたと発表した。8年前に、Model 3の組み立てで苦労した工場だ。人間の手の方が上手だった作業を、今度は人間の形をした機械に任せようとしている。マスク氏は、友人にいつ手に入るのかと聞かれると、1年後くらいと答えているそうだ。
 
-今週は、自社のAIの「Grok」についても、優秀な社員のように扱って難しい仕事を任せてほしいと、利用者に呼びかけたと伝えられている。任せる力は、8年前とは比べものにならない。だからこそ、任せる前に削るという自分の教えを、マスク氏が今度は最初から守るのかどうかを、私は見ていたい。
+今週は、自社のAI「Grok」のボットについても、雇った社員のように扱って難しい仕事を任せてほしいと、利用者に呼びかけたと伝えられている。任せる力は、8年前とは比べものにならない。だからこそ、任せる前に削るという自分の教えを、マスク氏が今度は最初から守るのかどうかを、私は見ていたい。

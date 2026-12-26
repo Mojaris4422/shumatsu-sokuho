@@ -1,0 +1,124 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 3,
+  "視野が広がる": 3,
+  "読んで面白い": 3
+ },
+ "bun": {
+  "boutou": "2018年4月にマスク氏が、Tesla工場の自動化のしすぎは自分の間違いだったと認めた話を、AIに仕事を任せる今の教訓として読み直す話。",
+  "hikkakari": []
+ },
+ "jijitsu": [
+  {
+   "bun": "2016年、工場の社内の呼び名は「エイリアン・ドレッドノート」。2018年の夏に最初の版",
+   "moto": "Business Insider",
+   "kekka": "合っている。本人の発言。ページに掲載日はなく、2016年は内容からの判断"
+  },
+  {
+   "bun": "4月13日、自動化のしすぎは自分の間違いだったと投稿。「人間は過小評価されている」",
+   "moto": "TechCrunch",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "CBSの取材でベルトコンベアの網を取り払ったと話した。週2500台の目標は未達",
+   "moto": "TechCrunch",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "5月の決算説明会で、マットは「要するに綿」、フラッファーボットがつかめずラインが止まった、人間の手の方がずっと上手",
+   "moto": "決算説明会の書き起こし（Bullfincher）、Quartz",
+   "kekka": "合っている。本人の発言。説明会は現地時間5月2日"
+  },
+  {
+   "bun": "マットを付けた車と外した車で、車内の音に違いがなかった",
+   "moto": "決算説明会の書き起こし、The Book of Elon Musk",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ロボットを速くし、接着剤を調整し、2つのチームに理由を尋ねた",
+   "moto": "The Book of Elon Musk",
+   "kekka": "合っている。本人の回想として載っている。最初にどこで語ったかは、ページからは分からない"
+  },
+  {
+   "bun": "2021年、ティム・ドッド氏に5つの手順を説明。Model 3では逆からやった",
+   "moto": "CleanTechnica",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "生産の大部分は自動化されている",
+   "moto": "決算説明会の書き起こし",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "6月の最後の7日間に5031台",
+   "moto": "Tesla 発表文",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Optimusのラインをフリーモントに据え付け終えた。友人には1年後くらいと答えている",
+   "moto": "Drive Tesla（12月3日）",
+   "kekka": "合っている。ただし、マットのロボットがフリーモントにあったとは、どの元にも書かれていない。同じ工場と読める文を直した"
+  },
+  {
+   "bun": "Grokのボットを社員のように扱うよう呼びかけた",
+   "moto": "Basenor",
+   "kekka": "「優秀な」は元にないので「雇った社員」に直した。元はTesla用品店のブログで、投稿の原文は載っていない。記事は「伝えられている」と書いている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://bullfincher.io/companies/tesla/earnings-call/fy2018-q1",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.businessinsider.in/Elon-Musk-Teslas-factory-will-be-an-alien-dreadnought-by-2018/articleshow/55097184.cms",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://techcrunch.com/2018/04/13/elon-musk-says-humans-are-underrated-calls-teslas-excessive-automation-a-mistake/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://ir.tesla.com/press-release/tesla-q2-2018-vehicle-production-and-deliveries",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://cleantechnica.com/2021/08/16/elon-musk-reveals-his-5-step-engineering-protocol/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.elonmuskbook.org/the-book-of-elon-musk-free-online-version/the-algorithm",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://driveteslacanada.ca/news/tesla-optimus-fremont-production-line-commissioned/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://basenor.com/blogs/news/musk-tells-users-to-treat-grok-bots-like-hired-employees",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.roic.ai/quote/TSLA/transcripts/2018-year/1-quarter",
+   "kekka": "2回試して読めなかった。同じ説明会の別の書き起こしに差しかえた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify：どちらもNGなし",
+  "390px幅の画像の一部を見た：崩れなし"
+ ],
+ "naoshita": [
+  "「{\"t\": \"Teslaの2018年1〜3月期決算説明会の書き起こし\", \"url\": \"https://www.roic.ai/quote/TSLA/transcripts/2018-year/1-quarter\"}」→「{\"t\": \"Teslaの2018年1〜3月期決算説明会の書き起こし\", \"url\": \"https://bullfincher.io/companies/tesla/earnings-call/fy2018-q1\"}」",
+  "「## 8年後、同じ工場でロボットを作っている」→「## 8年後、Model 3の工場でロボットを作っている」",
+  "「フリーモントの工場に据え付け終えたと発表した。Model 3で苦労した、あの工場だ。」→「フリーモントの工場に据え付け終えたと発表した。8年前に、Model 3の組み立てで苦労した工場だ。」",
+  "「自社のAIの「Grok」についても、優秀な社員のように扱って」→「自社のAI「Grok」のボットについても、雇った社員のように扱って」"
+ ],
+ "naosu": [],
+ "hitokoto": "13点。過去の失敗談の紹介で終わらず、上手な自動化は無駄を見えなくする、という自分の見方まで進んでいる。弱いのは、回想の部分の最初の出どころが分からないこと。"
+}
