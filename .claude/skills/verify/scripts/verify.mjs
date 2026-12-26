@@ -19,6 +19,7 @@ const need = {
   'data/jinbutsu.jsonl': ['id', 'namae', 'yaku', 'naiyo', 'kakunin', 'moto'],
   'data/cost.jsonl': ['kakari', 'hajime', 'model', 'token', 'kawari', 'kekka'],
   'data/dekinakatta.jsonl': ['hizuke', 'yaritakatta', 'riyu', 'saichosen'],
+  'data/henka.jsonl': ['id', 'mitsuketa', 'itsu', 'muki', 'seihin', 'naiyo', 'kakunin', 'happyo', 'moto'],
   'data/kanso.jsonl': ['issue', 'kiji', 'kaitei', 'kanso', 'hizuke'],
 };
 let data;

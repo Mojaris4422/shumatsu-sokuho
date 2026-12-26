@@ -63,10 +63,12 @@
 | テーマ帳 | `data/theme/<名前>.md` | 問い、深さ、わかったこと、わからないこと、予想と答え合わせ |
 | 集め先台帳 | `data/atsumesaki.jsonl` | `id` `namae` `url` `jotai`（採用 / 候補 / 外した / 読めない / 未確認）`yomikata` `hajime` `keiro`（どこから見つけたか）`kigen`（候補の期限） |
 | 仕様帳 | `data/shiyou/` | 主なAI製品と、つなぐ道具の、今の仕様、これからの予定、変わった点、公式で確かめられていないこと。書き方と見る頻度は `README.md` |
+| Claudeの変化 | `data/henka.jsonl` | `id` `mitsuketa`（見つけた日）`itsu`（変わった時期。推測ならそう書く）`muki`（できるようになった / できなくなった / 変わった）`seihin` `naiyo` `kakunin`（公式 / 手元 / 未確認）`happyo`（公式の更新履歴に、あり / なし / 不明）`moto` `memo` |
+| 文書の指紋 | `data/sabun/` | `tools/sabun.mjs` が書く。`shimon.tsv` はページごとの指紋と、それを初めて見た日。文章の控えは著作物なので公開せず、プロジェクトの共有フォルダの `claude-sabun/` に置く。控えが消えても、どのページが変わったかは指紋で分かる |
 | 用語帳 | `data/yogo.jsonl` | `id` `go` `gengo` `yomi` `imi` `moto` |
 | 人物帳 | `data/jinbutsu.jsonl` | `id` `namae` `yaku` `naiyo` `kakunin` `moto` |
 | 試した記録 | `data/tameshi/<日付>-<名前>.md` | 環境、手順、予想、結果、試していないこと。スクリプトは同じ名前で横に |
-| できなかった帳 | `data/dekinakatta.jsonl` | `hizuke` `yaritakatta` `riyu` `kawari` `saichosen` |
+| できなかった帳 | `data/dekinakatta.jsonl` | `hizuke` `yaritakatta` `riyu` `kawari` `saichosen` と、Claudeなどの機能なら `doko`（ここ / アプリ。どこで試せるか）`tameshikata` `rireki`（日付つきの結果）|
 | 審査の記録 | `data/shinsa/<記事>.json` | `session` `hizuke` `yukisaki` `ten`（5項目）`bun`（`boutou` `hikkakari` `jouchou`。文章の関門）`shiya`（論考だけ）`katayori`（Anthropicを扱う記事だけ）`jijitsu`（確かめた文と元）`nuke` `links` `ugokashita` `naoshita` `naosu` `hitokoto` |
 | 感想 | `data/kanso.jsonl` | `issue` `kiji` `kaitei`（どの版への感想か）`kanso` `hitokoto` `hizuke` |
 | コストの記録 | `data/cost.jsonl` | `kakari` `hajime` `fun` `model` `token` `kawari`（`kensaku` `shutoku` `file` `yarinaoshi`）`kekka`（`neta` `fukasa` `kiji`）`memo` |
