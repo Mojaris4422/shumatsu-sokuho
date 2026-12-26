@@ -1,0 +1,103 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 3,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 3
+ },
+ "bun": {
+  "boutou": "マスク氏が2027年にAIがほぼ全員の人間を上回ると投稿したので、過去の予告と並べて、期限が延びたのかを確かめる話。",
+  "hikkakari": [],
+  "jouchou": []
+ },
+ "jijitsu": [
+  {
+   "bun": "12月25日の投稿",
+   "moto": "Malay Mail",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2024年4月、おそらく来年の終わりごろ",
+   "moto": "Fortune",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2024年12月、一人の人間は2025年末までに超える可能性がますます高い。全員は2027年か2028年かもしれない。全部足したものは2030年まで",
+   "moto": "RT",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2025年6月、今年でなければ来年は確実",
+   "moto": "OfficeChai",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2026年1月、今年の終わりまでにできるかもしれず、来年には間違いなく。全人類の合計は2030年",
+   "moto": "Business Today",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2026年9月、来年の終わりか遅くとも2028年",
+   "moto": "Benzinga",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "11月の「到来した」",
+   "moto": "NewsBytes",
+   "kekka": "合っている。11月23日付の記事"
+  },
+  {
+   "bun": "時計を読む試験は50.6%と90.1%",
+   "moto": "Malay Mail",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2027年が始まると、遠い方の期限が「来年のこと」になる",
+   "moto": "暦",
+   "kekka": "間違い。「今年のこと」。直した"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/25/elon-musk-says-ai-will-be-smarter-than-almost-every-human-at-everything-by-2027/248480",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://fortune.com/2024/04/09/elon-musk-ai-smarter-than-humans-by-next-year/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://rt-english.com/news/609821-musk-ai-prediction/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://officechai.com/ai/digital-superintelligence-can-arrive-this-year-latest-by-next-year-elon-musk/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://businesstoday.in/wef-2026/story/wef-summit-davos-2026-elon-musk-ai-software-technology-computing-power-512501-2026-01-22",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.benzinga.com/markets/tech/26/09/61940520/elon-musk-says-ai-could-beat-all-fields-by-2028-far-faster-than-francois-chollets-10-20-year-forecast",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.newsbytesapp.com/news/business/welcome-to-singularity-musk-says-superintelligence-has-arrived/story",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「2027年が始まると、その遠い方が来年のことになる。」→「2027年が始まると、その遠い方が今年のことになる。」"
+ ],
+ "naosu": [],
+ "hitokoto": "12点。1回差し戻し、組み直した版で通した。予告はいつも遅れるという思い込みを、自分で崩す話になった。弱いのは、理由の部分が推測にとどまること。本文にも推測だと書いてある。"
+}

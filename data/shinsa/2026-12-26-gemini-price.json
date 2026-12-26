@@ -1,0 +1,69 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-26",
+ "yukisaki": "つなげる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 1,
+  "長持ち": 1,
+  "視野が広がる": 2,
+  "読んで面白い": 1
+ },
+ "bun": {
+  "boutou": "GoogleのGemini 3.8 FlashのAPI料金が、2027年1月1日から2倍になるという知らせ。",
+  "hikkakari": [],
+  "jouchou": []
+ },
+ "jijitsu": [
+  {
+   "bun": "3.8 Flashと3.6 Flashの料金と時期",
+   "moto": "Googleの料金ページ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "音声合成の2つも2倍",
+   "moto": "Googleの料金ページ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Heliumは1.50／7.50、キャッシュの読み出し0.075",
+   "moto": "Googleの料金ページ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "バッチは標準の半額。値上げ後のバッチは今の標準と同じ額",
+   "moto": "Googleの料金ページ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "1月12日からGemini 4のキャッシュへの書き込みが1.25倍",
+   "moto": "Googleの料金ページ、data/shiyou/gemini.md",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Heliumは並列のサブエージェント向けと説明されている",
+   "moto": "Googleの料金ページ",
+   "kekka": "読めた範囲では「大量の処理」とだけあり、サブエージェントの説明は見つからなかった"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://aistudio.google.com/docs/pricing",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://forkast.news/google-schedules-gemini-3-8-and-3-6-flash-api-price-increases-for-january-1-2027/",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [],
+ "naosu": [
+  "年明けに変わる各社の料金や仕様と合わせて1本にする。12月31日までに出さないと役に立たない",
+  "「並列のサブエージェント向け」の元を確かめる"
+ ],
+ "hitokoto": "7点。料金は全部合っているが、料金表を読めば分かる知らせで、年が明けると古くなる。年明けに変わる各社の料金や仕様をまとめた1本の中に入れると生きる。"
+}
