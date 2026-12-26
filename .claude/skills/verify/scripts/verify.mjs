@@ -69,6 +69,7 @@ for (const k of data.kiji) {
   if (atarashii && k.shinsa?.yukisaki === '載せる') {
     const toi = k.shinsa.bun?.toi || [];
     const nashi = sentences(k).filter((s) => s.kind !== 'ひとこと' && !toi.some((t) => t.bun?.length >= Math.min(12, s.t.length) && s.t.startsWith(t.bun) && has(t.kotae)));
+    if (!has(k.shinsa.bun?.honyaku)) ng.push(`data/shinsa/${k.slug}.json: 翻訳記事に見えないかの確認（bun の honyaku）がない`);
     if (nashi.length) ng.push(`data/shinsa/${k.slug}.json: 問いと答えがない文が${nashi.length}つある（例：「${nashi[0].t.slice(0, 24)}」）。答えが記事にないなら、載せずに直す`);
   }
   if (k.shinsa) {
