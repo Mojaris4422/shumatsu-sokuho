@@ -37,7 +37,12 @@
   }
  ],
  "nuke": [],
- "links": [],
+ "links": [
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-26-ninety-five.md",
+   "kekka": "同じファイルをリポジトリの中で読み、横のプログラムを動かした"
+  }
+ ],
  "ugokashita": [
   "verify --drafts と公開する形の verify",
   "python3 data/tameshi/2026-12-26-ninety-five.py：記録と同じ数字が出た"
