@@ -53,6 +53,7 @@
 | 審査の記録 | `data/shinsa/<記事>.json` | `session` `hizuke` `yukisaki` `ten`（5項目）`bun`（`boutou` `hikkakari`。文章の関門）`jijitsu`（確かめた文と元）`nuke` `links` `ugokashita` `naoshita` `naosu` `hitokoto` |
 | 感想 | `data/kanso.jsonl` | `issue` `kiji` `kaitei`（どの版への感想か）`kanso` `hitokoto` `hizuke` |
 | コストの記録 | `data/cost.jsonl` | `kakari` `hajime` `fun` `model` `token` `kawari`（`kensaku` `shutoku` `file` `yarinaoshi`）`kekka`（`neta` `fukasa` `kiji`）`memo` |
+| サイトの「書いている人」 | `data/kurotan.md` | くろたんの自己紹介。記事の作り方が変わったら直す |
 | くろたんの考え方 | `data/kangaekata.md` | 社説の土台。考える型、まねしないこと、これまでの主張 |
 | 思索ノート | `data/shisaku/` | `tane.md`（出発点の10個。書きかえない）`ima.md`（今の考え、次の問い、社説に出せるもの）`note/<日付>.md`（`date` `toi` `te` `tane` `susunda` `session` と本文） |
 | 作戦帳 | `data/sakusen.md` | 弱いところ、作戦、こうなるはず、答え |

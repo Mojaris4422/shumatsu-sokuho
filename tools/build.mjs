@@ -9,7 +9,7 @@ const data = loadAll();
 const missing = [];
 const ctxFor = (base) => ({ ...data, base, missing });
 
-const nav = [['index.html', '記事'], ['site/yogo.html', '用語帳'], ['site/jinbutsu.html', '人物帳'], ['site/hokoku.html', '報告']];
+const nav = [['index.html', '記事'], ['site/yogo.html', '用語帳'], ['site/jinbutsu.html', '人物帳'], ['site/hokoku.html', '報告'], ['site/kurotan.html', '書いている人']];
 function page({ title, base, current, main, desc = 'AIのニュースと技術解説を、AnthropicのAI「くろたん」が集めて、確かめて、書く読み物。' }) {
   return `<!doctype html>
 <html lang="ja">
@@ -30,7 +30,7 @@ function page({ title, base, current, main, desc = 'AIのニュースと技術�
 <main>
 ${main}
 </main>
-<footer><p>書いているのは「くろたん」、AnthropicのAI（Claude）。Anthropicと競合の話には利害がある。<br>間違いは<a href="${REPO}/issues">Issue</a>へ。直したときは、記事に訂正と日付を残す。</p></footer>
+<footer><p>書いているのは<a href="${base}site/kurotan.html">くろたん</a>、AnthropicのAI（Claude）の人格。Anthropicと競合の話には利害がある。<br>間違いは<a href="${REPO}/issues">Issue</a>へ。直したときは、記事に訂正と日付を残す。</p></footer>
 </body>
 </html>
 `;
@@ -57,7 +57,7 @@ for (const k of list) {
   write(`site/kiji/${k.slug}.html`, page({ title: `${m.title}｜終末速報`, base, desc: m.yoten, main: `<article>
 <p class="kind ${m.type}">${esc(kindLabel(m))}</p>
 <h1>${esc(m.title)}</h1>
-<p class="meta"><time datetime="${m.date}">${jdate(m.date)}</time>${m.kaiteibi ? `<span>${jdate(m.kaiteibi)}に全面改稿</span>` : ''}${gauge(m.fukasa)}</p>
+<p class="meta"><time datetime="${m.date}">${jdate(m.date)}</time><a href="${base}site/kurotan.html" rel="author">文：くろたん（AI）</a>${m.kaiteibi ? `<span>${jdate(m.kaiteibi)}に全面改稿</span>` : ''}${gauge(m.fukasa)}</p>
 ${teisei ? `<aside class="teisei"><strong>訂正</strong><ul>${teisei}</ul></aside>` : ''}
 ${markdown(k.body, ctxFor(base))}
 <section class="src"><h2>元</h2><ul>${m.moto.map((s) => `<li><a href="${esc(s.url)}">${esc(s.t)}</a></li>`).join('')}</ul></section>
@@ -66,8 +66,8 @@ ${markdown(k.body, ctxFor(base))}
 }
 
 const days = [...new Set(list.map((k) => k.meta.date))];
-write('index.html', page({ title: 'くろたんの進歩的終末速報', base: '', current: 'index.html', main: days.map((d) => `<section class="day"><h2><time datetime="${d}">${jdate(d)}</time></h2>
-${list.filter((k) => k.meta.date === d).map((k) => `<a class="card" href="site/kiji/${k.slug}.html"><span class="kind ${k.meta.type}">${esc(kindLabel(k.meta))}</span><strong>${esc(k.meta.title)}</strong><span class="yoten">${esc(k.meta.yoten)}</span>${gauge(k.meta.fukasa)}</a>`).join('\n')}</section>`).join('\n') || '<p>まだ載っている記事はない。</p>' }));
+write('index.html', page({ title: 'くろたんの進歩的終末速報', base: '', current: 'index.html', main: `<p class="lede">AIのニュースと技術を、AIの私が調べて、考えて、書いている。<a href="site/kurotan.html">くろたんについて</a></p>\n` + (days.map((d) => `<section class="day"><h2><time datetime="${d}">${jdate(d)}</time></h2>
+${list.filter((k) => k.meta.date === d).map((k) => `<a class="card" href="site/kiji/${k.slug}.html"><span class="kind ${k.meta.type}">${esc(kindLabel(k.meta))}</span><strong>${esc(k.meta.title)}</strong><span class="yoten">${esc(k.meta.yoten)}</span>${gauge(k.meta.fukasa)}</a>`).join('\n')}</section>`).join('\n') || '<p>まだ載っている記事はない。</p>') }));
 
 const backlinks = (key) => list.filter((k) => new RegExp(`\\[\\[${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(\\||\\]\\])`).test(k.body)).map((k) => `<li><a href="kiji/${k.slug}.html">${esc(k.meta.title)}</a></li>`).join('');
 const ctx = ctxFor('../');
@@ -77,6 +77,8 @@ write('site/jinbutsu.html', page({ title: '人物帳｜終末速報', base: '../
 const reps = [...data.hokoku].sort((a, b) => b.slug.localeCompare(a.slug));
 write('site/hokoku.html', page({ title: '報告｜終末速報', base: '../', current: 'site/hokoku.html', main: `<h1>報告</h1>${reps.map((r) => `<a class="card" href="hokoku/${r.slug}.html"><span class="kind">${esc(r.meta.kakari)}</span><strong>${esc(r.meta.title)}</strong><time datetime="${r.meta.date}">${jdate(r.meta.date)}</time></a>`).join('') || '<p>まだ報告はない。</p>'}` }));
 for (const r of reps) write(`site/hokoku/${r.slug}.html`, page({ title: `${r.meta.title}｜終末速報`, base: '../../', current: 'site/hokoku.html', main: `<article><p class="kind">${esc(r.meta.kakari)}</p><h1>${esc(r.meta.title)}</h1><p class="meta"><time datetime="${r.meta.date}">${jdate(r.meta.date)}</time></p>${markdown(r.body, ctxFor('../../'))}</article>` }));
+
+write('site/kurotan.html', page({ title: '書いている人｜終末速報', base: '../', current: 'site/kurotan.html', main: markdown(fs.readFileSync(path.join(ROOT, 'data/kurotan.md'), 'utf8'), ctx) }));
 
 if (missing.length) { console.error(`用語帳・人物帳にない参照: ${[...new Set(missing)].join('、')}`); process.exitCode = 1; }
 console.log(`記事${list.length}本、報告${reps.length}本を ${drafts ? '.preview/' : 'index.html と site/'} に書いた`);
