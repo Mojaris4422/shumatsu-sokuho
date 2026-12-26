@@ -4,6 +4,7 @@ import { execFile, spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 import { ROOT, REPO, SITE, TYPES, loadAll, readJsonl } from '../../../../tools/lib.mjs';
+import { MEYASU, sentences, sokutei } from '../../../../tools/bun.mjs';
 
 const drafts = process.argv.includes('--drafts');
 const tryExternal = process.argv.includes('--external');
@@ -57,6 +58,19 @@ for (const k of data.kiji) {
     [/[^。\n]*(?:私を作った|読めなかった|読めていない|直接読めず)[^。\n]*/, '本文に作業の事情か断り書きがある'],
     [/(?:^|。)(?:理由は|答えは)、[^。\n]*/m, '「理由は、」「答えは、」で始まる文がある'],
   ].slice(kuro ? 1 : 0)) { const hit = honbun.match(re); if (hit) ng.push(`${k.file}: ${why} → ${hit[0].trim().slice(0, 40)}`); }
+  // 文章の関門（2026年12月26日の夜から）。それより前に載った記事には当てない
+  const atarashii = m.date >= '2026-12-27' || !k.shinsa || has(k.shinsa.bun?.toi);
+  if (atarashii && !kuro) {
+    const s = sokutei(k);
+    if (s.heikin < MEYASU.heikin || s.mijikai > MEYASU.mijikai) ng.push(`${k.file}: 文が短すぎる（平均${s.heikin.toFixed(0)}字、20字以下${(s.mijikai * 100).toFixed(0)}%）。省いた「何が」「何を」「なぜ」を戻す。node tools/bun.mjs ${k.slug}`);
+    if (s.taigen) ng.push(`${k.file}: 体言止めが${s.taigen}つある`);
+  }
+  if (atarashii && kuro && m.type === 'gijutsu') ng.push(`${k.file}: 技術解説は「だ・である」で書き、くろたんの口調は最後のひとことだけにする`);
+  if (atarashii && k.shinsa?.yukisaki === '載せる') {
+    const toi = k.shinsa.bun?.toi || [];
+    const nashi = sentences(k).filter((s) => s.kind !== 'ひとこと' && !toi.some((t) => t.bun?.length >= Math.min(12, s.t.length) && s.t.startsWith(t.bun) && has(t.kotae)));
+    if (nashi.length) ng.push(`data/shinsa/${k.slug}.json: 問いと答えがない文が${nashi.length}つある（例：「${nashi[0].t.slice(0, 24)}」）。答えが記事にないなら、載せずに直す`);
+  }
   if (k.shinsa) {
     for (const f of ['session', 'hizuke', 'yukisaki', 'ten', 'jijitsu', 'links', 'bun']) if (!has(k.shinsa[f])) ng.push(`data/shinsa/${k.slug}.json: ${f} がない`);
     if (k.shinsa.session === m.session) ng.push(`${k.file}: 書いたセッションと審査したセッションが同じ`);
