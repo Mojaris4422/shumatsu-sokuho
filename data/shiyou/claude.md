@@ -1,6 +1,6 @@
 # Claude（モデル、API、アプリ）
 
-## 今の仕様：モデル（確認日 2026-12-26）
+## 今の仕様：モデル（確認日 2026-12-28）
 
 料金は100万トークンあたりの入力／出力（米ドル）。
 
@@ -11,10 +11,10 @@
 | Sonnet 5.6 | `claude-sonnet-5-6` | 2／10 | 100万 | 12.8万 | 2026年10月 |
 | Haiku 5.5 | `claude-haiku-5-5` | 0.10／0.50 から | 100万 | 12.8万 | 2026年6月 |
 
-- Opus 5.6とSonnet 5.6は、考える動作を切れない。切る指定を送るとエラーになる。力の入れ具合は5段階で、初期値はmedium
+- Opus 5.6とSonnet 5.6は、考える動作を切れない。切る指定を送るとエラーになる。力の入れ具合は5段階で、初期値はmedium。Fable 5.2の初期値はhigh
 - 元：[モデル一覧](https://platform.claude.com/docs/en/about-claude/models/overview)、[Opus 5.6](https://platform.claude.com/docs/en/models/opus-5-6/overview)、[発表](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
 
-## 今の仕様：料金プラン（写しの日付 2026-12-26）
+## 今の仕様：料金プラン（確認日 2026-12-28）
 
 | プラン | 月額（米ドル） | 使える量 |
 | --- | --- | --- |
@@ -25,6 +25,7 @@
 | Team（標準の席） | 25（年払いなら20） | Proより多い |
 | Team（上位の席） | 125（年払いなら100） | 標準の席の5倍 |
 
+- APIに使える枠が付く：Maxは月100ドル、Ultraは月200ドル、Teamは全体で月500ドルまで（いつからかは調べていない）
 - FableはProだと追加の利用枠で使う。MaxとUltraでは週の上限の半分まで
 - 上限の具体的な数は公表されていない
 - 元：[料金](https://claude.com/pricing)
