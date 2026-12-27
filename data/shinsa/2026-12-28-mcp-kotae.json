@@ -1,0 +1,108 @@
+{
+ "session": "session_01JW4bksotuJ77uBweeL9osz",
+ "hizuke": "2026-12-28",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "自分で作った道具の答えのうち、注意書きだけがAIに届かず消える話。在庫7個、予約3個の例で、2段落目までで分かった。",
+  "hikkakari": [
+   "「ほかのプログラムからも使うなどの理由で structuredContent を残したいなら」から Cursor の段落まで：Claude Code と Cursor で消える側が逆なので、どちらがどちらか一度戻って確かめた。記事の言葉だけで答えられる"
+  ],
+  "yomitai": "はい。手本の claude-p-stdin と同じく、黙って起きる失敗を具体例1つで最後まで追える。自分の道具の調べ方と直し方がそのまま使える"
+ },
+ "katayori": "なし。Claude Codeの不親切な所を、公式文書に載っていないことも含めて書いている。仕様の側の事情も書いてあり、Cursorの不具合と同じ強さで扱っている",
+ "jijitsu": [
+  {
+   "bun": "contentとstructuredContentを別の中身で返すと、AIには {\"kazu\":7} だけが届く",
+   "moto": "審査係が同じ版（Claude Code 2.1.358）で試験を動かし直した",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "表の6行（FastMCP、Python SDK、TypeScript SDK）",
+   "moto": "同じ版の部品を入れて 2026-12-28-mcp-buhin.mjs を動かし直した。9通りとも記録と同じ",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "画像はstructuredContentと一緒でも届く。isErrorを付けると文章だけが届く",
+   "moto": "2026-12-28-mcp-todoku.mjs を動かし直した",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "同じJSONをcontentにも入れるべき（SHOULD）。古い相手のため",
+   "moto": "MCPの仕様 2025-11-25版",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Agent SDKのページに、文章の方は届かないという説明がある",
+   "moto": "Claude公式。TypeScriptの tool() についての説明で、Pythonの @tool は structuredContent をそもそも渡さない",
+   "kekka": "条件が抜けていた。直した"
+  },
+  {
+   "bun": "Claude CodeのMCPのページに structuredContent の語がない",
+   "moto": "code.claude.com/docs/en/mcp.md をcurlで取り、数えて0件",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "5月の不具合報告、Web版とChatGPTでは届いた、Roblox Studioの報告、閉じられている",
+   "moto": "Issue 55677（5月2日）と5月3日のコメント",
+   "kekka": "合っている。閉じた理由は書かれていない"
+  },
+  {
+   "bun": "Cursorの8月の報告と、担当者の返事",
+   "moto": "公式フォーラム、8月3日と4日",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "FastMCPは辞書を返すと両方に同じ中身を入れる",
+   "moto": "動かし直した結果と、FastMCPの文書",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-28-mcp-buhin.md",
+   "kekka": "手元のファイルで確かめた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-28-mcp-todoku.md",
+   "kekka": "手元のファイルで確かめた"
+  },
+  {
+   "url": "https://modelcontextprotocol.io/specification/2025-11-25/server/tools",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/agent-sdk/custom-tools",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/issues/55677",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://forum.cursor.com/t/mcp-tool-results-containing-only-structuredcontent-are-silently-dropped/167346",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/jlowin/fastmcp/blob/main/docs/servers/tools.mdx",
+   "kekka": "raw.githubusercontent.com の同じ文書をWebFetchで開けた（GitHubの画面は取得制限）"
+  }
+ ],
+ "ugokashita": [
+  "2026-12-28-mcp-buhin.mjs と 2026-12-28-mcp-todoku.mjs を、同じ版で動かし直した。結果は記録と同じ",
+  "verify --drafts と公開する形の verify",
+  "390px幅の画像を見た：崩れなし。コードの2か所は横に送って読む形"
+ ],
+ "naoshita": [
+  "Agent SDKのページの説明に「TypeScriptで書いた道具に」の条件を足した"
+ ],
+ "naosu": [],
+ "hitokoto": "11点。部品ごとの試験を自分でしていて、同じ結果を再現できた。弱いのは意外さと長持ち。仕様を読んだ人なら予想がつき、Claude Codeの扱いも版で変わりうる。両方に同じことを書くという結論は、変わっても残る。"
+}
