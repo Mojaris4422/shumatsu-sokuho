@@ -45,8 +45,8 @@ export function loadAll() {
   const kiji = loadMd('kiji').map((k) => {
     const s = p('data/shinsa', `${k.slug}.json`);
     const shinsa = fs.existsSync(s) ? JSON.parse(fs.readFileSync(s, 'utf8')) : null;
-    // 審査が「載せる」で、書いたセッションと審査したセッションが違うときだけ公開する
-    const published = Boolean(shinsa && shinsa.yukisaki === '載せる' && shinsa.session && k.meta.session && shinsa.session !== k.meta.session);
+    // 審査が「載せる」で、審査したセッションが、書いたセッションとも推敲したセッションとも違うときだけ公開する
+    const published = Boolean(shinsa && shinsa.yukisaki === '載せる' && shinsa.session && k.meta.session && shinsa.session !== k.meta.session && shinsa.session !== k.meta.suikou);
     return { ...k, shinsa, published };
   });
   return { kiji, yogo: readJsonl('data/yogo.jsonl'), jinbutsu: readJsonl('data/jinbutsu.jsonl'), hokoku: loadMd('data/hokoku') };

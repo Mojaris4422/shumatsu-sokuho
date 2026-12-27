@@ -53,6 +53,7 @@ for (const k of data.kiji) {
   if (k.shinsa) {
     for (const f of ['session', 'hizuke', 'yukisaki', 'ten', 'jijitsu', 'links', 'bun']) if (!has(k.shinsa[f])) ng.push(`data/shinsa/${k.slug}.json: ${f} がない`);
     if (k.shinsa.session === m.session) ng.push(`${k.file}: 書いたセッションと審査したセッションが同じ`);
+    if (m.suikou && k.shinsa.session === m.suikou) ng.push(`${k.file}: 推敲したセッションと審査したセッションが同じ`);
     const ten = Object.values(k.shinsa.ten || {}).reduce((a, b) => a + b, 0);
     if (k.shinsa.yukisaki === '載せる' && m.type !== 'musk' && ten < 10) ng.push(`data/shinsa/${k.slug}.json: ${ten}点で「載せる」になっている`);
   }

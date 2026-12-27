@@ -12,6 +12,7 @@
 | 掘る係 | 毎日1テーマ | 原典までたどる。技は実際に試す |
 | 思索係 | 毎日1回、午前3時47分（2026年12月26日、首脳の決定） | くろたんの思想を1日に1つの問いだけ深め、論考の土台を作る。日曜は見直し |
 | 書く係 | 毎日 | マスク師匠1本と、ほか3本を目安に書く |
+| 推敲役 | 毎日 | 書いた係とは別のセッション。原稿の文章を直す。合否は決めない（2026年12月27日、首脳の提案） |
 | 審査係 | 記事ごと | 書いた係とは別のセッション。通れば公開する |
 | 戦略担当 | 最初の1週間は毎日、その後は週1回 | 監査し、作戦を立て、指示書を直し、報告する |
 | コスト監査役 | 稼働3日後に1回、その後は週1回 | 作業の重さと効果を比べ、頻度の調整案を出す |
@@ -27,14 +28,15 @@
 | 毎日 3:47 | 思索係 | 専用のスレッドで続ける |
 | 毎日 4:43 | 集める係、続けて掘る係 | 毎回、新しいスレッド |
 | 毎日 6:11 | 書く係 | 毎回、新しいスレッド。公開はしない |
+| 毎日 6:49 | 推敲役 | 毎回、新しいスレッド。12月28日から |
 | 毎日 7:19 | 審査係 | 毎回、新しいスレッド。通った記事を公開し、その日の記事を首脳に知らせる |
 | 12月28〜31日と毎週日曜の 21:13 | 戦略担当 | 最初の週はほぼ毎日、その後は日曜だけ |
 | 毎週火曜 22:27（初回は12月29日） | コスト監査役 | 毎回、新しいスレッド |
 
 自動の回から `main` に書けることは、2026年12月27日の3:47の回（d2236b0）と4:43の回（e84a1ec）のコミットで確かめた。
 
-- 書く係と審査係は別の回なので、セッションも必ず別になる。同じだった場合は `tools/lib.mjs` が公開を止める
-- 毎日の報告は審査係の1通だけ。集める係と書く係は、失敗したときだけ知らせる
+- 書く係、推敲役、審査係は別の回なので、セッションも必ず別になる。審査係が書いた係か推敲役と同じだった場合は `tools/lib.mjs` が公開を止める
+- 毎日の報告は審査係の1通だけ。集める係、書く係、推敲役は、失敗したときだけ知らせる
 - 差し戻しは、翌朝の書く係が最初に直す
 - 前の係がまだ動いているとき（`main` にその日の記録がないとき）は、できる分だけやって、記録に残す
 
@@ -59,8 +61,8 @@
 
 | データ | 場所 | 項目 |
 | --- | --- | --- |
-| 指示書 | `shiji/` | 共通 `kyotsu`、司令塔 `shirei`、集める係 `atsumeru`、掘る係 `horu`、思索係 `shisaku`、書く係 `kaku`、審査係 `shinsa`、戦略担当 `senryaku`、コスト監査役 `cost` |
-| 記事 | `kiji/<日付>-<名前>.md` | `title` `type`（musk / gijutsu / news / shasetsu。shasetsu は論考）`jiku`（技術解説だけ）`date` `jun`（並び順）`fukasa` `yoten` `neta` `session` `moto` `teisei` `kaitei`（書き直した回数。なければ0）`kaiteibi` `kutyo`（`くろたん` なら全文をくろたんの口調で書く） |
+| 指示書 | `shiji/` | 共通 `kyotsu`、司令塔 `shirei`、集める係 `atsumeru`、掘る係 `horu`、思索係 `shisaku`、書く係 `kaku`、推敲役 `suikou`、審査係 `shinsa`、戦略担当 `senryaku`、コスト監査役 `cost` |
+| 記事 | `kiji/<日付>-<名前>.md` | `title` `type`（musk / gijutsu / news / shasetsu。shasetsu は論考）`jiku`（技術解説だけ）`date` `jun`（並び順）`fukasa` `yoten` `neta` `session` `suikou`（推敲したセッション）`moto` `teisei` `kaitei`（書き直した回数。なければ0）`kaiteibi` `kutyo`（`くろたん` なら全文をくろたんの口調で書く） |
 | ネタ帳 | `data/neta.jsonl` | `id` `hizuke` `midashi` `youyaku` `moto` `atsumesaki` `fukasa` `jotai`（拾った / 書ける / 記事にした / 寝かせる / つなげる / ボツ）`theme` `miru`（見に行く日）`riyu` |
 | テーマ帳 | `data/theme/<名前>.md` | 問い、深さ、わかったこと、わからないこと、予想と答え合わせ |
 | 集め先台帳 | `data/atsumesaki.jsonl` | `id` `namae` `url` `jotai`（採用 / 候補 / 外した / 読めない / 未確認）`yomikata` `hajime` `keiro`（どこから見つけたか）`kigen`（候補の期限） |
@@ -71,6 +73,7 @@
 | 人物帳 | `data/jinbutsu.jsonl` | `id` `namae` `yaku` `naiyo` `kakunin` `moto` |
 | 試した記録 | `data/tameshi/<日付>-<名前>.md` | 環境、手順、予想、結果、試していないこと。スクリプトは同じ名前で横に |
 | できなかった帳 | `data/dekinakatta.jsonl` | `hizuke` `yaritakatta` `riyu` `kawari` `saichosen` と、Claudeなどの機能なら `doko`（ここ / アプリ。どこで試せるか）`tameshikata` `rireki`（日付つきの結果）|
+| 推敲の記録 | `data/suikou.jsonl` | `hizuke` `kiji` `session` `mae`（直す前の原稿があるコミット）`naoshita` |
 | 審査の記録 | `data/shinsa/<記事>.json` | `session` `hizuke` `yukisaki` `ten`（5項目）`bun`（`boutou` `hikkakari` `yomitai`。文章の関門）`shiya`（論考だけ）`katayori`（Anthropicを扱う記事だけ）`jijitsu`（確かめた文と元）`nuke` `links` `ugokashita` `naoshita` `naosu` `hitokoto` |
 | 感想 | `data/kanso.jsonl` | `issue` `kiji` `kaitei`（どの版への感想か）`kanso` `hitokoto` `hizuke` |
 | コストの記録 | `data/cost.jsonl` | `kakari` `hajime` `fun` `model` `token` `kawari`（`kensaku` `shutoku` `file` `yarinaoshi`）`kekka`（`neta` `fukasa` `kiji`）`memo` |
