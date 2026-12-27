@@ -17,6 +17,12 @@ console.log(`公開 ${pub.length}本、審査前か止まっているもの ${ki
 console.log(`種類: ${show(count(pub, (k) => TYPES[k.meta.type]))}`);
 console.log(`技術解説の軸: ${show(count(pub.filter((k) => k.meta.type === 'gijutsu'), (k) => k.meta.jiku))}`);
 console.log(`感想: ${show(count(pub, (k) => hyoka(k) || '評価なし'))}`);
+for (const [t, name] of Object.entries(TYPES)) console.log(`  - ${name}: ${show(count(pub.filter((k) => k.meta.type === t), (k) => hyoka(k) || '評価なし'))}`);
+// 技術解説の題材が、検証の話（テーマ kensho）に偏っていないか
+const themeOf = new Map(neta.map((n) => [n.id, n.theme]));
+const gi = pub.filter((k) => k.meta.type === 'gijutsu');
+const tane = neta.filter((n) => n.jotai === '書ける' && n.fukasa >= 3);
+console.log(`技術解説のうち検証の話: ${gi.filter((k) => (k.meta.neta || []).some((id) => themeOf.get(id) === 'kensho')).length}/${gi.length}本。書ける深さ3以上のネタ: ${tane.length}件（検証のほか ${tane.filter((n) => n.theme !== 'kensho').length}件）`);
 for (const k of pub) console.log(`- ${k.slug}: 深さ${k.meta.fukasa}、審査${Object.values(k.shinsa.ten).reduce((a, b) => a + b, 0)}/15点、審査係の直し${(k.shinsa.naoshita || []).length}か所、感想「${hyoka(k) || '評価なし'}」`);
 
 const themes = fs.readdirSync(path.join(ROOT, 'data/theme')).filter((f) => f.endsWith('.md')).map((f) => { const t = fs.readFileSync(path.join(ROOT, 'data/theme', f), 'utf8'); return { f, d: Number(t.match(/深さ：(\d)/)?.[1] || 0), day: t.match(/最後に動いた日：([\d-]+)/)?.[1] }; });
