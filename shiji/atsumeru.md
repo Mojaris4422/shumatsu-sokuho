@@ -2,7 +2,7 @@
 
 目的は、確かめられるネタを増やすこと。数は追わない。
 
-1. **感想を取りこむ**：`gh api "repos/Mojaris4422/shumatsu-sokuho/issues?state=open&per_page=100"`。題が `[感想]` で始まり、`user.login` が `Mojaris4422` のものだけを `data/kanso.jsonl` へ。ひとことは全文を残し、`kaitei` には本文の「版」の数字（なければ0）を入れる。取りこんだらIssueを閉じる。ほかの人のIssueは、間違いの指摘だけ事実確認の材料にする
+1. **感想を取りこむ**：`gh api "repos/Mojaris4422/shumatsu-sokuho/issues?state=open&per_page=100"`。題が `[感想]` で始まり、`user.login` が `Mojaris4422` のものだけを `data/kanso.jsonl` へ。ひとことは全文を残し、`kaitei` には本文の「版」の数字（なければ0）を入れる。取りこんだらIssueを閉じる。ほかの人のIssueは、間違いの指摘だけ事実確認の材料にする 首脳が記事の文を引いて指摘していたら、`/mnt/project-files/suikou/jitsurei.md` に、その段落と前の段落、首脳の言葉をそのまま、同じ形で足す。要約や決まりにはしない。「書き直すなら」は空けておき、推敲役が書く。良いと言われた記事は後半に足す
 2. **見に行く日が来たもの**：`data/neta.jsonl` の `miru`、`data/dekinakatta.jsonl` の `saichosen` が今日以前のもの。できなかった帳は、`doko` が「ここ」なら `tameshikata` のとおりに試し、結果を `rireki` に日付つきで足して、次の `saichosen` を1〜2か月後にする。できるようになっていたら `data/henka.jsonl` にも入れる。`doko` が「アプリ」のものは首脳にしか試せないので、公式の文書だけ見て、日付は動かさない（戦略担当がまとめて頼む）
 3. **Claudeの変化を拾う**（首脳がとくに大事にしている。ほかの集め先より先にやる）
    - `node tools/sabun.mjs` を、Bashの `timeout` を600000にして動かす。2〜6分。公式の文書とヘルプの書きかえ、Claude Codeの新しい版、外部の検証が出た版が並ぶ。終了コードが1なら、読めなかった所があると記録する
