@@ -1,0 +1,142 @@
+{
+ "session": "session_01JW4bkqGm5mHa1zG7tTsXnR",
+ "hizuke": "2026-12-29",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 3
+ },
+ "bun": {
+  "boutou": "カメラだけで走るはずのTeslaが、レーダーを自分で作って載せ、電源を切っていた話。2段落目までで分かった。",
+  "hikkakari": [
+   "いちばん分かりにくいのは「この3つは、似ているようで、確かめていることが違う」の段落。3つが何かは直前の段落の言葉で答えられたので、つっかえた所には入れない"
+  ],
+  "yomitai": "はい。「存在しない」と言った物が2年後に車に載っていた、という順番で読ませ、感心と疑問の両方が残る"
+ },
+ "katayori": "なし。結論を出さずに隠した人としては書いていない。霧の中でもカメラで見えるという動画にマスクが同意していたことが抜けていて、霧の節がマスクに不利だったので足した",
+ "jijitsu": [
+  {
+   "bun": "2016年、カメラの確認なしでレーダーが主役。霧、ほこり、雨、雪を通る",
+   "moto": "公式ブログの写し",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2021年4月の投稿",
+   "moto": "CleanTechnica。4月10日",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "技術者の反対、雨粒と強い日差し、費用、5月の発表",
+   "moto": "Washington Post（Yahoo掲載）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "とても解像度の高いレーダーなら良いが、存在しない",
+   "moto": "Electrek 2022年6月と2025年8月。前者は2021年6月、後者は5月の発言とする。記事は「同じ年」なので影響なし",
+   "kekka": "合っている。「今のレーダー」の「今の」は元にないので外した"
+  },
+  {
+   "bun": "2022年6月の届け出、翌年の分解",
+   "moto": "Electrek、InsideEVs（2023年6月14日）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2023年10月の決算説明会",
+   "moto": "Nasdaqの書き起こし。実験、3とYに予定なし、レーダーだけのブレーキ、食い違いの問題",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2025年8月26日の投稿",
+   "moto": "Hansshow。投稿番号から計算した時刻も米国の8月26日",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2026年11月22日の返信",
+   "moto": "検索結果に出た本文とInternet Info Agency。投稿番号の時刻も米国の11月22日",
+   "kekka": "合っている。きっかけの動画は「霧が消えた」という主張で、マスクは同意していた。書き足した"
+  },
+  {
+   "bun": "霧の中の比較や数字は、これらの投稿からは分からない",
+   "moto": "答えがある前提の言葉で検索し直し、Yahoo Finance（12月1日）とElectrek（2025年8月28日）も開いた。比べた数字は出てこなかった",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "NHTSAの調査。約320万台、9件、亡くなった人",
+   "moto": "Electrek。3,203,754台、死者1人",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "5月に生産終了、跡地はOptimus",
+   "moto": "Jalopnik",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "きっかけの動画の主張と、マスクの同意（書き足した）"
+ ],
+ "links": [
+  {
+   "url": "https://tech-insider.org/electric-vehicles/research/2016/0911.html",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://cleantechnica.com/2021/04/10/elon-musk-shares-a-bit-more-detail-about-tesla-fsds-pure-vision/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.yahoo.com/lifestyle/elon-musk-knocked-teslas-full-154355264.html",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://electrek.co/2022/06/08/tesla-files-use-new-radar-confused/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://insideevs.com/news/671961/tesla-model-x-hardware-4-radar-confirmed/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/tesla-tsla-q3-2023-earnings-call-transcript",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/1960455342631928281",
+   "kekka": "Xは開けない。1960455342631928281はHansshowの引用、2124469602700956103は検索結果に出た本文とInternet Info Agencyで確かめた。日付は投稿番号からも計算した"
+  },
+  {
+   "url": "https://www.hansshow.com/blogs/hansshow-tesla-news/tesla-s-elon-musk-takes-another-shot-at-waymo-s-capabilities-stemming-from-lidar",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2124469602700956103",
+   "kekka": "Xは開けない。1960455342631928281はHansshowの引用、2124469602700956103は検索結果に出た本文とInternet Info Agencyで確かめた。日付は投稿番号からも計算した"
+  },
+  {
+   "url": "https://english.news18a.com/news/english_317268.html",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://electrek.co/2026/03/19/nhtsa-upgrades-tesla-fsd-visibility-investigation-3-2-million-vehicles/",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://www.jalopnik.com/2173749/last-tesla-model-s-and-model-x-off-production-line/",
+   "kekka": "WebFetchで開けた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify",
+  "スマホ幅の画像を見た"
+ ],
+ "naoshita": [
+  "「運転支援ソフトの[[FSD]]を霧の中で使った動画をXに載せ、[[@musk|イーロン・マスク]]がそれに反応して、レーダーを足すとかえってノイズが増えると書いた。すると、」→「運転支援ソフトの[[FSD]]を使うと霧がすっかり消える、という動画をXに載せた。[[@musk|イーロン・マスク]]はそれに同意し、レーダーを足すとかえってノイズが増えると書いた。すると、」",
+  "「今のレーダーを足すより、カメラだけの方が安全になる確率は高い。」→「レーダーを足すより、カメラだけの方が安全になる確率は高い。」",
+  "「マスクの側から答えるなら、たぶんこうなる。普段はカメラを信じ、」→「マスクの側から答えるなら、まず、あの動画のように霧の中でもカメラで見えている、と言うだろう。それに、普段はカメラを信じ、」",
+  "「これは筋の通った反論で、2023年に」→「この切りかえの難しさは筋の通った反論で、2023年に」"
+ ],
+ "naosu": [],
+ "hitokoto": "11点。12月28日の差し戻し（結論を話していないと書いていた）は直っている。本人の結論を話の途中に置き、その先の問いに進めた。弱いのは、発言を並べた記事で、新しい数字がない所。"
+}
