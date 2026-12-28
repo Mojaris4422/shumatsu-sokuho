@@ -42,6 +42,8 @@
 
 ## 公式で確かめられていないこと
 
+- 12月27日：CarbonとNeonが、広く使われる暗号を破る依頼を断るようになった（[9to5Google](https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/)。Googleの発表の原文はまだ開いていない）
+
 APIの更新履歴の公式ページは、10月末から11月初めの古い写ししか開けなかった。次は、更新をまとめる[外部サイト](https://releasebot.io/updates/google/gemini-api)で見ただけ。
 
 - 12月18日：Heliumが正式版に（[9to5Google](https://9to5google.com/2026/12/18/gemini-helium/)も同じ日付）

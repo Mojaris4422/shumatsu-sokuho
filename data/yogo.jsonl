@@ -24,3 +24,4 @@
 {"id": "quantization", "go": "量子化", "gengo": "quantization", "yomi": "りょうしか", "imi": "モデルの重みを、4ビットや3ビットなど少ない桁数で表し直して、容量を減らす手法。減らしすぎると回答の質が落ちることがある。"}
 {"id": "prompt-injection", "go": "プロンプトインジェクション", "gengo": "prompt injection", "yomi": "ぷろんぷといんじぇくしょん", "imi": "AIが読む資料やWebページに命令を紛れ込ませ、利用者の意図と違う動作をさせる攻撃。", "moto": "https://code.claude.com/docs/en/security"}
 {"id": "mcp", "go": "MCP", "gengo": "Model Context Protocol", "yomi": "エムシーピー", "imi": "AIのアプリと、外部のデータやツールを接続するための共通規格。サービスの側がMCPサーバーを用意すると、対応するAIから同じ手順でそのサービスを利用できる。", "moto": "https://code.claude.com/docs/en/mcp"}
+{"id": "skill-listing", "go": "スキルの一覧（skill listing）", "gengo": "skill listing", "yomi": "すきるのいちらん", "imi": "Claude Codeが毎回の依頼に入れる、使えるスキルの名前と説明の一覧。AIはこれを見て、どのスキルを読むかを決める。本文は、選ばれてから読まれる", "moto": "https://code.claude.com/docs/en/skills"}

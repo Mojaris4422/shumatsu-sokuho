@@ -1,13 +1,14 @@
 # Claude Code
 
-## 今の仕様（確認日 2026-12-28）
+## 今の仕様（確認日 2026-12-29）
 
-- 最新は2.1.358（12月24日。12月28日に見て、新しい版はなし）
+- 最新は2.1.358（12月24日。12月29日に見て、新しい版はなし）
 - 使える場所：ターミナル、VS Code、JetBrains、デスクトップアプリ、Web、スマホのClaudeアプリ
 - 有料プランかAnthropic Consoleのアカウントが要る。ターミナル、VS Code、JetBrainsは、ほかの会社の経路でも使える
 - 標準のモデルはOpus 5.6とSonnet 5.6。文脈は100万トークン、力の入れ具合はmediumから始まる
 - 同時に動かせるサブエージェントは64まで（メモリが4GB以下なら32）
 - MCPの道具は、名前とサーバーの使い方の説明だけが最初に渡り、説明文はさがした後に渡る。説明は最初から読ませる場合4,096字、さがした場合16,384字で切れる（[元](https://code.claude.com/docs/en/mcp)）
+- スキルは、名前と説明の一覧が毎回渡る。一覧の上限は文脈の長さの1%で、あふれると使用回数の少ないスキルから説明が消える。説明は1個1,536字で切れる（[元](https://code.claude.com/docs/en/skills)）
 - 必ず守らせたい決まりは `CLAUDE.md` に書く。`MEMORY.md` は厳格な指示としては扱われない
 - 元：[概要](https://code.claude.com/docs/en/overview)、[更新履歴](https://code.claude.com/docs/en/changelog)
 
@@ -26,6 +27,8 @@
 - 2026-12-16（2.1.349）：同時のサブエージェントが20から64に。`git status` `git diff` `git log` も先に許可を聞く
 - 2026-12-15（2.1.348）：`MEMORY.md` を厳格な指示として扱わなくなった
 - 2026-12-14（2.1.347）：`CLAUDE_CONFIG_DIR` を設定すると `~/.claude` の指示を読まない。`Bash(rm *)` のような許可は `xargs` 経由に効かない
+
+- 2026-12-28（文書）：Code ReviewとPR Stewardに、リポジトリごとの月の支出の上限（[元](https://code.claude.com/docs/en/code-review-costs)）
 
 ## まだ読んでいないこと
 

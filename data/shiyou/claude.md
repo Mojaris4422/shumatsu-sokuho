@@ -43,6 +43,7 @@
 - 2026-12-22：プロジェクトどうしでメッセージを送れるように（[元](https://claude.com/changelog/projects-can-message-each-other)）
 - 2026-12-21：Opus 5.6とSonnet 5.6。無料の利用者の標準はSonnet 5.6。5.5向けのコードがそのままでは動かない場合がある（[APIの更新履歴](https://platform.claude.com/docs/en/release-notes/overview)）
 - 2026-12-21：5.6の2つは、考えの要約を途中で流さなくなった（[元](https://claude.com/changelog/thinking-summaries-no-longer-stream)）。構造化出力も変更（[元](https://claude.com/changelog/structured-outputs-v2)）
+- 2026-12-18：ログイン情報の保存がベータに。米国のPro、Max、Ultraだけ（[元](https://claude.com/changelog/saved-logins-for-browser-tasks)）
 - 2026-12-16：「Sign in with Claude」がベータに
 - 2026-12-09：Messages APIに非同期のツール
 - 2026-11-30：Sonnet 4.5が終了
