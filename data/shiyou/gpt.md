@@ -23,6 +23,8 @@
 - 個人向けはFree、Go、Plus、Pro。仕事向けはBusiness、Enterpriseなど。[公式の料金ページ](https://chatgpt.com/pricing)の写しには金額が出ていなかった
 - dots（頼まれる前にも動くエージェント。Claude Duetに近い）：Plus、Pro、Businessに含まれ、Enterpriseでは標準で有効。12月2日の発表で欧州経済領域、イギリス、スイスにも広げるとした（[元](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/)）
 
+- 使用量の上限：12月から、Plus、Pro、Businessは、ChatGPTとCodexで1つの枠を分け合う。深く考えるモデル、音声、画像の生成は数え、Instantの文字のチャット（Web検索、ファイルへの質問、Pythonを含む）は数えない（[ヘルプ](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)。見た日 2026-12-30、写しの日付は不明）
+
 ## これからの予定
 
 - 2027-01-14：Enterpriseのdotsが有料に（13日までは追加料金なし）
@@ -37,7 +39,7 @@
 
 ## 公式で確かめられていないこと
 
-ヘルプセンター（help.openai.com）は開けない。次は、更新をまとめる外部サイトで見ただけ。
+ヘルプセンター（help.openai.com）は、12月30日に個別の記事が開けた。更新履歴のページはまだ試していない。次は、更新をまとめる外部サイトで見ただけ。
 
 - 12月23日：ChatGPTのChatからGPT-5.6 Solがなくなった（APIは別）
 - 2027年1月15日：Intel版MacのChatGPTアプリの対応が終わる

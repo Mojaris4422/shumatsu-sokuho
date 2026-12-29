@@ -336,7 +336,7 @@ https://claude.com/docs/third-party/claude-desktop/network-proxy	98fa871731	2026
 https://claude.com/docs/third-party/claude-desktop/offline-installation	5bde7b0893	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/older-servers	1a963dbc87	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/organization-plugins	56dff05947	2026-12-26
-https://claude.com/docs/third-party/claude-desktop/overview	c339d391ca	2026-12-26
+https://claude.com/docs/third-party/claude-desktop/overview	0871abf219	2026-12-30
 https://claude.com/docs/third-party/claude-desktop/plugin-marketplaces	3acea4f353	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/plugin-mcp-servers	7a92ee67ca	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/scheduled-tasks	d9570bf861	2026-12-26
@@ -450,7 +450,7 @@ https://code.claude.com/docs/en/data-usage	3980dff332	2026-12-26
 https://code.claude.com/docs/en/debug-your-config	fb4afdaefa	2026-12-29
 https://code.claude.com/docs/en/deep-links	11e9b0f2fa	2026-12-26
 https://code.claude.com/docs/en/desktop	571670e97f	2026-12-28
-https://code.claude.com/docs/en/desktop-ios-simulator	35e8b62d03	2026-12-26
+https://code.claude.com/docs/en/desktop-ios-simulator	feb0a3e906	2026-12-30
 https://code.claude.com/docs/en/desktop-linux	a637357b7d	2026-12-26
 https://code.claude.com/docs/en/desktop-quickstart	6d77eff4fb	2026-12-26
 https://code.claude.com/docs/en/desktop-scheduled-tasks	b5f6d58a55	2026-12-26
@@ -544,7 +544,7 @@ https://code.claude.com/docs/en/prompt-library	5959ac4509	2026-12-26
 https://code.claude.com/docs/en/quickstart	7bf915cd8f	2026-12-26
 https://code.claude.com/docs/en/remote-control	5bcfead604	2026-12-29
 https://code.claude.com/docs/en/routines	7b1a7efb18	2026-12-29
-https://code.claude.com/docs/en/sandbox-admin-config	9412d3f451	2026-12-26
+https://code.claude.com/docs/en/sandbox-admin-config	53163c6f37	2026-12-30
 https://code.claude.com/docs/en/sandbox-environments	82225bf2eb	2026-12-29
 https://code.claude.com/docs/en/sandbox-reference	43bb6c683c	2026-12-29
 https://code.claude.com/docs/en/sandbox-setup	b36df4da64	2026-12-29
@@ -572,7 +572,7 @@ https://code.claude.com/docs/en/server-managed-settings	e9d3521b3c	2026-12-26
 https://code.claude.com/docs/en/sessions	53662bb951	2026-12-29
 https://code.claude.com/docs/en/settings	19281713f1	2026-12-26
 https://code.claude.com/docs/en/settings-example	0b59e33164	2026-12-26
-https://code.claude.com/docs/en/settings-reference	fd9cb67a9b	2026-12-29
+https://code.claude.com/docs/en/settings-reference	3ab70bc1bf	2026-12-30
 https://code.claude.com/docs/en/setup	f7ea6d0dfa	2026-12-26
 https://code.claude.com/docs/en/share-sessions	945c8697dd	2026-12-26
 https://code.claude.com/docs/en/ship-command	8c37190ca2	2026-12-26
@@ -1291,6 +1291,7 @@ https://support.claude.com/en/articles/19080023-use-live-translation	2e1c4150aa	
 https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion	30a0cd3ca6	2026-12-26
 https://support.claude.com/en/articles/19100238-get-started-with-smart-reports-mcp	2feee98e3f	2026-12-26
 https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds	cc6deef109	2026-12-26
+https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude	2afee22d25	2026-12-30
 https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for	21f45c595b	2026-12-26
 https://support.claude.com/en/articles/7996853-introduction-to-prompt-design	b7082d6f80	2026-12-26
 https://support.claude.com/en/articles/7996857-my-prompt-isn-t-giving-me-a-helpful-answer	c694573c16	2026-12-26
