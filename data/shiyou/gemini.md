@@ -16,6 +16,13 @@
 - Neonの文脈は100万トークン（[発表](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)）
 - 元：[料金](https://aistudio.google.com/docs/pricing)。以前の ai.google.dev の料金ページはここへ移る
 
+## 今の仕様：APIでのPDFの読み方（見た日 2026-12-29。ページに日付はない）
+
+- Heliumは、標準でページの画像だけを受け取る。文字も渡すには `content_layers` に `["page_image", "page_text"]` を指定し、文字の分も料金がかかる
+- Carbon、Neon、Hydrogenは、標準で画像と文字の両方を受け取り、両方に料金がかかる。Gemini 3と2.5は、文字の分は無料
+- 画像は1ページ約560トークン（medium）。lowは約280、highは約1,120
+- 元：[文書の読み方](https://aistudio.google.com/docs/document-processing)
+
 ## 今の仕様：アプリのプラン（写しの日付 2026-12-27）
 
 | プラン | Geminiの上限 |

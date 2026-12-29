@@ -15,6 +15,8 @@
 - GPT-6.3 Astraの文脈は105万トークン、最大出力は12.8万
 - 元：[モデル一覧](https://developers.openai.com/api/docs/models)
 
+- APIにPDFを渡すと、文字とページの画像の両方が届く。画像の細かさは `detail` で選び、省くとGPT-5.6以降は `high`（[元](https://developers.openai.com/api/docs/guides/file-inputs.md)、12月16日の写し）
+
 ## 今の仕様：ChatGPT（写しの日付 2026-12-15）
 
 - 個人向けはFree、Go、Plus、Pro。仕事向けはBusiness、Enterpriseなど。[公式の料金ページ](https://chatgpt.com/pricing)の写しには金額が出ていなかった
