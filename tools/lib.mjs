@@ -67,7 +67,7 @@ export function inline(src, ctx) {
     return hold(`<a class="ref" href="${url}">${esc(label || hit.namae || hit.go)}</a>`);
   });
   s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|[^\s):]+)\)/g, (_, t, u) => hold(`<a href="${esc(u)}">${esc(t)}</a>`));
-  s = esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  s = esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/~~([^~]+)~~/g, '<s>$1</s>');
   while (/\u0000\d+\u0000/.test(s)) s = s.replace(/\u0000(\d+)\u0000/g, (_, i) => keep[i]);
   return s;
 }
@@ -96,6 +96,9 @@ export function markdown(src, ctx) {
       out.push(`<div class="table" tabindex="0"><table><thead><tr>${head.map((c) => `<th>${il(c)}</th>`).join('')}</tr></thead><tbody>${rest.map((r) => `<tr>${r.map((c) => `<td>${il(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
       continue;
     }
+    // 図：1行に ![説明](assets/kiji/名前.png) だけを書く。説明は、画像の下にも出す
+    const zu = l.match(/^!\[([^\]]+)\]\((assets\/[\w./-]+)\)$/);
+    if (zu) { out.push(`<figure><img src="${ctx.base}${esc(zu[2])}" alt="${esc(zu[1])}" loading="lazy"><figcaption>${esc(zu[1])}</figcaption></figure>`); i++; continue; }
     const li = l.match(/^(- |\d+\. )/);
     if (li) {
       const re = li[1] === '- ' ? /^- / : /^\d+\. /;
