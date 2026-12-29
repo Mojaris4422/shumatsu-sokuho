@@ -1,0 +1,88 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-29",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 1,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "スキルを入れすぎると、入れたばかりのものが使われなくなる理由と直し方。1段落目で分かった。",
+  "hikkakari": [
+   "なし。いちばん分かりにくい2段落目も、一覧、上限、外す順番の順に書かれていて答えられた"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "katayori": "なし。Claude Codeが黙って説明を外すことを、不便な点としてそのまま書いている",
+ "jijitsu": [
+  {
+   "bun": "一覧には長さの上限があり、あふれると、あまり使っていないスキルから説明文が外れる。名前は残る",
+   "moto": "https://code.claude.com/docs/en/skills",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "40個入れて説明が渡ったのは29個、新しい1個は名前だけ。15個を name-only にすると届いた",
+   "moto": "2026-12-29-skill-ichiran.mjs を動かし直した。同じ結果",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Opus 5.6の上限は3万字",
+   "moto": "動かし直したときの記録に「30000 budget」と出た",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "日本語は1字を2字と数える。Rulestackが先に見つけた",
+   "moto": "動かし直した結果と、Rulestackの記事（2.1.296で試験）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "/skills でスペースキーを押すと name-only、Escで閉じる",
+   "moto": "2.1.358の画面で動かした。1回押すと name-only になり、Escで保存された。保存先は、開いているプロジェクトの .claude/settings.local.json",
+   "kekka": "手順は合っている。効くのがそのフォルダーの中だけ、という条件が抜けていたので足した"
+  },
+  {
+   "bun": "name-only でも、/ と名前で使える",
+   "moto": "https://code.claude.com/docs/en/skills の表。画面でも、変えたあとのスキルが / の候補に出た",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "/skill-doctor で使った回数が分かる",
+   "moto": "https://code.claude.com/docs/en/skills。動かしていない。機能の設定を取りに行かない環境では使えない、とある",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "マーケットプレイスのプラグインのスキルは /plugin で扱う",
+   "moto": "https://code.claude.com/docs/en/skills",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [],
+ "links": [
+  {
+   "url": "https://code.claude.com/docs/en/skills",
+   "kekka": "全文を取り、関係する節を読んだ"
+  },
+  {
+   "url": "https://dev.to/rulestack/our-skill-description-test-passed-at-2304-of-10000-characters-while-claude-codes-listing-sat-at-2bp6",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-29-skill-ichiran.md",
+   "kekka": "手元のファイルで確かめた"
+  }
+ ],
+ "ugokashita": [
+  "2026-12-29-skill-ichiran.mjs を動かし直した",
+  "日本語400字の説明のスキルを40個置き、対話の画面で /skills を開いて、1個を name-only に変えて保存した",
+  "対話の画面でも、起動直後と1回やり取りした後に、説明文を外したという知らせは出なかった。記事の「対話の画面では確かめていない」は、書いた側の試験のことなのでそのまま",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「今までどおり使えるから、怖がらなくて大丈夫。」→「今までどおり使えるから、怖がらなくて大丈夫。ただ、この変更が効くのは、そのとき開いているプロジェクトの中だけだから、ほかのプロジェクトでも困っていたら、そっちでも同じようにやってね。」"
+ ],
+ "naosu": [],
+ "hitokoto": "深さは、自分で数字を出しているので3点。勧める手順は画面で動かして、書いてあるとおりに動いた。"
+}
