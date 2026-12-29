@@ -1,0 +1,177 @@
+{
+ "session": "session_01JW4bkrsp1PyrRLYnhLFKSR",
+ "hizuke": "2026-12-30",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 3,
+  "視野が広がる": 2,
+  "読んで面白い": 3
+ },
+ "bun": {
+  "boutou": "マスク氏が2020年に、戻ってきたロケットを塔の腕で受け止めようと言い出した話。1段落目で分かった。",
+  "hikkakari": [
+   "いちばん分かりにくいのは「残っていたのは、船のほう」の段落。船が上の段だと3段落目で説明しているので、記事の言葉で答えられた"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "jijitsu": [
+  {
+   "bun": "2020年12月、基地の会議室で言い出して押し通した。技術者の顔が忘れられない",
+   "moto": "Hacker Newsの引用。「suggested, then insisted」「the looks on the engineers' faces」。引用した人が短くしたと断っている",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "会議室の人たちがあきれた",
+   "moto": "引用には、どんな顔だったかは書かれていない",
+   "kekka": "推測を事実のように書いていた。直した"
+  },
+  {
+   "bun": "ミューラー氏の2つの発言",
+   "moto": "24/7 Wall St.。2026年9月21日のBloombergの番組",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "12月30日の投稿。脚の重さと費用、すぐ発射台に戻せる、1時間以内",
+   "moto": "Space.comとTechCrunch",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Super Heavyはまだ飛んでいなかった。全体で約122メートル、船は約50メートル",
+   "moto": "TechCrunch、Space.com",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "社員に80%か90%、Xには3回の挑戦が必要",
+   "moto": "Wccftech",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2024年10月13日、約7分後に1回目の挑戦で受け止めた。12日後の動画、あと1秒、塔のそばに墜落",
+   "moto": "Space.com、TechCrunch",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "社長に伝えた",
+   "moto": "SpaceXの社長はグウィン・ショットウェル氏",
+   "kekka": "間違い。直した"
+  },
+  {
+   "bun": "2023年は「来年の終わりごろ」、2024年10月15日は「来年の早いうち」",
+   "moto": "SpaceNews、Space.com",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2025年1月と3月は船だけ、5月は上下とも失われた",
+   "moto": "Wikipediaの飛行の一覧",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "海への着水が2回完璧にできてから。陸の上空で壊れる危険を低く",
+   "moto": "Tesery、2026年2月27日の記事",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2026年8月4日は次の飛行で、20日は数か月後",
+   "moto": "Space.com。4日の発言には、規制当局の許可が出れば、という条件が付いていた",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "11月13日打ち上げ、約14周、翌日に船を初めて受け止め、下の段は沖で失われた",
+   "moto": "New Space EconomyとCBS系列局。周回数は14とする記事が複数、Wikipediaだけ15",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "何度も成功していた下の段",
+   "moto": "受け止めたのは5、7、8回目。The Next Webによると2026年は16回目まで4回続けて回収できていない",
+   "kekka": "誤解を招くので直した"
+  },
+  {
+   "bun": "12月21日打ち上げ、船は22日、約22時間半後。両方がそろったのは初めて。また飛ばすと書いた",
+   "moto": "AccuWeather、ABC News",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "船の再飛行はまだ",
+   "moto": "Wikipedia（12月28日時点の控え）と検索。16回目の船は初めての飛行",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "2025年8月と10月の飛行では、船は海への着水に成功している。記事は失われた3回だけを書いている",
+  "アイザックソン氏とマスク氏の投稿の原文は、Xなので開けていない。引用した記事で確かめた",
+  "人物の記事なので、資料にない場面、会話、気持ちを1文ずつ探した。気持ちの推測は、2の直しのほかは推測と分かる形で書かれていた"
+ ],
+ "links": [
+  {
+   "url": "https://techcrunch.com/2020/12/30/elon-musk-says-spacex-will-attempt-to-recover-super-heavy-rocket-by-catching-it-with-launch-tower",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://www.space.com/spacex-starship-super-heavy-landing-plans",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://247wallst.com/investing/2026/09/22/former-spacex-engineer-we-all-rolled-our-eyes-when-elon-musk-proposed-catching-a-rocket-with-chopsticks/",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50511426",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://spacenews.com/?p=192722",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://wccftech.com/elon-musk-didnt-think-spacex-could-catch-starship-flight-5-booster-on-first-attempt/",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://space.com/spacex-starship-super-heavy-chopsticks-catch-near-abort",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://space.com/spacex-starship-upper-stage-chopstick-catch-elon-musk",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://www.tesery.com/blogs/news/elon-musk-outlines-rigorous-roadmap-for-first-starship-upper-stage-tower-catch",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://space.com/space-exploration/launches-spacecraft/spacex-will-try-for-1st-starship-tower-catch-in-a-few-months-elon-musk-says",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://newspaceeconomy.ca/2026/11/14/starship-flight-15-historic-spacecraft-catch-successful-satellite-deployment-and-a-lost-booster/",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://www.accuweather.com/en/space-news/spacexs-starship-successfully-lands-in-texas-in-historical-double-catch/1977875",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://abcnews.com/US/spacex-completes-historic-double-catch/story?id=139128890",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Starship_launches",
+   "kekka": "WebFetchで開けた。該当の文を確かめた"
+  }
+ ],
+ "ugokashita": [
+  "勧める手順はない記事",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「日付の予告は外しつづけたが、行き先は」→「船を受け止める日付の予告は外しつづけたが、行き先は」：年内に受け止められるという下の段の予告は当たっている。外れつづけたのは船の方で、本文もそう書いている",
+  "「会議室の人たちがあきれたのは、そこまで見えていたからかもしれない。」→「会議室の人たちもあきれていたのなら、そこまで見えていたからかもしれない。」：アイザックソン氏は「顔が忘れられない」と書いただけで、あきれていたとは書いていない。推測が事実になっていた",
+  "「危なかったところを社長にそのまま伝えた人」→「危なかったところをマスクさんにそのまま伝えた人」：SpaceXの社長はグウィン・ショットウェル氏で、マスク氏はCEO",
+  "「何度も成功していた下の段のほうが」→「前に3度受け止められていた下の段のほうが」：受け止めたのは5、7、8回目の3度で、2026年はこの回まで一度も受け止められていない。直前まで成功が続いていたように読めた"
+ ],
+ "kosei": [],
+ "naosu": [],
+ "hitokoto": "数字と日付は全部合っていた。直したのは、推測が事実になった所、肩書き、成功が続いていたように読める所。"
+}
