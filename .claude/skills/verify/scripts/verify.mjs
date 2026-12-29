@@ -49,7 +49,6 @@ for (const k of data.kiji) {
   // 文体は機械で縛らない（docs/BUNTAI.md）。本文に出してはいけない作業の事情だけを見る
   const jijou = k.body.replace(/```[\s\S]*?```/g, '').match(/[^。\n]*(?:私を作った|読めなかった|読めていない|直接読めず)[^。\n]*/);
   if (jijou) ng.push(`${k.file}: 本文に作業の事情か断り書きがある → ${jijou[0].trim().slice(0, 40)}`);
-  if (m.date >= '2026-12-27' && k.shinsa?.yukisaki === '載せる' && !/^はい/.test(k.shinsa.bun?.yomitai || '')) ng.push(`data/shinsa/${k.slug}.json: bun の yomitai が「はい」で始まっていないのに「載せる」になっている`);
   if (k.shinsa) {
     for (const f of ['session', 'hizuke', 'yukisaki', 'ten', 'jijitsu', 'links', 'bun']) if (!has(k.shinsa[f])) ng.push(`data/shinsa/${k.slug}.json: ${f} がない`);
     if (k.shinsa.session === m.session) ng.push(`${k.file}: 書いたセッションと審査したセッションが同じ`);

@@ -15,6 +15,7 @@
 ## これからの予定
 
 - 2027-01-05：試験中のadvisor機能が、標準で切れる（[元](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)）
+- 2027-02-17 午前3時（日本時間）：autoモードの確認がサーバー側だけになる。`claude -p` をautoモードで動かしていて確認が届かないと、操作は断られる。何も指定しない `claude -p` はautoモードにならない。`/status` の「Auto mode server」は、確認の要るコマンドを1つ動かした後に見る（起動直後は届いていなくても `Enabled` と出る）（[元](https://code.claude.com/docs/en/auto-mode-classifier-billing)。2026-12-29に手元で試した）
 - 2027-02-16：autoモードにサーバー側の安全確認が必須になる。2.1.345より古い版ではautoモードを使えなくなる可能性があり、`claude -p` を使うスクリプトやCIも更新が要る（[元](https://claude.com/changelog/auto-mode-changes-february-16)）
 
 ## 変わった点（元は更新履歴）
