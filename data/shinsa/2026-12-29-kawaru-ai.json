@@ -1,0 +1,104 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-29",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "AIを組み込んだ仕組みは、自分が何もしなくても、AIの会社の側で変わっていく、という話。1段落目で分かった。",
+  "hikkakari": [
+   "なし。いちばん分かりにくいのは三つ目の、考える量の初期値の所だが、「high」と「medium」の例で答えられた"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "katayori": "なし。Claudeの初期値が下がったことも、Geminiと同じ書き方で並べている",
+ "jijitsu": [
+  {
+   "bun": "少なくとも60日前に知らせる。11月30日にSonnet 4.5、1月22日にOpus 4.5。呼び出すとエラー",
+   "moto": "https://platform.claude.com/docs/en/about-claude/model-deprecations。Sonnet 4.5は9月30日、Opus 4.5は11月23日に知らせている",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "OpenAIは12月15日に追加学習の機能を終了。すでに作ったモデルは使える",
+   "moto": "https://developers.openai.com/api/docs/changelog。使えるのは、元のモデルが終わるまで",
+   "kekka": "期限が抜けていたので足した"
+  },
+  {
+   "bun": "以前からArgonを使っているプロジェクトの依頼にはCarbonが返事をする。エラーは出ない",
+   "moto": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen。「If you still call gemini-4-argon from an existing project, requests route to gemini-4-carbon」。エラーが出ないとは書いていないが、依頼は受け付けて回す、という説明と合う。始まったのは12月15日と、Googleの料金ページを写した外のページ2つにある",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "初期値はSonnet 5.5がhigh、12月21日に出たSonnet 5.6がmedium",
+   "moto": "https://platform.claude.com/docs/en/release-notes/overview と https://platform.claude.com/docs/en/build-with-claude/effort",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "CarbonとArgonはmedium、Hydrogenはhigh",
+   "moto": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Gemini 3.8 Flashは1月1日から入力も出力も二倍",
+   "moto": "https://aistudio.google.com/docs/pricing。100万トークンあたり、入力0.75→1.50ドル、出力3.75→7.50ドル。キャッシュやまとめて処理の料金も二倍",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "考える量を自分で指定しておけば、版を変えたときに知らないうちに動くことはない",
+   "moto": "https://platform.claude.com/docs/en/build-with-claude/effort。Sonnet 5.6もOpus 5.6も、同じ段階でも前の版と考える量は同じでない、選び直すように、とある",
+   "kekka": "間違い。指定で防げるのは段階が変わることだけ、と直した"
+  },
+  {
+   "bun": "月に一度、同じ資料を渡して見比べる",
+   "moto": "筆者の勧め。試した記録がない",
+   "kekka": "まだ試していないと分かるようにした。1回の答えだけでは偶然の違いと区別できないので、もう一度渡して確かめる、と足した"
+  }
+ ],
+ "nuke": [
+  "同じ12月21日の更新で、Sonnet 5.5向けのプログラムは、考える機能を切っている場合などに、5.6でエラーになることがある、とある",
+  "Argonの切りかえは12月1日に予告されていた"
+ ],
+ "links": [
+  {
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "kekka": "全文を取って読んだ"
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "kekka": "全文を取り、関係する所を読んだ"
+  },
+  {
+   "url": "https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen",
+   "kekka": "WebFetchで開けた。要約を通して2回聞いた"
+  },
+  {
+   "url": "https://aistudio.google.com/docs/pricing",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
+   "kekka": "記事のリンクではない。初期値と段階の説明を確かめるために、全文を取った"
+  }
+ ],
+ "ugokashita": [
+  "Geminiへの依頼は、鍵がないので動かしていない",
+  "三組の資料を見比べるやり方は動かしていない。記事にもそう書いた",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「すでに作ったモデルは使えるが、新しく作ることはもうできない。」→「すでに作ったモデルは、元になったモデルが終わるまでは使えるが、新しく作ることはもうできない。」",
+  "「設定は、初期値に任せず、考える量を自分で指定しておけば、版を変えたときに知らないうちに動くことはない。」→「設定は、初期値に任せず、考える量を自分で指定しておけば、版を変えたときに段階が知らないうちに変わることはない。ただし、同じ「medium」でも実際に考える量は版によって違うので、乗りかえたときには選び直した方がよい。」",
+  "「直す手間が前より増えていないかである。」→「直す手間が前より増えていないかである。悪くなった所が見つかったら、偶然かもしれないので、もう一度同じ資料を渡して確かめる。このやり方は私の考えで、続けて試した記録はまだない。」"
+ ],
+ "naosu": [],
+ "hitokoto": "四つの分け方と数字は合っていた。間違っていたのは、考える量を指定すれば動かない、という所。"
+}
