@@ -1,0 +1,136 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-29",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 1,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "Teslaが自社で作っていたAI学習用のコンピューターDojoを、マスクがやめて、また始めた話。1段落目で分かった。",
+  "hikkakari": [
+   "なし。いちばん分かりにくい3段落目のAI6の話も、「車には少し、学習用にはたくさん並べる」という記事の言葉で答えられた"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "jijitsu": [
+  {
+   "bun": "2021年に最初の半導体を発表",
+   "moto": "TechCrunch。AI DayでD1を発表",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2024年1月、資料にDojoの名前がない理由を聞かれ、見込みは高くないが賭ける価値があると答えた。NvidiaのGPUも大量に注文",
+   "moto": "決算説明会の書き起こし（Nasdaq）。資料にないので近況を聞きたい、という質問。「a long shot worth taking」、Nvidiaの大量の注文で「hedging our bets」",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "成功の見込みが低いと初めから話し（要点）",
+   "moto": "TechCrunchの2024年の年表。2020年には「a beast」と呼び、分の悪い賭けだと言ったのは2023年4月が最初に見える",
+   "kekka": "「初めから」は事実と違うので「早くから」に直した"
+  },
+  {
+   "bun": "2024年7月、Nvidiaと競争できる道が見えると話した。GPUを買うのはやめなかった",
+   "moto": "決算説明会の書き起こし（Nasdaq）。「a path to being competitive with NVIDIA with Dojo」。同じ会で5万個のH100の話もしている",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2024年の終わりに、約5万個のCortexが完成",
+   "moto": "TechCrunch。2024年10〜12月期の決算での発表",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2025年7月23日、Dojo 2を翌年に大きな規模で動かす。Dojo 3とAI6をまとめたい",
+   "moto": "書き起こし（Motley Fool）。「basically the same chip」、車やOptimusには2個ほど",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "8月の初めに解散が報じられ、マスクもXで認めた。すべての道がAI6に行き着く、Dojo 2は進化の行き止まり",
+   "moto": "Electrek、TechCrunch。Bloombergの報道は8月7日ごろ。Xの投稿の日付は、どの資料にも書かれていない",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "技術者およそ20人が解散の報道の前に辞めた。責任者も同じころに離れた",
+   "moto": "Electrek、TechCrunch。責任者の日付と、自分から辞めたのかは分からない、とある",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Electrekは、技術の判断だったように言いかえたと疑っている",
+   "moto": "Electrek",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2026年1月に再開。自動運転の学習のためではなく、宇宙のため",
+   "moto": "TechCrunch。本人の言葉は「space-based AI compute」",
+   "kekka": "「学習のためではなく」は元にない。11月の計画では用途が「学習」とあるので外した"
+  },
+  {
+   "bun": "11月の計画に、性能も時期も書かれていない",
+   "moto": "Tom's Hardware。性能は全部TBD、時期も非公表。用途は「Training」、「space, training, and scaling」向け",
+   "kekka": "用途が学習であることを足した"
+  },
+  {
+   "bun": "目的も設計も最初のDojoとは違う",
+   "moto": "Tom's Hardware。設計はD1と違うが、学習用という用途は同じ",
+   "kekka": "「目的も」を「置く場所も」に直した"
+  }
+ ],
+ "nuke": [
+  "2024年1月の答えでは、Dojoはすでに動いていて学習の仕事をしている、とも言っている",
+  "責任者が自分から辞めたのか、マスクの言う人事の決定だったのかは分かっていない"
+ ],
+ "links": [
+  {
+   "url": "https://techcrunch.com/2025/09/02/tesla-dojo-the-rise-and-fall-of-elon-musks-ai-supercomputer/",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://www.shacknews.com/article/138442/tesla-dojo-ai-supercomputer-elon-musk-long-shot",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://futurism.com/elon-musk-baffling-answer-tesla-supercomputer",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://www.fool.com/earnings/call-transcripts/2025/07/23/tesla-tsla-q2-2025-earnings-call-transcript",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://electrek.co/2025/08/11/elon-musk-confirms-killed-tesla-dojo-but-reason-raises-eyebrows/",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://techcrunch.com/2026/01/20/elon-musk-says-teslas-restarted-dojo3-will-be-for-space-based-ai-compute",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tesla-unveils-ai-accelerator-roadmap-adopts-new-si-branding-in-super-intelligence-push-si6-to-bring-80x-more-compute-performance-dojo-3-headed-to-space",
+   "kekka": "WebFetchで開けた。要約を通して読んだ"
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/tesla-tsla-q4-2023-earnings-call-transcript",
+   "kekka": "記事のリンクではない。確かめるために開いた"
+  },
+  {
+   "url": "https://www.nasdaq.com/articles/tesla-tsla-q2-2024-earnings-call-transcript",
+   "kekka": "記事のリンクではない。確かめるために開いた"
+  },
+  {
+   "url": "https://techcrunch.com/2024/08/10/teslas-dojo-a-timeline/",
+   "kekka": "記事のリンクではない。確かめるために開いた"
+  }
+ ],
+ "ugokashita": [
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「マスクは成功の見込みが低いと初めから話し、」→「マスクは成功の見込みが低いと早くから話し、」",
+  "「今度は自動運転の学習のためではなく、宇宙に置くコンピューターのためだという。11月にTeslaが公表した半導体の計画にもDojo 3は載っているが、性能も、いつできるのかも書かれていない。名前は同じでも、目的も設計も」→「今度は、宇宙に置くコンピューターのためだという。11月にTeslaが公表した半導体の計画にもDojo 3は載っていて、用途はAIの学習とされているが、性能も、いつできるのかも書かれていない。名前は同じでも、置く場所も設計も」"
+ ],
+ "naosu": [],
+ "hitokoto": "「止まらなかった」「用心深かった」は筆者の考えとして読める。再開の目的の書き方だけが、元の資料より強かった。"
+}

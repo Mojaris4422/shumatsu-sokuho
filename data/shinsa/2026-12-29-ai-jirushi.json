@@ -1,0 +1,91 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-29",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 3,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 1,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "AIで作った画像に入っている「AI製」の情報が、縮小すると消えることと、確かめ方、書き直し方。1段落目で分かった。",
+  "hikkakari": [
+   "なし。いちばん分かりにくいのは最後のC2PAの段落だが、どのファイルに書けばよいかは記事の言葉で答えられた"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "jijitsu": [
+  {
+   "bun": "Merchant Centerは、AIで作った画像に印が入っていなければならず、消してもいけないと定めている",
+   "moto": "Merchant Centerのヘルプ。「must contain meta data」「Don't remove」",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "AIで作った画像の値はtrainedAlgorithmicMedia",
+   "moto": "Google検索セントラルとMerchant Center。AIとほかの画像を合わせたものには別の値がある",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Pillow、sharp、ffmpegでは消え、ImageMagickでは残り、-stripで消える",
+   "moto": "2026-12-29-ai-jirushi.py を動かし直した。78行の表が記録と1行も違わなかった",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "GDとNext.jsでも消える",
+   "moto": "GDは上の試験。Next.js 16.5.3は開発用サーバーを立てて /_next/image で試し、消えた",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "exiftool -G1 -DigitalSourceType で調べ、値を書き込める。元のファイルは _original で残る",
+   "moto": "記事の命令をそのまま、縮小したWebPに打った。書いてあるとおりになった",
+   "kekka": "合っている"
+  },
+  {
+   "bun": ".keepMetadata() を足せば印が引き継がれ、後から書き込む必要はない",
+   "moto": "印がXMPにある画像では引き継がれた。C2PAの署名の中にだけ印がある画像では消えた",
+   "kekka": "条件が抜けていて、このまま従うと印のない画像を載せる人が出る。元の画像で先に確かめる、と足した"
+  },
+  {
+   "bun": "署名の残った画像にExifToolで書き込むと、書きかえられたと判定される",
+   "moto": "動かし直した。Invalid、assertion.dataHash.mismatch",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ImageMagickでJPEGをJPEGのまま縮小すると、古い署名だけが残って判定に落ちる。WebPなら署名は残らず、印だけ残る",
+   "moto": "動かし直した。JPEGからWebP、PNGからWebPの両方で確かめた",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "ChatGPTやGeminiの本物の画像は試していない。印がXMPと署名のどちらに入っているかは製品で違うかもしれない",
+  "ImageMagickは6で試した。7は試していない"
+ ],
+ "links": [
+  {
+   "url": "https://support.google.com/merchants/answer/14743464?hl=en",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata?hl=ja",
+   "kekka": "WebFetchで開けた"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2026-12-29-ai-jirushi.md",
+   "kekka": "main に入れる前なので、手元のファイルで確かめた"
+  }
+ ],
+ "ugokashita": [
+  "2026-12-29-ai-jirushi.py を、新しく入れた c2pa-python、sharp、ExifTool などで動かした",
+  "記事の3つの手順（調べる、書き込む、keepMetadata）を、書いてあるとおりに動かした",
+  "Next.jsの画像の最適化を動かした",
+  "C2PAの中にだけ印がある画像を作り、調べる命令と keepMetadata を試した",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「元の画像に入っている印がそのまま引き継がれる。この場合は、後から書き込む必要はない。」→「元の画像に入っている印がそのまま引き継がれる。この場合は、後から書き込む必要はない。ただし、後で述べるC2PAという署名の中にだけ印が入っている画像では引き継がれないので、元の画像を先に上の命令で調べ、何も表示されなければ、縮小した後に書き込む。」"
+ ],
+ "naosu": [],
+ "hitokoto": "手順は全部動いた。C2PAの段落も書いてあるとおりだった。足したのは、sharpの手順の前提だけ。"
+}
