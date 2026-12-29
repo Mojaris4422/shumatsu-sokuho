@@ -1,0 +1,130 @@
+{
+ "session": "session_01JW4bksWDGdKVCCPt6TrAxD",
+ "hizuke": "2026-12-29",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 1,
+  "視野が広がる": 1,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "Claude Codeのautoモードの安全確認が、2月17日午前3時からサーバー側だけになる、という話。",
+  "hikkakari": [
+   "「この確認をする場所が」：場所が変わると、読む人に何が起きるのかは次の段落まで分からない。文章は直していない"
+  ],
+  "yomitai": "はい。自分が対象かどうかと、いつまでに何をすればよいかが分かる。記録に残すだけで、通す理由にはしていない（2026年12月29日の決まり）"
+ },
+ "katayori": "なし。更新を忘れると困る側の話を中心に書いていて、発表の言い分をそのまま受け取った所はない",
+ "jijitsu": [
+  {
+   "bun": "日本時間の2027年2月17日午前3時から",
+   "moto": "https://code.claude.com/docs/en/auto-mode-classifier-billing に「February 16, 2027, at 18:00 UTC」。9時間足すと17日3時",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ターミナルで起動すると標準でautoモード",
+   "moto": "https://code.claude.com/docs/en/permission-modes。2.1.283以降。2.1.358を起動して確かめた",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "コマンドを実行しようとするたびに別のAIが確かめる",
+   "moto": "https://code.claude.com/docs/en/permission-modes。読むだけの操作などは確認に回らない。`touch` は確認なしで動いた",
+   "kekka": "「たびに」は言いすぎ。「とき」に直した"
+  },
+  {
+   "bun": "今はサーバーの確認と、Claude Code自身の確認の2通り。17日からサーバーだけ",
+   "moto": "https://code.claude.com/docs/en/auto-mode-classifier-billing",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "2.1.345より古い版では、許可を求められる、断られる、エラーになる",
+   "moto": "https://code.claude.com/docs/en/auto-mode-classifier-billing の「Keep auto mode's checks」と https://code.claude.com/docs/en/errors の「Auto mode needs a newer version of Claude Code」",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "claude update で更新、デスクトップアプリは19.9903.1以降",
+   "moto": "https://code.claude.com/docs/en/errors の版の更新の表と https://claude.com/changelog/auto-mode-changes-february-16。安定版の最新は2.1.352で、条件を満たす",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ProやMaxで直接つないで使っている人は、更新だけで準備が済む",
+   "moto": "https://code.claude.com/docs/en/auto-mode-classifier-billing。ProやMaxでは、確認がサーバーに届いていないという知らせは出ない、とある。「更新だけで済む」と言い切った文は公式にはなく、記事の判断。食い違う記述は見つからなかった",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "claude -p では、確認ができないと操作が断られる",
+   "moto": "https://code.claude.com/docs/en/auto-mode-classifier-billing。サーバーの確認を返さない手元の偽のAPIで再現した",
+   "kekka": "断られるのはautoモードのときだけ。`claude -p` は、何も指定しなければautoモードにならない。条件を足した"
+  },
+  {
+   "bun": "途中までしか進まなくなることもある",
+   "moto": "https://claude.com/changelog/auto-mode-changes-february-16 に、はっきりしたエラーなしに失敗することがある、とある",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "GitHub Actionsは @v1 か v1.0.298以降。Agent SDKはTypeScript 0.3.345、Python 0.2.192以降",
+   "moto": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "CLAUDE_CODE_AUTO_MODE_SERVER=0 を消す",
+   "moto": "https://code.claude.com/docs/en/auto-mode-classifier-billing と https://claude.com/changelog/auto-mode-changes-february-16",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "ゲートウェイで確認の依頼や結果が落ちることがある",
+   "moto": "https://code.claude.com/docs/en/auto-mode-classifier-billing",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "/status の Auto mode server が Enabled なら使われている",
+   "moto": "https://code.claude.com/docs/en/llm-gateway-protocol の「Debug auto mode checks」は、コマンドを1つ動かした前と後の2回見るよう書いている。確認を返さない偽のAPIでも、起動直後は Enabled と出た。コマンドのあとは「Not reaching this session」に変わった",
+   "kekka": "このままだと、届いていない人が「大丈夫」と読み違える。手順を直した"
+  }
+ ],
+ "nuke": [
+  "VS Codeの拡張機能で使っている人は、拡張機能の更新が要る。記事は「ターミナルかアプリ」と範囲を区切っているので、間違いではない",
+  "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1 も、ゲートウェイの向こうでは確認を止めることがある。公式の手順の側に書いてある",
+  "Homebrewなどで入れた場合は自動で更新されない"
+ ],
+ "links": [
+  {
+   "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "kekka": "WebFetchで開けた。要約で読んだ"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/auto-mode-classifier-billing",
+   "kekka": "全文を取って読んだ"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/permission-modes",
+   "kekka": "全文を取り、関係する節を読んだ"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/errors",
+   "kekka": "全文を取り、関係する節を読んだ"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/llm-gateway-protocol",
+   "kekka": "関係する節を読んだ"
+  }
+ ],
+ "ugokashita": [
+  "`claude --version`：2.1.358。`claude update` は `--help` だけ見た（この環境の版を変えないため、更新はしていない）",
+  "`claude -p`：何も付けないと default、`--permission-mode auto` を付けると auto、設定の `defaultMode` を auto にすると auto で始まった",
+  "サーバーの確認を返さない手元の偽のAPIにつなぎ、autoモードの `claude -p` で `curl https://example.com -o test.html` を呼ばせた。操作は断られた。`touch` は確認に回らず、そのまま動いた",
+  "同じ偽のAPIで、対話の画面の `/status` を見た。起動直後は Enabled、確認の要るコマンド（手元のURLへの curl -o）のあとは Not reaching this session",
+  "試していないこと：本物のAPIで Enabled のままになること、2月17日以降の動き、2.1.345より古い版、GitHub ActionsとAgent SDK",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「claude -p を定期実行に入れている人は、」→「claude -p をautoモードで定期実行に入れている人は、」",
+  "「Claudeがコマンドを実行しようとするたびに、」→「Claudeがコマンドを実行しようとするとき、」",
+  "「もう少し注意してほしいのは、`claude -p` をスクリプトや定期実行に入れている人。」→「もう少し注意してほしいのは、`claude -p` をautoモードにして、スクリプトや定期実行に入れている人。`--permission-mode auto` を付けるか、設定で `defaultMode` を `auto` にしている場合のことで、何も指定していない `claude -p` は、今の版ではautoモードにならない。」",
+  "「サーバーでの確認がもう使われているかどうかは、今でも調べられる。Claude Codeをautoモードにして `/status` と打ち、「Auto mode server」の行が `Enabled` になっていれば使われている。」→「サーバーでの確認がもう使われているかどうかは、今でも調べられる。更新したClaude Codeをautoモードで起動して、まず「`curl https://example.com -o test.html` を実行して」のように、確認の要るコマンドを1つ動かしてもらう。そのあとで `/status` と打ち、「Auto mode server」の行が `Enabled` のままなら使われている。起動した直後は、確認が届かない環境でも `Enabled` と出るので、必ずコマンドを動かしたあとに見てね。」"
+ ],
+ "naosu": [],
+ "hitokoto": "事実と手順だけで決めた。勧めていた確かめ方に、届いていないのに大丈夫と読める穴があり、動かして直した。点は8点で、期限のある知らせなので長持ちと視野が弱い。12月29日の決まりで、点は通すかどうかに使っていない。"
+}
