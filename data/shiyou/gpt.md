@@ -16,6 +16,7 @@
 - 元：[モデル一覧](https://developers.openai.com/api/docs/models)
 
 - APIにPDFを渡すと、文字とページの画像の両方が届く。画像の細かさは `detail` で選び、省くとGPT-5.6以降は `high`（[元](https://developers.openai.com/api/docs/guides/file-inputs.md)、12月16日の写し）
+- 画像だけを渡すとき、`gpt-6-astra` で `detail` を省くと元の大きさのまま渡る。縮めるのは一辺が65,535ピクセルを超えたとき。`high` は2,500ますまで（[元](https://developers.openai.com/api/docs/guides/images-vision?format=url)、12月22日の写し。6.1〜6.3の行は確かめていない）
 
 ## 今の仕様：ChatGPT（写しの日付 2026-12-15）
 
