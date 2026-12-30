@@ -44,6 +44,8 @@
 ## 変わった点
 
 - 2026-12-15：Macアプリの画面操作が、アメリカ、インド、日本、韓国の無料の利用者にも（[アプリの更新履歴](https://gemini.google/release-notes/)）
+- 2026-12-10：Gemini in Chromeのスキルに、参考のファイル、会話での作成、自動で使う設定。SKILL.mdの形で読みこみと書き出しができる（[発表](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/)。日本が対象かは未確認）
+- 2026-12-09：Gemini NotebookがGemini 4に（[発表](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/)）
 - 2026-12-14：1つの会話で動き続けるGeminiのエージェント。アメリカ、カナダ、オーストラリアなどで無料。日本は書かれていない（同上）
 - 2026-11-18：Gemini 4 Neon
 
