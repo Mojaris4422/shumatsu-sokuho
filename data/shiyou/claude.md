@@ -38,6 +38,7 @@
 
 ## 変わった点
 
+- 2026-12-21（アプリのシステムプロンプト）：Opus 5.6は、字数の上限を決められると約70%を狙う。フォームや応募の文章は上限のすぐ下。計算は必ず先に考える（[元](https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6)。h0018、h0019）
 - 2026-12-29（ヘルプ）：デスクトップアプリに入れていた不正対策の試験を止めて外したと説明。12月15〜27日、個人向けプランの10%未満（[元](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)。h0017）
 - 2026-12-22：長い返事を続きから再開できるResumable Messagesがベータに（[元](https://platform.claude.com/docs/en/build-with-claude/resumption)）
 - 2026-12-21：5.6の2つへの依頼に、書く速さを伝える説明がAPI側で足される（[元](https://claude.com/changelog/better-time-estimates)）
