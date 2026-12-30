@@ -1,0 +1,41 @@
+
+=== unicode  点検で見つけた数 0
+python-docx      1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+w:tだけ            1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+pandoc           1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+markitdown       1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+LibreOffice      1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+PDF>pdftotext    1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+PDF>pdfplumber   1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+
+=== sym  点検で見つけた数 8
+python-docx      1. 薬の量 25 g | 2. 抵抗 10 | 3. 温度  5 | 4. 重さ  30 kg | 5. 寸法 100  2 mm | 6. 水温 40 C | 7. 板 3  6 | 8. 差 T = 8
+w:tだけ            1. 薬の量 25 g | 2. 抵抗 10 | 3. 温度  5 | 4. 重さ  30 kg | 5. 寸法 100  2 mm | 6. 水温 40 C | 7. 板 3  6 | 8. 差 T = 8
+pandoc           1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ∆T = 8
+markitdown       1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ΔT = 8
+LibreOffice      1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+PDF>pdftotext    1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+PDF>pdfplumber   1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+
+=== shotai  点検で見つけた数 8
+python-docx      1. 薬の量 25 mg | 2. 抵抗 10 W | 3. 温度 £ 5 | 4. 重さ ³ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 ´ 6 | 8. 差 DT = 8
+w:tだけ            1. 薬の量 25 mg | 2. 抵抗 10 W | 3. 温度 £ 5 | 4. 重さ ³ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 ´ 6 | 8. 差 DT = 8
+pandoc           1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ∆T = 8
+markitdown       1. 薬の量 25 mg | 2. 抵抗 10 W | 3. 温度 £ 5 | 4. 重さ ³ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 ´ 6 | 8. 差 DT = 8
+LibreOffice      1. 薬の量 25 mg | 2. 抵抗 10 W | 3. 温度 £ 5 | 4. 重さ ³ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 ´ 6 | 8. 差 DT = 8
+PDF>pdftotext    1. 薬の量 25 mg | 2. 抵抗 10 W | 3. 温度 £ 5 | 4. 重さ ³ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 ´ 6 | 8. 差 DT = 8
+PDF>pdfplumber   1. 薬の量 25 mg | 2. 抵抗 10 W | 3. 温度 £ 5 | 4. 重さ ³ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 ´ 6 | 8. 差 DT = 8
+
+=== pua  点検で見つけた数 8
+python-docx      1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+w:tだけ            1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+pandoc           1. 薬の量 25 μg | 2. 抵抗 10 Ω | 3. 温度 ≤ 5 | 4. 重さ ≥ 30 kg | 5. 寸法 100 ± 2 mm | 6. 水温 40 °C | 7. 板 3 × 6 | 8. 差 ∆T = 8
+markitdown       1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+LibreOffice      1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+PDF>pdftotext    1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+PDF>pdfplumber   1. \u85ac\u306e\u91cf 25 \uf06dg | 2. \u62b5\u6297 10 \uf057 | 3. \u6e29\u5ea6 \uf0a3 5 | 4. \u91cd\u3055 \uf0b3 30 kg | 5. \u5bf8\u6cd5 100 \uf0b1 2 mm | 6. \u6c34\u6e29 40 \uf0b0C | 7. \u677f 3 \uf0b4 6 | 8. \u5dee \uf044T = 8
+
+=== 直した写しから取り出す。8行とも見た目どおりなら○
+sym 点検 0 {'python-docx': '○', 'w:tだけ': '○', 'pandoc': '○', 'markitdown': '○', 'LibreOffice': '○', 'PDF>pdftotext': '○', 'PDF>pdfplumber': '○'}
+shotai 点検 0 {'python-docx': '○', 'w:tだけ': '○', 'pandoc': '○', 'markitdown': '○', 'LibreOffice': '○', 'PDF>pdftotext': '○', 'PDF>pdfplumber': '○'}
+pua 点検 0 {'python-docx': '○', 'w:tだけ': '○', 'pandoc': '○', 'markitdown': '○', 'LibreOffice': '○', 'PDF>pdftotext': '○', 'PDF>pdfplumber': '○'}

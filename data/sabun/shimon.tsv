@@ -172,9 +172,9 @@ https://claude.com/docs/cowork/browser-setup	65dcf7c198	2026-12-26
 https://claude.com/docs/cowork/built-in-browser	973e5a97d8	2026-12-26
 https://claude.com/docs/cowork/get-started-legacy	c94b04cd1b	2026-12-26
 https://claude.com/docs/cowork/guide/dispatch	c3366e3f21	2026-12-26
-https://claude.com/docs/cowork/guide/network-access	5cd9109274	2026-12-26
-https://claude.com/docs/cowork/guide/plugins	89707b8ef0	2026-12-26
-https://claude.com/docs/cowork/guide/projects	607837382d	2026-12-29
+https://claude.com/docs/cowork/guide/network-access	3f978cf871	2026-12-31
+https://claude.com/docs/cowork/guide/plugins	c3f023a27b	2026-12-31
+https://claude.com/docs/cowork/guide/projects	4d621073af	2026-12-31
 https://claude.com/docs/cowork/guide/renamed-folders	34245bd0df	2026-12-26
 https://claude.com/docs/cowork/guide/web-links	61f60ffff4	2026-12-26
 https://claude.com/docs/cowork/hipaa-setup	6d8e799bc7	2026-12-26
@@ -278,7 +278,7 @@ https://claude.com/docs/third-party/claude-desktop/admin-console-migration	c60fb
 https://claude.com/docs/third-party/claude-desktop/admin-console-sign-in	cafae77832	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/auto-mode	78f666541f	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/bedrock	cbf6e548ae	2026-12-26
-https://claude.com/docs/third-party/claude-desktop/bootstrap	866936f095	2026-12-26
+https://claude.com/docs/third-party/claude-desktop/bootstrap	4cd0a65687	2026-12-31
 https://claude.com/docs/third-party/claude-desktop/browser	c390234e14	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/built-in-connectors	2183d8bb92	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/chat	816dfab361	2026-12-26
@@ -291,8 +291,8 @@ https://claude.com/docs/third-party/claude-desktop/code-managed-settings	0b982b3
 https://claude.com/docs/third-party/claude-desktop/code-mods	cd04b50aff	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/code-policy-status	8e97ca0a7f	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/code-sandbox	223783eafc	2026-12-26
-https://claude.com/docs/third-party/claude-desktop/configuration	09901d2137	2026-12-29
-https://claude.com/docs/third-party/claude-desktop/configuration-changelog	7ab8f03668	2026-12-29
+https://claude.com/docs/third-party/claude-desktop/configuration	13fcb4d00e	2026-12-31
+https://claude.com/docs/third-party/claude-desktop/configuration-changelog	009edb2e03	2026-12-31
 https://claude.com/docs/third-party/claude-desktop/configuration-format	9c28b06713	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/connectors-box	977c88a68a	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/connectors-github	c5b11cdbdf	2026-12-26
@@ -308,7 +308,7 @@ https://claude.com/docs/third-party/claude-desktop/design-and-slides	f065f08d52	
 https://claude.com/docs/third-party/claude-desktop/entra-broker	3f25091ef4	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/extensions	9c999ce175	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/feature-matrix	221899ea8f	2026-12-26
-https://claude.com/docs/third-party/claude-desktop/firewall	cf3036a009	2026-12-26
+https://claude.com/docs/third-party/claude-desktop/firewall	15c2a0c3f1	2026-12-31
 https://claude.com/docs/third-party/claude-desktop/foundry	623dedf127	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/gateway	6e48ed51c4	2026-12-26
 https://claude.com/docs/third-party/claude-desktop/gateway-auto-mode	949f022e2b	2026-12-26

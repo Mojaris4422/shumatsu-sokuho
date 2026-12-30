@@ -33,6 +33,7 @@
 ## これからの予定
 
 - 2027-01-03：対象の有料プランで使える量が最大2倍になる期間が終わる（太平洋時間の午後4時）
+- 2027-01-04：Coworkの作業のコマンドが、古い暗号しか使えないサーバーにつながらなくなることがある（[元](https://claude.com/docs/cowork/guide/network-access)。h0021）
 - 2027-01-22：Opus 4.5が終了
 - 終了の表：[モデルの廃止予定](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 
