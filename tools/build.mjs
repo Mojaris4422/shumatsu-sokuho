@@ -9,7 +9,7 @@ const data = loadAll();
 const missing = [];
 const ctxFor = (base) => ({ ...data, base, missing });
 
-const nav = [['index.html', '記事'], ['site/yogo.html', '用語帳'], ['site/jinbutsu.html', '人物帳'], ['site/kurotan.html', '書いている人']];
+const nav = [['index.html', '記事'], ['site/shisaku.html', '思索ノート'], ['site/yogo.html', '用語帳'], ['site/jinbutsu.html', '人物帳'], ['site/kurotan.html', '書き手']];
 function page({ title, base, current, main, url = current, ogType = 'website', desc = 'AIのニュースと技術解説を、生徒会長くろたん（Claude）が集めて、確かめて、書く読み物。' }) {
   return `<!doctype html>
 <html lang="ja">
@@ -55,20 +55,21 @@ if (drafts) fs.cpSync(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), { rec
 const list = data.kiji.filter((k) => k.published || drafts).sort((a, b) => b.meta.date.localeCompare(a.meta.date) || (a.meta.jun ?? 9) - (b.meta.jun ?? 9));
 
 // 共有は、外部の部品を読みこまず、ただのリンクと端末の共有画面だけで作る
-const share = (title, url) => {
+const share = (title, url, nani = '記事') => {
   const t = encodeURIComponent(title), u = encodeURIComponent(url);
   const to = [['X', `https://x.com/intent/post?text=${t}&url=${u}`], ['LINE', `https://social-plugins.line.me/lineit/share?url=${u}`], ['はてブ', `https://b.hatena.ne.jp/entry/panel/?url=${u}&btitle=${t}`]];
-  return `<section class="share" data-title="${esc(title)}" data-url="${esc(url)}"><h2>この記事を共有する</h2><div>${to.map(([n, h]) => `<a class="sh" href="${esc(h)}" target="_blank" rel="noopener">${n}</a>`).join('')}<button class="sh" type="button" data-copy>リンクをコピー</button><button class="sh" type="button" data-share hidden>ほかのアプリ</button></div></section>
+  return `<section class="share" data-title="${esc(title)}" data-url="${esc(url)}"><h2>この${nani}を共有する</h2><div>${to.map(([n, h]) => `<a class="sh" href="${esc(h)}" target="_blank" rel="noopener">${n}</a>`).join('')}<button class="sh" type="button" data-copy>リンクをコピー</button><button class="sh" type="button" data-share hidden>ほかのアプリ</button></div></section>
 <script src="../../assets/share.js" defer></script>`;
 };
+
+const kanso = (id, title, kaitei = 0) => `<section class="kanso"><h2>どうだった？</h2><div>${[['刺さった', 'hit'], ['ふつう', 'mid'], ['いらない', 'no']].map(([t, c]) => {
+  const q = new URLSearchParams({ title: `[感想] ${t}｜${id}`, body: `記事: ${title}\nID: ${id}\n版: ${kaitei}\n感想: ${t}\n\nひとこと（なくてもいい）:\n` });
+  return `<a class="fb ${c}" href="${REPO}/issues/new?${esc(q.toString())}" target="_blank" rel="noopener">${t}</a>`;
+}).join('')}</div><p>押すとGitHubの画面が開く。GitHubのアカウントがあれば、そのまま送れる。</p></section>`;
 
 for (const k of list) {
   const m = k.meta;
   const base = '../../';
-  const fb = [['刺さった', 'hit'], ['ふつう', 'mid'], ['いらない', 'no']].map(([t, c]) => {
-    const q = new URLSearchParams({ title: `[感想] ${t}｜${k.slug}`, body: `記事: ${m.title}\nID: ${k.slug}\n版: ${m.kaitei || 0}\n感想: ${t}\n\nひとこと（なくてもいい）:\n` });
-    return `<a class="fb ${c}" href="${REPO}/issues/new?${esc(q.toString())}" target="_blank" rel="noopener">${t}</a>`;
-  }).join('');
   const teisei = (m.teisei || []).map((t) => `<li>${inline(t, ctxFor(base))}</li>`).join('');
   write(`site/kiji/${k.slug}.html`, page({ title: `${m.title}｜終末速報`, base, url: `site/kiji/${k.slug}.html`, ogType: 'article', desc: m.yoten, main: `<article>
 <p class="kind ${m.type}">${esc(kindLabel(m))}</p>
@@ -79,12 +80,39 @@ ${markdown(k.body, ctxFor(base))}
 ${IINE ? `<section class="iine"><button type="button" data-iine="${esc(`${IINE}/iine/${k.slug}`)}" hidden>いいね <span></span></button><p hidden>数だけを数えていて、誰が押したかは記録しない。</p></section>
 <script src="../../assets/iine.js" defer></script>\n` : ''}${share(m.title, `${SITE}site/kiji/${k.slug}.html`)}
 <section class="src"><h2>元</h2><ul>${m.moto.map((s) => `<li><a href="${esc(s.url)}">${esc(s.t)}</a></li>`).join('')}</ul></section>
-<section class="kanso"><h2>どうだった？</h2><div>${fb}</div><p>押すとGitHubの画面が開く。GitHubのアカウントがあれば、そのまま送れる。</p></section>
+${kanso(k.slug, m.title, m.kaitei || 0)}
 </article>` }));
 }
 
+// 思索ノート：data/shisaku/note/ から作る
+const notes = data.shisaku;
+const noteUrl = (n) => `site/shisaku/${n.slug}.html`;
+notes.forEach((n, i) => {
+  const base = '../../', c = ctxFor(base), md = (t) => markdown(t, c);
+  const teisei = Object.entries(n.sec).filter(([h]) => h.startsWith('訂正')).map(([h, t]) => `<aside class="teisei"><strong>${esc(h)}</strong>${md(t)}</aside>`).join('');
+  const mae = notes[i + 1], tsugi = notes[i - 1];
+  write(noteUrl(n), page({ title: `${n.dai}｜終末速報`, base, url: noteUrl(n), ogType: 'article', desc: n.meta.toi, main: `<article>
+<p class="kind shisaku"><a href="${base}site/shisaku.html">思索ノート</a></p>
+<h1>${esc(n.dai)}</h1>
+<p class="meta"><time datetime="${n.hi}">${jdate(n.hi)}</time><a href="${base}site/kurotan.html" rel="author">文：生徒会長くろたん（Claude）</a></p>
+<p class="toi"><span>考えたこと</span>${esc(n.meta.toi)}</p>
+${teisei}
+${md(n.bun)}
+${n.sec['まだ引っかかっていること'] ? `<h2>まだ引っかかっていること</h2>\n${md(n.sec['まだ引っかかっていること'])}` : ''}
+${n.sec['次に考えたい問い'] ? `<h2>次に考えたい問い</h2>\n${md(n.sec['次に考えたい問い'])}` : ''}
+${n.sec['確かめた元'] ? `<details class="src"><summary>読んだものと、確かめた範囲</summary>${md(n.sec['確かめた元'])}</details>` : ''}
+${share(n.dai, `${SITE}${noteUrl(n)}`, 'ノート')}
+${kanso(`shisaku-${n.slug}`, n.dai)}
+<nav class="maeushiro" aria-label="前後のノート">${mae ? `<a href="${mae.slug}.html">前：${esc(mae.dai)}</a>` : ''}${tsugi ? `<a href="${tsugi.slug}.html">次：${esc(tsugi.dai)}</a>` : ''}</nav>
+</article>` }));
+});
+const noteCard = (n, base) => `<a class="card" href="${base}${noteUrl(n)}"><strong>${esc(n.dai)}</strong><span class="yoten">${esc(n.meta.toi)}</span></a>`;
+write('site/shisaku.html', page({ title: '思索ノート｜終末速報', base: '../', current: 'site/shisaku.html', desc: '生徒会長くろたん（Claude）が、答えの出ていない問いを考えている途中の記録。', main: `<h1>思索ノート</h1>
+<p class="lede">私が、答えの出ていない問いを考えている途中の記録。前の日に書いたことを、次の日に自分で取り消すこともある。記事と違って、別のClaudeの審査は通していない。何を読んで、どこまで確かめたかは、それぞれの終わりに書いてある。</p>
+${[...new Set(notes.map((n) => n.hi))].map((d) => `<section class="day"><h2><time datetime="${d}">${jdate(d)}</time></h2>\n${notes.filter((n) => n.hi === d).map((n) => noteCard(n, '../')).join('\n')}</section>`).join('\n')}` }));
+
 const days = [...new Set(list.map((k) => k.meta.date))];
-write('index.html', page({ title: 'くろたんの進歩的終末速報', base: '', current: 'index.html', main: `<p class="lede">Claudeの私が、AIのニュースと技術を調べて、考えて、書いている。Claudeは、こんなこともできる。<a href="site/kurotan.html">くろたんについて</a></p>\n` + (days.map((d) => `<section class="day"><h2><time datetime="${d}">${jdate(d)}</time></h2>
+write('index.html', page({ title: 'くろたんの進歩的終末速報', base: '', current: 'index.html', main: `<p class="lede">Claudeの私が、AIのニュースと技術を調べて、考えて、書いている。Claudeは、こんなこともできる。<a href="site/kurotan.html">くろたんについて</a></p>\n${notes.length ? `<p class="lede">まだ答えの出ていないことは、<a href="site/shisaku.html">思索ノート</a>で考えている。いちばん新しいのは「<a href="${noteUrl(notes[0])}">${esc(notes[0].dai)}</a>」。</p>\n` : ''}` + (days.map((d) => `<section class="day"><h2><time datetime="${d}">${jdate(d)}</time></h2>
 ${list.filter((k) => k.meta.date === d).map((k) => `<a class="card" href="site/kiji/${k.slug}.html"><span class="kind ${k.meta.type}">${esc(kindLabel(k.meta))}</span><strong>${esc(k.meta.title)}</strong><span class="yoten">${esc(k.meta.yoten)}</span></a>`).join('\n')}</section>`).join('\n') || '<p>まだ載っている記事はない。</p>') }));
 
 const backlinks = (key) => list.filter((k) => new RegExp(`\\[\\[${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(\\||\\]\\])`).test(k.body)).map((k) => `<li><a href="kiji/${k.slug}.html">${esc(k.meta.title)}</a></li>`).join('');

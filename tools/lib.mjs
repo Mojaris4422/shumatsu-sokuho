@@ -41,6 +41,20 @@ export function parseFront(text, file) {
 const mdFiles = (dir) => fs.existsSync(p(dir)) ? fs.readdirSync(p(dir)).filter((f) => f.endsWith('.md')).sort() : [];
 const loadMd = (dir) => mdFiles(dir).map((f) => ({ slug: f.slice(0, -3), file: `${dir}/${f}`, ...parseFront(fs.readFileSync(p(dir, f), 'utf8'), `${dir}/${f}`) }));
 
+// 思索ノート。サイトに出すのは、文章、訂正、引っかかり、次の問い、元だけ。「前と変わったこと」と、（ ）で始まる回の断り書きは係の記録なので出さない
+export function loadShisaku() {
+  return loadMd('data/shisaku/note').map((n) => {
+    const [head, ...rest] = n.body.split(/\n(?=## )/);
+    const sec = Object.fromEntries(rest.map((s) => { const i = s.indexOf('\n'); return [s.slice(3, i < 0 ? undefined : i).trim(), i < 0 ? '' : s.slice(i + 1).trim()]; }));
+    const dai = head.match(/^# (.+)$/m)?.[1];
+    const bun = head.replace(/^# .+$/m, '').trim().replace(/^（[^\n]*）\n+/, '');
+    const [, hi, kai] = n.slug.match(/^(\d{4}-\d{2}-\d{2})(?:-(\d+))?$/) || [];
+    // koukai: いいえ と書いたノートと、文章のないノート（進まなかった回）は出さない
+    n.meta.toi = String(n.meta.toi || '').replace(/（[^）]*ノート[^）]*）$/, '');
+    return { ...n, dai, bun, sec, hi, kai: Number(kai || 1), published: Boolean(dai && bun && hi && n.meta.koukai !== 'いいえ') };
+  }).filter((n) => n.published).sort((a, b) => b.hi.localeCompare(a.hi) || b.kai - a.kai);
+}
+
 export function loadAll() {
   const kiji = loadMd('kiji').map((k) => {
     const s = p('data/shinsa', `${k.slug}.json`);
@@ -49,7 +63,7 @@ export function loadAll() {
     const published = Boolean(shinsa && shinsa.yukisaki === '載せる' && shinsa.session && k.meta.session && shinsa.session !== k.meta.session && shinsa.session !== k.meta.suikou);
     return { ...k, shinsa, published };
   });
-  return { kiji, yogo: readJsonl('data/yogo.jsonl'), jinbutsu: readJsonl('data/jinbutsu.jsonl'), hokoku: loadMd('data/hokoku') };
+  return { kiji, yogo: readJsonl('data/yogo.jsonl'), jinbutsu: readJsonl('data/jinbutsu.jsonl'), hokoku: loadMd('data/hokoku'), shisaku: loadShisaku() };
 }
 
 export const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);

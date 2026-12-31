@@ -129,8 +129,8 @@ const fp = await browser.newPage();
 const items = await fp.evaluate((x) => { const d = new DOMParser().parseFromString(x, 'application/xml'); return d.querySelector('parsererror') ? -1 : d.querySelectorAll('item').length; }, feed);
 const want = Math.min(30, data.kiji.filter((k) => k.published || drafts).length);
 if (items !== want) ng.push(`feed.xml: ${items < 0 ? 'XMLとして読めない' : `${items}本しかない（${want}本のはず）`}`);
-// 5. 内部の記録（思索ノートと報告）へのリンクが、サイトに出ていないか
-for (const f of pages) for (const w of ['data/shisaku', 'data/hokoku']) if (fs.readFileSync(f, 'utf8').includes(w)) ng.push(`${path.relative(OUT, f)}: 内部の記録 ${w} へのリンクがある`);
+// 5. 内部の記録へのリンクと、内輪の呼び名が、サイトに出ていないか（思索ノートはサイトのページとして出し、data/ の元のファイルへはリンクしない）
+for (const f of pages) for (const w of ['data/shisaku', 'data/hokoku', '首脳', 'たかちゃん']) if (fs.readFileSync(f, 'utf8').includes(w)) ng.push(`${path.relative(OUT, f)}: サイトに出さない言葉「${w}」がある`);
 await browser.close();
 
 console.log(`${drafts ? '審査前もふくむ' : '公開する形の'}${pages.length}ページ、中のリンク${internal}本、外のリンク${external.size}本（確かめた${opened}本）、幅360/390px`);

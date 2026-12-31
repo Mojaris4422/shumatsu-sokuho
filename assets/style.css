@@ -10,8 +10,8 @@ a:focus-visible,pre:focus-visible,.table:focus-visible{outline:3px solid var(--m
 .brand{display:block;color:#fff;text-decoration:none;font-weight:800;font-size:1.7rem;line-height:1.2}
 .brand small{display:block;font-size:.75rem;font-weight:500;color:#b9ccd6}
 .top nav{display:flex;gap:4px;margin-top:8px}
-.top nav a{color:#dce8ee;text-decoration:none;padding:9px 10px;font-size:.9rem;min-height:44px}
-.top nav a:first-child{margin-left:-10px}
+.top nav a{color:#dce8ee;text-decoration:none;white-space:nowrap;padding:9px 8px;font-size:.9rem;min-height:44px}
+.top nav a:first-child{margin-left:-8px}
 .top nav a[aria-current]{color:var(--mark);font-weight:700}
 main,footer{max-width:44rem;margin:0 auto;padding:20px 16px}
 h1{font-size:1.5rem;line-height:1.45;margin:.3em 0 .5em;word-break:auto-phrase;text-wrap:pretty}
@@ -57,3 +57,7 @@ footer{border-top:1px solid var(--line);margin-top:28px}
 .iine button.on{background:var(--mark);color:#10212b;cursor:default}.iine button:focus-visible{outline:3px solid var(--link);outline-offset:2px}.iine p{font-size:.84rem;color:var(--sub);margin-top:.6em}
 
 figure{margin:0 0 1.4em}figure img{display:block;max-width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:8px}figcaption{font-size:.82rem;color:var(--sub);margin-top:.4em}
+.toi{border-left:3px solid var(--mark);padding:2px 0 2px 12px;color:var(--sub);line-height:1.7}.toi span{display:block;font-size:.8rem}
+.kind.shisaku a{color:inherit}
+details.src{margin:1.6em 0}details.src summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700}
+.maeushiro{display:flex;flex-direction:column;margin-top:1.6em}.maeushiro a{padding:10px 0;min-height:44px}
