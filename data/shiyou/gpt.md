@@ -25,6 +25,9 @@
 
 - 使用量の上限：12月から、Plus、Pro、Businessは、ChatGPTとCodexで1つの枠を分け合う。深く考えるモデル、音声、画像の生成は数え、Instantの文字のチャット（Web検索、ファイルへの質問、Pythonを含む）は数えない（[ヘルプ](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)。見た日 2026-12-30、写しの日付は不明）
 
+- 考える深さ：Plusで選べるのはInstant、Medium、High。ChatとWorkが一緒の画面はInstantから始まる。Workのタブが別の画面だと、Plusの新しいチャットはGPT-6.3 AstraのLightで始まることがある。LightはCodex CLIのLow（[ヘルプ1](https://help.openai.com/en/articles/20001354-gpt-63-astra-in-chatgpt)、[ヘルプ2](https://help.openai.com/en/articles/11909943-chatgpt-work-and-codex)。見た日 2026-12-31、写しの日付は不明）
+- APIの標準はmedium（[推論の手引き](https://developers.openai.com/api/docs/guides/reasoning.md)、12月28日の写し）。6.3 Astraはlow、medium、high、xhigh、maxから選ぶ
+
 ## これからの予定
 
 - 2027-01-14：Enterpriseのdotsが有料に（13日までは追加料金なし）

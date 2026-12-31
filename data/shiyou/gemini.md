@@ -23,6 +23,11 @@
 - 画像は1ページ約560トークン（medium）。lowは約280、highは約1,120
 - 元：[文書の読み方](https://aistudio.google.com/docs/document-processing)
 
+## 今の仕様：思考レベル（見た日 2026-12-31）
+
+- APIの標準：Helium、Neon、Hydrogenはhigh。CarbonとArgonはmedium。3.8 Flashはmedium。Heliumはminimalからxhighまで5段、Hydrogenはlowからxhigh、CarbonとArgonの上限はhigh（[Helium](https://aistudio.google.com/docs/whats-new-gemini-helium)、[Hydrogen](https://aistudio.google.com/docs/whats-new-gemini-4-hydrogen)）。考えた分のトークンは出力の料金
+- アプリ：低、中、高の3段。モデルを自分で選び、段を選ばないと「低」。モデルを自分で選べるのは有料プラン。「自動」はモデルと段を質問ごとに選ぶ（[ヘルプ](https://support.google.com/gemini/answer/18648722?hl=en)、12月29日の写し）
+
 ## 今の仕様：アプリのプラン（写しの日付 2026-12-27）
 
 | プラン | Geminiの上限 |
