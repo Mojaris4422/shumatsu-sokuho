@@ -39,6 +39,7 @@
 
 ## 変わった点
 
+- 2026-12-31（デスクトップアプリ v20.12914.0）：重なる列のある回帰分析が、エラーなしに大きく外れる不具合の多くを直した。残りもあり、前の結果も別の方法で確かめるよう書いている（[元](https://claude.com/docs/cowork/changelog)）
 - 2026-12-21（アプリのシステムプロンプト）：Opus 5.6は、字数の上限を決められると約70%を狙う。フォームや応募の文章は上限のすぐ下。計算は必ず先に考える（[元](https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6)。h0018、h0019）
 - 2026-12-29（ヘルプ）：デスクトップアプリに入れていた不正対策の試験を止めて外したと説明。12月15〜27日、個人向けプランの10%未満（[元](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)。h0017）
 - 2026-12-22：長い返事を続きから再開できるResumable Messagesがベータに（[元](https://platform.claude.com/docs/en/build-with-claude/resumption)）
