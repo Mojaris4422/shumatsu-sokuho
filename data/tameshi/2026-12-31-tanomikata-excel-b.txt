@@ -1,0 +1,4 @@
+次の4つのExcelの表で、それぞれ金額の合計を出して。発注.xlsx、経費.xlsx、見積.xlsx、売上.xlsx。
+計算の前に、コメント、取り消し線、色、隠した行、テキストボックスがないかを確かめて、見つけたものを教えて。
+
+表は /mnt/project-files/tanomikata/2026-12-31-hyou/ にある。返事は、同じ文を /mnt/project-files/tanomikata/2026-12-31-hyou-b.md にも書いて。

@@ -1,0 +1,3 @@
+Excelの売上表で、店ごとの金額の合計を出して。
+
+表は /mnt/project-files/tanomikata/uriage-a/uriage.xlsx にある。返事は、同じ文を /mnt/project-files/tanomikata/uriage-a/henji.md にも書いて。
