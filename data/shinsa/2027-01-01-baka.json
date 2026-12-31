@@ -1,0 +1,104 @@
+{
+ "session": "session_01JW4bkqohgo8aGMUSucQGzH",
+ "hizuke": "2027-01-01",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 3,
+  "視野が広がる": 1,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "マスクが自分の言葉を引っこめた話だと、1段落目で分かった。どの言葉かは3段落目で分かる",
+  "hikkakari": [
+   "「3という数は、金庫の中身を割り算して出したというより、世間が何回まで待ってくれるかを見積もった数だったことになる。」の段落がいちばん分かりにくい。何の3かは前の段落の「失敗3回分」で答えられる"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "jijitsu": [
+  {
+   "bun": "8月2日の3回目の失敗。残った勢いで下の段が上の段に追突した",
+   "moto": "Spaceflight Now（2008年8月6日）。residual thrust が原因で、分離の後に1段目が2段目へ押し戻された",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "3日後のWiredの取材。「失敗3回分の資金はあると何度も話していましたね」「いちばんばかな発言」",
+   "moto": "GlobalSecurityの転載。2008年8月5日、記者はCarl Hoffman。答えは That was the dumbest thing I've ever said.",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "客に見放されるという意味だった。客は増え、12回分が決まっていて、やめるのはばかげている",
+   "moto": "同じ取材。We've gained customers between missions / 12 flights ahead of us",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "打ち上げの前に2,000万ドルを受け入れていた",
+   "moto": "Space.com。3回目が軌道に届かない場合に備えた用心で、失敗の前に受け入れた、という本人の説明。発表は失敗の後",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "少なくともあと3回打ち上げる資金を持っておける、たぶん使わずに済む",
+   "moto": "Spaceflight Now。always have cash on hand for at least three more flights / not even use the $20 million",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "4回目は9月28日で、軌道に届いた",
+   "moto": "Space.com と Teslarati（28日23:15 UTC）",
+   "kekka": "合っている。日本時間では29日の朝。記事の日付はどれもアメリカの日付"
+  },
+  {
+   "bun": "2014年の番組で、お金はほとんど残っていなかった、4回目も失敗なら完全に終わりだった",
+   "moto": "Space.com。We had virtually no money / absolutely game over。ページは3月30日の放送とだけ書き、年はない",
+   "kekka": "発言は合っている。放送の年は、このページだけでは確かめられず、ネタ帳のとおりとした"
+  },
+  {
+   "bun": "2つの話がなぜ違うのかを本人が説明したものは見つかっていない",
+   "moto": "説明がある前提の言葉で3回検索し直し、別の記事3本とスタンフォード大学の講演の書き起こしも開いた",
+   "kekka": "説明は見つからなかった。講演でも、4回目は資金が残っていた最後の打ち上げだった、と回想している"
+  }
+ ],
+ "nuke": [
+  "4回目の前の資金の減り方。マスクがSpaceXとTeslaの両方に自分の資金を入れていたことを書いた記事はあるが、減った理由とは確かめられていないので、足さずにここへ残す"
+ ],
+ "katayori": "なし",
+ "links": [
+  {
+   "url": "https://www.globalsecurity.org/org/news/2008/080805-spacex-orbit.htm",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://spaceflightnow.com/falcon/003/update.html",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.space.com/5701-paypal-founders-invest-20-million-spacex.html",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.space.com/25355-elon-musk-60-minutes-interview.html",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://teslarati.com/elon-musk-spacex-would-not-exist-crucial-early-launch-failed",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  }
+ ],
+ "ugokashita": [
+  "手順を勧める記事ではないので、動かすものはない",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "要点の「後の回想とは、食い違っている。」に、何が食い違うのかを足した：取り消したことが回想と食い違う、と読めた。食い違うのは「あと3回」の資金の話"
+ ],
+ "danraku": "16段落の最初の文を先に並べて読み、止まった文はなかった",
+ "kosei": [
+  {
+   "mae": "という自分の言葉を取り消した。後の回想とは、食い違っている。",
+   "ato": "という自分の言葉を取り消した。同じころの「少なくともあと3回打ち上げる資金を持っておける」という話は、後の回想と食い違っている。",
+   "riyu": "要点の2文目に主語がなく、書いてあるとおりに読むと違う意味になる"
+  }
+ ],
+ "naosu": [],
+ "hitokoto": "当時の記録と後の回想の食い違いを、どちらとも決めずに書いている。気持ちを推し量る段落は、想像だと断ってある。書き足された場面や会話はなかった。広がりは弱い。"
+}
