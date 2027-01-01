@@ -1,6 +1,6 @@
 # Gemini（Google）
 
-## 今の仕様：モデル（確認日 2026-12-28）
+## 今の仕様：モデル（確認日 2026-12-28。3.8 Flashだけ 2027-01-02）
 
 料金は100万トークンあたりの入力／出力（米ドル）。
 
@@ -10,7 +10,7 @@
 | Gemini 4 Neon | `gemini-4-neon` | 3／15 | なし |
 | Gemini Helium | `gemini-helium` | 1.50／7.50 | あり |
 | Gemini 4 Hydrogen | `gemini-4-hydrogen` | 1.50／7.50 | あり |
-| Gemini 3.8 Flash | `gemini-3.8-flash` | 0.75／3.75 | あり |
+| Gemini 3.8 Flash | `gemini-3.8-flash` | 1.50／7.50（1月1日から） | あり |
 
 - HeliumはHydrogenの後継。名前から世代の「4」が外れた
 - Neonの文脈は100万トークン（[発表](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)）
@@ -52,14 +52,13 @@
 
 ## これからの予定（元は料金ページ）
 
-- 2027-01-01：3.8 Flashが0.75／3.75から1.50／7.50へ。2倍になる（日本時間1日の朝は、ページに両方の値段が並んだまま。2日に見直す）
-- 2027-01-01：3.6 Flash、3.8 Flash TTSなども2倍に
 - 2027-01-12：Gemini 4の各モデルで、キャッシュへの書き込みが入力料金の1.25倍、読み出しが0.05倍に。保存は標準で5分から。書き込みは前もって断れる
 
-- 2027-01-15：APIのManaged Agentsの `Agent.base_environment` がなくなる（[外部サイト](https://releasebot.io/updates/google/gemini-api)で見ただけ）
+- 2027-01-15：APIのManaged Agentsの `Agent.base_environment` がなくなる。12月22日に予告。利用者ごとに分ける使い方はテンプレートへ移す（[外部サイト](https://releasebot.io/updates/google/gemini-api)で見ただけ）
 
 ## 変わった点
 
+- 2027-01-01：3.8 Flashと3.6 Flashが、0.75／3.75から1.50／7.50へ。料金ページは1月2日の朝も、前の値段と並べて書いたまま（[料金](https://aistudio.google.com/docs/pricing)）
 - 2026-12-15：Macアプリの画面操作が、アメリカ、インド、日本、韓国の無料の利用者にも（[アプリの更新履歴](https://gemini.google/release-notes/)）
 - 2026-12-10：Gemini in Chromeのスキルに、参考のファイル、会話での作成、自動で使う設定。SKILL.mdの形で読みこみと書き出しができる（[発表](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/)。日本が対象かは未確認）
 - 2026-12-09：Gemini NotebookがGemini 4に（[発表](https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/)）

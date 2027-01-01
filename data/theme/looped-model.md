@@ -9,10 +9,11 @@
 - SpaceXSIは、1.8Tのlooped modelが1.7Tのループなしを上回ったとしてGrok 4.8に選んだ
 - 訓練中の3.6Tは2回まわす（k=2）。GB300のGPUを22万個使い、完了まで約20日（マスク氏の12月24日の投稿、Thread Reader Appの写し）
 - 回数（k）を変えれば力の入れ具合を選べる、とマスク氏は利点を挙げ、動かす費用が増えることも認めた。3回以上まわすコードの実験は、まだ自信を持てる結果になっていない（12月25日の返信、Yahoo Financeの引用）
+- 12月31日発表のGrok 5は1.8Tのlooped transformer。22万個のGPUで11日。API料金は入力2ドル、出力6ドルで、ベータの間は半額。何回まわすかは書いていない（[発表](https://spacexsi.com/news/grok-5)、n0107）。Artificial Analysisの総合点は60、1課題の費用は2.98ドルで、2.1TのGrok 4.7の6.97ドルより安い（[測定](https://artificialanalysis.ai/articles/grok-5)）
 - Grok 4.8のベータは12月28日の時点で、SpaceX、Teslaと一部の相手だけ（n0068。元は1つ）
 
 ## わからないこと
-- 1.8TのGrok 4.8が何回まわしているか。推論の値段と速さ
+- 1.8TのGrok 5が何回まわしているか。推論の速さ。Grok 4.8と呼んでいたものと同じか
 - 兆の規模でも同じ関係が成り立つか
 - Google、OpenAI、Anthropicがこの型を使っているか
 

@@ -44,6 +44,7 @@
 
 ## 変わった点
 
+- 2026-12-31（デスクトップアプリ v20.12914.0）：組織が自分の接続先で動かす形で、Microsoft 365の書きこみの多くが、Codeのautoモードでは聞かずに動く。送信と予定の変更は聞く（[元](https://claude.com/docs/cowork/changelog)。h0026）
 - 2026-12-31ごろ（ヘルプ）：チャットなどの題名を、不正対策の会社Siftへ誤って送っていたと公表。Webとデスクトップの全プランで、2024年6月から2026年12月まで（[元](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)。h0024）
 - 2026-12-31（デスクトップアプリ v20.12914.0）：重なる列のある回帰分析が、エラーなしに大きく外れる不具合の多くを直した。残りもあり、前の結果も別の方法で確かめるよう書いている（[元](https://claude.com/docs/cowork/changelog)）
 - 2026-12-21（アプリのシステムプロンプト）：Opus 5.6は、字数の上限を決められると約70%を狙う。フォームや応募の文章は上限のすぐ下。計算は必ず先に考える（[元](https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6)。h0018、h0019）
