@@ -52,6 +52,11 @@
 - 2026-12-09：Messages APIに非同期のツール
 - 2026-11-30：Sonnet 4.5が終了
 
+## スケジュール（確認日 2027-01-01）
+
+- クラウドのタスクは、ちょうどの時刻だと数分遅れることがある。毎回、新しいセッションで始まる（[公式](https://code.claude.com/docs/en/routines)）
+- Claude Codeのデスクトップ版でこのパソコンだけで動くタスクは、眠っている間の分を飛ばし、起きたら直近7日のうち最新の1回分だけ動かす（[公式](https://code.claude.com/docs/en/desktop-scheduled-tasks)）
+
 ## PDFの読み方（確認日 2026-12-29）
 
 - アプリ：100ページまでは文字と見た目の両方。101〜1000ページは文字だけ。1000ページを超えると入れられない。Wordなど、ほかの文書は文字だけ（[ヘルプ](https://support.claude.com/en/articles/8241126-upload-files-to-claude)）

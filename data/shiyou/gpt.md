@@ -28,6 +28,11 @@
 - 考える深さ：Plusで選べるのはInstant、Medium、High。ChatとWorkが一緒の画面はInstantから始まる。Workのタブが別の画面だと、Plusの新しいチャットはGPT-6.3 AstraのLightで始まることがある。LightはCodex CLIのLow（[ヘルプ1](https://help.openai.com/en/articles/20001354-gpt-63-astra-in-chatgpt)、[ヘルプ2](https://help.openai.com/en/articles/11909943-chatgpt-work-and-codex)。見た日 2026-12-31、写しの日付は不明）
 - APIの標準はmedium（[推論の手引き](https://developers.openai.com/api/docs/guides/reasoning.md)、12月28日の写し）。6.3 Astraはlow、medium、high、xhigh、maxから選ぶ
 
+## 今の仕様：スケジュール（見た日 2027-01-01。ページに日付はない）
+
+- 同時に持てる数はFreeとGoが3、Plusが5、BusinessとEduが10、ProとEnterpriseが15。Freeは1日1回まで、有料は1時間に1回まで
+- 時刻を指定しても、最大5分前から5分後に始まることがあり、さらに遅れることもある（[公式ヘルプ](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt?mod=article_inline)）
+
 ## これからの予定
 
 - 2027-01-14：Enterpriseのdotsが有料に（13日までは追加料金なし）
