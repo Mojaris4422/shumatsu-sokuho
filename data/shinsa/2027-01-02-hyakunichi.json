@@ -1,0 +1,115 @@
+{
+ "session": "session_01JW4bkt13MtEcoxwBRxnuPu",
+ "hizuke": "2027-01-02",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 3,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "南オーストラリア州の停電に、マスクが「100日でできなければ無料」と答えた話だと、3段落目までで分かった",
+  "hikkakari": [
+   "「数え始める日を、つなぐ契約の署名の日にしよう。」の段落がいちばん分かりにくい。誰かの言葉の引用に見えて一度止まるが、次の文の「そう言い出したのが誰だったのか」で分かる"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "jijitsu": [
+  {
+   "bun": "2017年3月の質問と、100日以内、できなければ無料という返事",
+   "moto": "Fortune、SmartCompany。返事は 100 days from contract signature or it is free. That serious enough for you?",
+   "kekka": "返事は合っている。質問の中身が違ったので直した"
+  },
+  {
+   "bun": "7月7日に選ばれ、100日は送電網につなぐ契約の署名から数えると発表された",
+   "moto": "InDaily（7月7日）。州の首相Weatherill氏の説明",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "間に合わなければ5,000万ドルか、それ以上の損",
+   "moto": "Bloombergは「$50 million or more」。InDailyは、費用が5,000万ドルで、遅れればもっと、と書く",
+   "kekka": "Bloombergと合っている。米ドルか豪ドルかは、どちらのページでも分からない"
+  },
+  {
+   "bun": "8月、契約はまだで、工事は始まっていた",
+   "moto": "InDaily（8月24日）。州のエネルギー相の説明",
+   "kekka": "合っている。別の期限が抜けていたので足した"
+  },
+  {
+   "bun": "9月29日に署名、マスクは現地にいて、半分ほどできていると話した",
+   "moto": "BloombergとSBS。roughly at the 50-megawatt level",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "台所の改装の冗談",
+   "moto": "SBSの記事2本、配信記事（inkl）、RenewEconomy",
+   "kekka": "半分を2か月で作ったことについての言葉。残りの期間の話としていたのは間違いで、直した"
+  },
+  {
+   "bun": "12月1日に動き出し、署名から63日後。選ばれた日から147日、署名まで84日",
+   "moto": "NPR。日数は計算し直した",
+   "kekka": "合っている。NPRは、正式な開始の前に初めて送電網へつながり、1日早く使われたとも書いている"
+  }
+ ],
+ "nuke": [
+  "正式な開始の前日に、電池が先に使われていたこと。なくても誤解はしないので足していない",
+  "「100日」を最初に言ったのは、Teslaの役員Lyndon Rive氏だと伝えられていること（SmartCompany。元はFairfaxの記事）。質問の側に100日があったと分かれば足りるので、ここに残す"
+ ],
+ "katayori": "なし",
+ "links": [
+  {
+   "url": "https://fortune.com/2017/03/10/elon-musk-tesla-australia-battery/",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.smartcompany.com.au/startupsmart/news/vinomofo-atlassian-and-prominent-startup-leaders-go-nuts-over-elon-musks-100-day-promise-to-south-australia/",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.indailysa.com.au/news/local/2017/07/07/tesla-install-worlds-largest-battery-sa",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.indailysa.com.au/news/archive/2017/08/24/tesla-gets-headstart-100-day-battery-race",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.sbs.com.au/news/article/2017/09/29/clock-ticking-musks-sa-battery-promise",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.bnnbloomberg.ca/tesla-races-to-finish-world-s-big-battery-for-australia-1.870665",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://reneweconomy.com.au/musk-gets-connection-deal-for-tesla-big-battery-and-then-switches-it-on-92664/amp/",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://www.npr.org/sections/thetwo-way/2017/12/01/567710447/worlds-largest-battery-is-turned-on-in-australia-as-tesla-ties-into-power-grid",
+   "kekka": "WebFetchで開けた。該当の文を確かめた（ページを要約して返す道具で読んだ）"
+  }
+ ],
+ "ugokashita": [
+  "手順を勧める記事ではないので、動かすものはない",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "「現地の起業家がTwitterで、Teslaの電池で本当に解決できるのかと尋ねた。」→「現地の起業家がTwitterで、100日で100メガワットの電池を保証できるのか、どれくらい本気なのかとTeslaに尋ねた。」：もとの質問にすでに「100日」がある（can you guarantee the 100MW in 100 days）。ないと、100日という日数をマスクが自分から言い出したように読める",
+  "「それなのに、現地の工事はもう始まっていた。」→「それなのに、現地の工事はもう始まっていた。州との契約には、夏が始まる12月1日までに電池を届けるという別の期限があって、こちらは100日を数え始める前から近づいていたんだよ。」：RenewEconomyによると、州との契約は12月1日までに届けること。ないと、100日のほかに期限がなく、自分から進んで早く始めたように読める",
+  "「しかも、残りの期間については「台所」→「しかも、ここまでを2か月でやったことについて「台所」：台所の冗談は、半分を2か月で作ったことについての言葉だった（SBSの記事2本、The Guardianの配信記事、RenewEconomyが一致）。残りの期間の話ではない",
+  "「残り半分がどれほど無茶かも、台所」→「その半分がどれほど速かったかも、台所」：上と同じ間違いに乗った文"
+ ],
+ "danraku": "20段落の最初の文を先に並べて読み、1文で止まった（「気前のいい大風呂敷に見えるし、実際そうでもある。」。何がかは前の段落で分かるので、直していない）",
+ "kosei": [
+  {
+   "mae": "そう言い出したのが誰だったのかは、見つけていない。",
+   "ato": "直していない",
+   "riyu": "「誰だったのかは」を受けるなら「分かっていない」と言うのがふつう。意味は取れるので残した"
+  }
+ ],
+ "naosu": [],
+ "hitokoto": "日付の並べ方はどれも元と合っていた。台所の冗談が何についてのものかを取り違え、その上に感想の文まで乗っていたのを直した。短い引用は、前の文まで開いて読む必要がある。"
+}

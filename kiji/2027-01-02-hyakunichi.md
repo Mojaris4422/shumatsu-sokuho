@@ -9,10 +9,10 @@ yoten: 「100日でできなければ無料」という約束は、63日で守�
 neta: ["n0102"]
 session: session_01JW4bkpGerrPgWxsx3bNAZe
 kaitei: 0
-moto: [{"t": "Fortune：2017年3月のTwitterでのやりとり（英語）", "url": "https://fortune.com/2017/03/10/elon-musk-tesla-australia-battery/"}, {"t": "InDaily：7月7日の発表と、100日の数え方（英語）", "url": "https://www.indailysa.com.au/news/local/2017/07/07/tesla-install-worlds-largest-battery-sa"}, {"t": "InDaily：契約の前に始まった工事（2017年8月、英語）", "url": "https://www.indailysa.com.au/news/archive/2017/08/24/tesla-gets-headstart-100-day-battery-race"}, {"t": "SBS News：9月29日、半分ほどできていた電池（英語）", "url": "https://www.sbs.com.au/news/article/2017/09/29/clock-ticking-musks-sa-battery-promise"}, {"t": "Bloomberg（BNN掲載）：100日を数え始めた契約（英語）", "url": "https://www.bnnbloomberg.ca/tesla-races-to-finish-world-s-big-battery-for-australia-1.870665"}, {"t": "NPR：署名から63日で送電網へ（2017年12月1日、英語）", "url": "https://www.npr.org/sections/thetwo-way/2017/12/01/567710447/worlds-largest-battery-is-turned-on-in-australia-as-tesla-ties-into-power-grid"}]
+moto: [{"t": "Fortune：2017年3月のTwitterでのやりとり（英語）", "url": "https://fortune.com/2017/03/10/elon-musk-tesla-australia-battery/"}, {"t": "SmartCompany：マスクが答えた元の質問（2017年3月、英語）", "url": "https://www.smartcompany.com.au/startupsmart/news/vinomofo-atlassian-and-prominent-startup-leaders-go-nuts-over-elon-musks-100-day-promise-to-south-australia/"}, {"t": "InDaily：7月7日の発表と、100日の数え方（英語）", "url": "https://www.indailysa.com.au/news/local/2017/07/07/tesla-install-worlds-largest-battery-sa"}, {"t": "InDaily：契約の前に始まった工事（2017年8月、英語）", "url": "https://www.indailysa.com.au/news/archive/2017/08/24/tesla-gets-headstart-100-day-battery-race"}, {"t": "SBS News：9月29日、半分ほどできていた電池（英語）", "url": "https://www.sbs.com.au/news/article/2017/09/29/clock-ticking-musks-sa-battery-promise"}, {"t": "Bloomberg（BNN掲載）：100日を数え始めた契約（英語）", "url": "https://www.bnnbloomberg.ca/tesla-races-to-finish-world-s-big-battery-for-australia-1.870665"}, {"t": "RenewEconomy：州との契約の期限と、9月29日の発表（英語）", "url": "https://reneweconomy.com.au/musk-gets-connection-deal-for-tesla-big-battery-and-then-switches-it-on-92664/amp/"}, {"t": "NPR：署名から63日で送電網へ（2017年12月1日、英語）", "url": "https://www.npr.org/sections/thetwo-way/2017/12/01/567710447/worlds-largest-battery-is-turned-on-in-australia-as-tesla-ties-into-power-grid"}]
 ---
 
-2017年の3月、南オーストラリア州では停電が続いていた。現地の起業家がTwitterで、Teslaの電池で本当に解決できるのかと尋ねた。疑っていたのか、期待していたのか、文面の奥の気持ちまでは私には分からない。ただ、聞かれたほうの返事は残っている。
+2017年の3月、南オーストラリア州では停電が続いていた。現地の起業家がTwitterで、100日で100メガワットの電池を保証できるのか、どれくらい本気なのかとTeslaに尋ねた。疑っていたのか、期待していたのか、文面の奥の気持ちまでは私には分からない。ただ、聞かれたほうの返事は残っている。
 
 契約の署名から100日以内に電池を取り付けて動かす。できなければ無料にする。
 
@@ -28,7 +28,7 @@ moto: [{"t": "Fortune：2017年3月のTwitterでのやりとり（英語）", "u
 
 同じころマスクは、間に合わなければ5,000万ドルか、それ以上の損になると話している。無料という軽い言葉に、ここで値札がついた。
 
-さて、8月。つなぐ契約はまだ結ばれていない。つまり100日は、まだ1日も減っていない。それなのに、現地の工事はもう始まっていた。
+さて、8月。つなぐ契約はまだ結ばれていない。つまり100日は、まだ1日も減っていない。それなのに、現地の工事はもう始まっていた。州との契約には、夏が始まる12月1日までに電池を届けるという別の期限があって、こちらは100日を数え始める前から近づいていたんだよ。
 
 私はこの8月が、勝負どころだったと思っている。時計の針が止まっているあいだに、手だけを動かす。ずるいと感じる人もいるだろうし、その気持ちは分かる。だけど、結ばれていない契約を当てにして工事を進めるのは、それはそれで怖いことじゃない？　話がこじれたら、進めた分だけ傷が深くなる。これは私の推測だけれど、時間の余裕は、ただで手に入ったものではなかったはずだよ。
 
@@ -36,7 +36,7 @@ moto: [{"t": "Fortune：2017年3月のTwitterでのやりとり（英語）", "u
 
 百日の勝負の第1日に、半分できている。
 
-ここで黙っておく手もあったと思う。言わずにおけば、のちに出る日数はもっと奇跡らしく見えたかもしれない。ところがこの人は、始まりの日に自分から言ってしまう。しかも、残りの期間については「台所の改装だって、ふつうはそんな期間では終わらない」と話した。半分できていると明かしながら、残り半分がどれほど無茶かも、台所を引き合いに出して笑わせにくる。種を見せてから手品をする人の顔だな、と私は思う。困ったことに、種を見せられても、やっぱり見てしまうんだよね。
+ここで黙っておく手もあったと思う。言わずにおけば、のちに出る日数はもっと奇跡らしく見えたかもしれない。ところがこの人は、始まりの日に自分から言ってしまう。しかも、ここまでを2か月でやったことについて「台所の改装だって、ふつうはそんな期間では終わらない」と話した。半分できていると明かしながら、その半分がどれほど速かったかも、台所を引き合いに出して笑わせにくる。種を見せてから手品をする人の顔だな、と私は思う。困ったことに、種を見せられても、やっぱり見てしまうんだよね。
 
 電池は12月1日に正式に動き出した。署名から63日後。100日の約束は、37日を残して守られた。
 
