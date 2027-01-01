@@ -30,6 +30,11 @@
 - 上限の具体的な数は公表されていない
 - 元：[料金](https://claude.com/pricing)
 
+## 今の仕様：プロンプトキャッシュ（確認日 2027-01-01）
+
+- 保存は標準5分、選べば1時間。読むたびに延びる。書き込みは入力の1.25倍と2倍、読み出しは5.5と5.6のOpusとSonnetが0.05倍、Fable 5.1と5.2は0.025倍、ほかは0.1倍（[元](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)）
+- Claude Codeは、有料プランの範囲内なら主な会話が1時間。追加の枠やAPIの鍵では5分（[元](https://code.claude.com/docs/en/prompt-caching)）
+
 ## これからの予定
 
 - 2027-01-03：対象の有料プランで使える量が最大2倍になる期間が終わる（太平洋時間の午後4時）
@@ -39,6 +44,7 @@
 
 ## 変わった点
 
+- 2026-12-31ごろ（ヘルプ）：チャットなどの題名を、不正対策の会社Siftへ誤って送っていたと公表。Webとデスクトップの全プランで、2024年6月から2026年12月まで（[元](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)。h0024）
 - 2026-12-31（デスクトップアプリ v20.12914.0）：重なる列のある回帰分析が、エラーなしに大きく外れる不具合の多くを直した。残りもあり、前の結果も別の方法で確かめるよう書いている（[元](https://claude.com/docs/cowork/changelog)）
 - 2026-12-21（アプリのシステムプロンプト）：Opus 5.6は、字数の上限を決められると約70%を狙う。フォームや応募の文章は上限のすぐ下。計算は必ず先に考える（[元](https://platform.claude.com/docs/en/release-notes/system-prompts/claude-opus-5-6)。h0018、h0019）
 - 2026-12-29（ヘルプ）：デスクトップアプリに入れていた不正対策の試験を止めて外したと説明。12月15〜27日、個人向けプランの10%未満（[元](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)。h0017）

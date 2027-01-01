@@ -33,6 +33,11 @@
 - 同時に持てる数はFreeとGoが3、Plusが5、BusinessとEduが10、ProとEnterpriseが15。Freeは1日1回まで、有料は1時間に1回まで
 - 時刻を指定しても、最大5分前から5分後に始まることがあり、さらに遅れることもある（[公式ヘルプ](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt?mod=article_inline)）
 
+## 今の仕様：プロンプトキャッシュ（写しの日付 2027-01-01）
+
+- GPT-5.6以降のAPIは、保存が標準で少なくとも30分、選べば12時間。書き込みは入力の1.25倍と2.5倍。読み出しは6.3 Astra、6.2 Sol、6.1 Terraなどが0.05倍、ほかの多くは0.1倍。1,024トークンから（[元](https://developers.openai.com/api/docs/guides/prompt-caching.md)）
+- Codexのクレジットの計算には、書き込みの料金がない（[元](https://learn.chatgpt.com/docs/pricing)。ページに日付はない）
+
 ## これからの予定
 
 - 2027-01-14：Enterpriseのdotsが有料に（13日までは追加料金なし）
