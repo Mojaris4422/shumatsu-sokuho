@@ -17,6 +17,7 @@
 ## Cloudflare（確認日 2026-12-26。更新履歴だけ12月31日に見た。写しは12月25日）
 
 - Workers（小さなプログラムを動かす場所）：無料で1日10万回。有料は月5ドルから、1000万回を含む（[元](https://developers.cloudflare.com/workers/platform/pricing/)）
+- Workersの静的ファイル：指定したフォルダの中を、`.git` や `.env` も含めて送る。除く物は `.assetsignore` に書く。Pagesは `.git` と `node_modules` を自動で除く（[元](https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/)、手元の試しは `data/tameshi/2027-01-01-koukai-folder.md`。確認日 2027-01-01）
 - Workers AI：1日1万ニューロンまで無料。超えた分は1000ニューロンで0.011ドル（[元](https://developers.cloudflare.com/workers-ai/platform/pricing/)）
 - Anthropicとの関係：2026年5月19日、Claude Managed AgentsをCloudflareの隔離環境で動かす仕組みを共同で発表した。考える側はAnthropic、プログラムを動かす側はCloudflare（[元](https://blog.cloudflare.com/claude-managed-agents/)）
 - 変わった点（[AIの更新履歴](https://developers.cloudflare.com/changelog/product-group/ai/)）
