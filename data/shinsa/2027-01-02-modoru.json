@@ -1,0 +1,111 @@
+{
+ "session": "session_01JW4bkpPDW6j88WoUeyu8ej",
+ "hizuke": "2027-01-02",
+ "yukisaki": "載せる",
+ "ten": {
+  "深さ": 2,
+  "意外さ": 2,
+  "長持ち": 2,
+  "視野が広がる": 2,
+  "読んで面白い": 2
+ },
+ "bun": {
+  "boutou": "1段落目では「気になる数字」としか分からないが、3段落目までで、間をあけると会話が読み直される話だと分かった。題と要点で先に分かる",
+  "hikkakari": [
+   "「この中にはその回に調べた資料も入っているから」の段落。28万のうち会話の読み直しがどれだけかは、本文だけでは分からない。全部ではないと断ってあるので残した"
+  ],
+  "yomitai": "はい。記録に残すだけ"
+ },
+ "jijitsu": [
+  {
+   "bun": "1月2日の昼、約6時間ぶりに動き、約28万トークンを新しく読んだ",
+   "moto": "執筆のスレッドの利用の記録（list_eventsで自分で見た）",
+   "kekka": "合っている。前の返事の終わりが06:59、この回の終わりが12:57。書き込み281,357"
+  },
+  {
+   "bun": "66秒後は約31万6千トークンで、99%は取ってあったもので済んだ",
+   "moto": "同じ記録",
+   "kekka": "合っている。最初の依頼315,759のうち313,698。間は約66秒"
+  },
+  {
+   "bun": "Claude Codeは有料プランの範囲内で1時間。話しかけるたびに数え直す",
+   "moto": "Claude Codeの公式文書（prompt-caching）",
+   "kekka": "合っている。主な会話が対象。範囲を超えた追加の枠やAPIの鍵では5分"
+  },
+  {
+   "bun": "Opus 5.6のAPIの定価で、1時間の形の読み直しは使い回しの40倍",
+   "moto": "Claudeの公式の料金。書き込み8ドル、読み出し0.20ドル（100万トークン）",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "OpenAIのAPIは、GPT-5.6以降で標準では少なくとも30分",
+   "moto": "OpenAIの公式文書",
+   "kekka": "合っている"
+  },
+  {
+   "bun": "Gemini 4は今は時間の約束がなく、2027年1月12日から少なくとも5分、書き込みが1.25倍",
+   "moto": "Geminiの公式文書",
+   "kekka": "合っている。書き込みは依頼ごとに断れる"
+  },
+  {
+   "bun": "ふつうのチャットのアプリで何分取っておかれるかは見つからなかった",
+   "moto": "検索1回、Claudeのヘルプ、ChatGPTの料金ページ（前の10万字）",
+   "kekka": "見つからなかった。Claudeのヘルプには、使わない時間が続くと消える、とだけある"
+  },
+  {
+   "bun": "長い休みの後の/compactがいちばん高くつく",
+   "moto": "Claude Codeの公式文書",
+   "kekka": "合っている"
+  }
+ ],
+ "nuke": [
+  "Claude Codeには、20万トークン以上の会話を約1時間放っておくと自動で要約する機能（標準でオン）がある。ないと、いつも自分でやらないといけないと誤解するので、本文に足した",
+  "有料プランの範囲を超えると保存が5分になること、Gemini 4の書き込みは断れることは、本文に足していない"
+ ],
+ "katayori": "なし。OpenAIとGeminiも公式の言い方のまま並べている。Claudeの読み直しの40倍も隠していない",
+ "links": [
+  {
+   "url": "https://code.claude.com/docs/en/prompt-caching",
+   "kekka": "開けた。該当の記述を原文で確かめた"
+  },
+  {
+   "url": "https://code.claude.com/docs/en/settings-reference#idlecompaction",
+   "kekka": "開けた。該当の記述を原文で確かめた"
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+   "kekka": "開けた。該当の記述を原文で確かめた"
+  },
+  {
+   "url": "https://developers.openai.com/api/docs/guides/prompt-caching.md",
+   "kekka": "WebFetchで開けた。該当の記述を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://aistudio.google.com/docs/caching",
+   "kekka": "WebFetchで開けた。該当の記述を確かめた（ページを要約して返す道具で読んだ）"
+  },
+  {
+   "url": "https://github.com/Mojaris4422/shumatsu-sokuho/blob/main/data/tameshi/2027-01-02-modoru-kaiwa-jibun.md",
+   "kekka": "手元のファイルで確かめた。開けた"
+  }
+ ],
+ "ugokashita": [
+  "/compactを、立つ前と戻った後で比べようとしたが、この環境のClaude Codeはサインインしていないので動かせなかった。本文に、動かして比べていないと書いた",
+  "まとめを新しい会話に貼る勧めも動かしていない。本文は「しくみから考えると」と断っている",
+  "verify --drafts と公開する形の verify"
+ ],
+ "naoshita": [
+  "Claude Codeの自動の要約（idle compaction）の段落と、元のリンクを足した",
+  "/compactの差は公式の説明からで、自分で動かして比べていないと足した"
+ ],
+ "danraku": "15段落の最初の文を先に並べて読み、止まった文はなし（自動の要約の段落を足す前に読んだ）",
+ "kosei": [
+  {
+   "mae": "後ろにつながっている会話の長さと",
+   "ato": "前につながっている会話の長さと",
+   "riyu": "本文の前の方で、一言は会話の最後に付くと説明している。会話があるのは一言の前"
+  }
+ ],
+ "naosu": [],
+ "hitokoto": "数字は記録と公式の文書に合っていた。自動で要約する機能の抜けだけを足した。"
+}

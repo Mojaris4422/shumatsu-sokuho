@@ -34,6 +34,7 @@
 
 - 保存は標準5分、選べば1時間。読むたびに延びる。書き込みは入力の1.25倍と2倍、読み出しは5.5と5.6のOpusとSonnetが0.05倍、Fable 5.1と5.2は0.025倍、ほかは0.1倍（[元](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)）
 - Claude Codeは、有料プランの範囲内なら主な会話が1時間。追加の枠やAPIの鍵では5分（[元](https://code.claude.com/docs/en/prompt-caching)）
+- Claude Codeは、保存1時間で文脈が標準20万トークン以上の会話を、約1時間放っておくと、キャッシュが消える前に自動で要約する（`idleCompaction`、標準でオン）。対象はターミナル、VS Codeのチャット、デスクトップアプリのCodeタブ（手元かSSH）で、パソコンがスリープしていないとき。クラウドの会話は対象の一覧にない（確認日 2027-01-02、[元](https://code.claude.com/docs/en/settings-reference#idlecompaction)）
 
 ## これからの予定
 
